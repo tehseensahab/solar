@@ -2,8 +2,8 @@
 title: "Minnesota Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/minnesota/"
 date: 2026-10-04
-lastmod: 2026-11-05
-lastVerified: 2026-11-05
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Transmission tower and power lines above a green hillside under a blue sky with thin clouds."
 imageCredit: "Photo by Thomas Despeyroux on [Unsplash](https://unsplash.com/photos/electrical-tower-on-grass-field-Dh5pUa2PwrY?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -94,7 +94,7 @@ The Minnesota Public Utilities Commission opened a statewide investigation into 
 
 ## Minnesota Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Minnesota's average residential price at 17.20¢/kWh in August 2026, up 1.8% from 16.89¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $172.00 (1,000 × 17.20¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Minnesota's average residential price at 17.37¢/kWh in September 2026, up 1.8% from 17.07¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $173.70 (1,000 × 17.37¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 5, 2026: Minnesota Power 2027 request.
 
@@ -106,5 +106,5 @@ The U.S. Energy Information Administration (EIA) puts Minnesota's average reside
 - [KAAL, "Minnesota Public Utilities Commission approves amended Xcel Energy rate increase"](https://www.kaaltv.com/news/minnesota-public-utilities-commission-approves-amended-xcel-energy-rate-increase/)
 - [Citizens Utility Board of Minnesota, "Xcel's Electric Rate Increase"](https://cubminnesota.org/xcels-electric-rate-increase)
 - [Solar United Neighbors, "Net metering in Minnesota"](https://solarunitedneighbors.org/resources/net-metering-in-minnesota/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
 - [Minnesota Public Utilities Commission, Our approach to utility affordability](https://mn.gov/puc/consumers/affordability/)

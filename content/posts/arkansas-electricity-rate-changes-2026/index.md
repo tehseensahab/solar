@@ -2,8 +2,8 @@
 title: "Arkansas Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/arkansas/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Three transmission towers and a single tree on a green hillside under a clear blue sky."
 imageCredit: "Photo by Spencer DeMera on [Unsplash](https://unsplash.com/photos/a-green-hillside-with-power-lines-and-a-single-tree-2dubeOplsqM?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -80,7 +80,7 @@ Figures come from Talk Business & Politics and a newspaper headline. We did not 
 
 ## Arkansas Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Arkansas's average residential price at 14.37¢/kWh in August 2026, up 7.8% from 13.33¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $143.70 (1,000 × 14.37¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Arkansas's average residential price at 14.54¢/kWh in September 2026, up 5.2% from 13.82¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $145.40 (1,000 × 14.54¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -88,4 +88,4 @@ The U.S. Energy Information Administration (EIA) puts Arkansas's average residen
 - [Talk Business & Politics, "Entergy Arkansas requests rate hike, residential bills to rise by $1," Feb. 2026](https://talkbusiness.net/2026/02/entergy-arkansas-requests-rate-hike-residential-bills-to-rise-by-1/)
 - [Camden News, "Entergy's residential rates rising about $6 per month; Arkansas Public Service Commission OK'd 4.54% increase," Jan. 4, 2026](https://www.camdenarknews.com/news/2026/jan/04/entergys-residential-rates-rising-about-6-per/)
 - [University of Arkansas Division of Agriculture, "Net Metering Policies in Arkansas for Solar Energy"](https://www.uaex.uada.edu/environment-nature/energy/solar/net-metering.aspx)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

@@ -2,8 +2,8 @@
 title: "Iowa Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/iowa/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Line of transmission towers crossing a harvested field under a pale blue sky."
 imageCredit: "Photo by James Wainscoat on [Unsplash](https://unsplash.com/photos/brown-and-black-electric-towers-under-white-sky-during-daytime-ACc9WvDRJA8?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -80,7 +80,7 @@ Alliant information comes from its own customer outlook page. We did not find Mi
 
 ## Iowa Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Iowa's average residential price at 17.06¢/kWh in August 2026, up 10.2% from 15.48¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $170.60 (1,000 × 17.06¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Iowa's average residential price at 14.99¢/kWh in September 2026, up 2.2% from 14.67¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $149.90 (1,000 × 14.99¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -90,4 +90,4 @@ The U.S. Energy Information Administration (EIA) puts Iowa's average residential
 - [KTVO, "Businesses push for Alliant Energy to lower its proposed rate increase"](https://ktvo.com/news/local/businesses-push-for-alliant-energy-to-lower-its-proposed-rate-increase-of-about-1125)
 - [Iowa Code 476.49, Billing methods for distributed generation customers](https://www.legis.iowa.gov/docs/code/476.49.pdf)
 - [MidAmerican Energy, Customer Interconnection and Rates Information](https://www.midamericanenergy.com/customer-interconnection)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

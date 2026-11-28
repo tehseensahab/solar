@@ -2,8 +2,8 @@
 title: "Vermont Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/vermont/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Large building with a steep roof covered in solar panels under an overcast sky."
 imageCredit: "Photo by Markus Winkler on [Unsplash](https://unsplash.com/photos/a-house-with-solar-panels-on-the-roof-VX0ZEZSwqnY?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -87,7 +87,7 @@ Figures come from VTDigger and Vermont Public. We did not open the PUC order, an
 
 ## Vermont Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Vermont's average residential price at 23.84¢/kWh in August 2026, up 7.9% from 22.10¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $238.40 (1,000 × 23.84¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Vermont's average residential price at 24.83¢/kWh in September 2026, up 4.4% from 23.79¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $248.30 (1,000 × 24.83¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -95,4 +95,4 @@ The U.S. Energy Information Administration (EIA) puts Vermont's average resident
 - [Vermont Public, "Public Utility Commission approves 5.5% rate increase for Green Mountain Power," Sept. 8, 2026](https://www.vermontpublic.org/local-news/2026-09-08/public-utility-commission-approves-green-mountain-power-rate-increase)
 - [NuWatt Energy, "Vermont Net Metering Guide 2026"](https://nuwattenergy.com/en/vermont/net-metering-guide-2026)
 - [Vermont Department of Public Service, recommendations in Case 26-0291-INV (2026 net-metering biennial update)](https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Energy%20and%20Digital/Net%20Metering/W~TJ%20Poor~26-0291-INV%20-%202026.04.01%20%20-%20DPS%20Recommendations%20re%202026%20Net-Metering%20Biennial%20Update%20~4-29-2026.pdf)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

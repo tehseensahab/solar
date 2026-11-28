@@ -2,8 +2,8 @@
 title: "Rhode Island Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/rhode-island/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Worker in a blue hoodie and cap working on an electric meter mounted on a wall."
 imageCredit: "Photo by Raze Solar on [Unsplash](https://unsplash.com/photos/person-working-on-electrical-meter-_aSFmmvS62I?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -109,7 +109,7 @@ The commission's page listed the winter rate as pending final approval, and the 
 
 ## Rhode Island Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Rhode Island's average residential price at 28.18¢/kWh in August 2026, up 6.2% from 26.53¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $281.80 (1,000 × 28.18¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Rhode Island's average residential price at 29.93¢/kWh in September 2026, up 5.6% from 28.33¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $299.30 (1,000 × 29.93¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -120,4 +120,4 @@ The U.S. Energy Information Administration (EIA) puts Rhode Island's average res
 - [WPRI, "RI regulators approve electricity rate hike, some financial relief for winter months"](https://www.wpri.com/target-12/ri-regulators-pair-electricity-rate-hike-with-some-financial-relief-for-winter-months/)
 - [NuWatt Energy, "RI Net Metering Guide 2026"](https://nuwattenergy.com/en/rhode-island/net-metering-guide-2026)
 - [Rhode Island Energy, net metering tariff compliance filing, Docket 25-50-EL, May 18, 2026](https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-05/25-50-EL%20-%20Net%20Metering%20Tariff%20Advice%20-%20Compliance%20%28PUC%205-18-26%29.pdf)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

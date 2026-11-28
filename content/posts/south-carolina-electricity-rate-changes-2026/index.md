@@ -2,8 +2,8 @@
 title: "South Carolina Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/south-carolina/"
 date: 2026-10-04
-lastmod: 2026-11-01
-lastVerified: 2026-11-01
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Two-story house with dark solar panels on its roof and more panels set on the front lawn."
 imageCredit: "Photo by Zendure Power Station on [Unsplash](https://unsplash.com/photos/a-house-with-solar-panels-on-the-roof-lspvbK-OIkU?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -105,7 +105,7 @@ Approval and current rates come from Dominion's bill insert. Settlement figures 
 
 ## South Carolina Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts South Carolina's average residential price at 15.76¢/kWh in August 2026, up 4.0% from 15.16¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $157.60 (1,000 × 15.76¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts South Carolina's average residential price at 16.50¢/kWh in September 2026, up 6.4% from 15.51¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $165.00 (1,000 × 16.50¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -116,4 +116,4 @@ The U.S. Energy Information Administration (EIA) puts South Carolina's average r
 - [South Carolina Office of Regulatory Staff, consumer information on Dominion Energy South Carolina's request](https://ors.sc.gov/news/ors-releases-consumer-information-dominion-energy-south-carolina-inc-desc-request-rate-1)
 - [Dominion Energy South Carolina, Solar Choice rider to Residential Rate 5, effective July 2026](https://cdn-dominionenergy-prd-001.azureedge.net/-/media/content/rates-and-tariffs/pdfs/south-carolina/electric/riders/rider-to-residential-rate5-solar-choice.pdf?rev=16c5a20929264ccf8dbff93e7e2b935a&hash=6F6B5E837D842B8D3ACA82C69398629E)
 - [Dominion Energy South Carolina, residential solar programs comparison](https://www.dominionenergy.com/-/media/pdfs/save-energy/desc-solar-residential-comparison-chart.pdf)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

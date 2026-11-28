@@ -66,7 +66,7 @@ The PSC is still reviewing the NYSEG and RG&E rate cases, and news coverage expe
 
 ## New York Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts New York's average residential price at 28.65¢/kWh in August 2026, up 7.5% from 26.64¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $286.50 (1,000 × 28.65¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts New York's average residential price at 28.42¢/kWh in September 2026, up 4.2% from 27.28¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $284.20 (1,000 × 28.42¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 28, 2026: net metering and state tax credit details added.
 
@@ -77,5 +77,5 @@ The U.S. Energy Information Administration (EIA) puts New York's average residen
 - NY Department of Public Service, temporary rates (May 14, 2026): https://dps.ny.gov/news/commission-grants-only-fraction-nyseg-and-rge-rate-request-temporary-basis
 - NYSEG electric temporary rate case summary: https://dps.ny.gov/system/files/documents/2026/05/nyseg-electric-temporary-rate-case-summary_0.pdf
 - Con Edison rate case visual supplement: https://dps.ny.gov/system/files/documents/2026/01/con-edison-rate-case-visual-supplement-electric-gas_0.pdf
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
 - NY PSC, "Utilities Prepared to Meet Consumer Demand for Electricity and Natural Gas During Winter" (Oct. 15, 2026): https://dps.ny.gov/news/utilities-prepared-meet-consumer-demand-electricity-and-natural-gas-during-winter-1

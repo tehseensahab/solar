@@ -2,8 +2,8 @@
 title: "New Mexico Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/new-mexico/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Solar panels on a clay tile roof with a faint rainbow in the sky behind."
 imageCredit: "Photo by Joshua Bowers on [Unsplash](https://unsplash.com/photos/a-solar-panel-on-a-roof-with-a-rainbow-in-the-background-0SyvPKyZc-M?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -80,7 +80,7 @@ PNM figures come from the PRC's customer notice, which gives a dollar amount but
 
 ## New Mexico Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts New Mexico's average residential price at 16.51¢/kWh in August 2026, up 3.3% from 15.98¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $165.10 (1,000 × 16.51¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts New Mexico's average residential price at 16.96¢/kWh in September 2026, up 4.3% from 16.26¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $169.60 (1,000 × 16.96¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -88,4 +88,4 @@ The U.S. Energy Information Administration (EIA) puts New Mexico's average resid
 - [KFOX, "NM PRC hears pushback on El Paso Electric rate hike that could add $40 a month," June 2026](https://kfoxtv.com/news/local/nm-prc-hears-pushback-on-el-paso-electric-rate-hike-that-could-add-40-a-month)
 - [Santa Fe New Mexican, "PNM reaches deal that could raise average monthly bill about $10"](https://www.santafenewmexican.com/news/local_news/pnm-reaches-deal-that-could-raise-average-monthly-bill-about-10/article_48f4b6a2-ac44-11ef-b775-7b3ace8329a4.html)
 - [EnergySage, New Mexico Solar Incentives](https://www.energysage.com/local-data/solar-rebates-incentives/nm/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

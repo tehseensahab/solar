@@ -2,8 +2,8 @@
 title: "Tennessee Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/tennessee/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Transmission towers rising above a forested valley with hills in the distance."
 imageCredit: "Photo by Jaël Vallée on [Unsplash](https://unsplash.com/photos/electric-posts-near-tress-under-clear-sky-at-daytime-BvpTdaKbCcQ?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -79,7 +79,7 @@ We relied on TVA's own announcement and on news reports about the data center ra
 
 ## Tennessee Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Tennessee's average residential price at 13.42¢/kWh in August 2026, up 2.5% from 13.09¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $134.20 (1,000 × 13.42¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Tennessee's average residential price at 13.29¢/kWh in September 2026, down 0.1% from 13.30¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $132.90 (1,000 × 13.29¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -87,4 +87,4 @@ The U.S. Energy Information Administration (EIA) puts Tennessee's average reside
 - [Fox 17 Nashville, "TVA proposes new data center power rate starting in October, with 10% average increase"](https://fox17.com/news/local/tva-proposes-new-data-center-power-rate-starting-in-october-with-10-average-increase-tennessee-valley-authority)
 - [Fox 13 Memphis, "TVA votes to raise rates two years in a row," 2024](https://www.fox13memphis.com/news/tva-votes-to-raise-power-rates-for-second-straight-year/article_88caa0dc-60e2-11ef-8243-431fe09e6605.html)
 - [TVA, Dispersed Power Production Guidelines, effective Dec. 1, 2025](https://energyright.com/wp-content/uploads/2025/12/December-DPP-Guidelines-for-Publish-1.pdf)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

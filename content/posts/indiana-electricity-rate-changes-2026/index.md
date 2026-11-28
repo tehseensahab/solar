@@ -2,8 +2,8 @@
 title: "Indiana Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/indiana/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Steel transmission tower and power lines above a plowed field under a cloudy sky."
 imageCredit: "Photo by Daniel Barnes on [Unsplash](https://unsplash.com/photos/gray-metal-electric-towers-under-blue-sky-during-daytime-khQIi4vjLIg?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -90,7 +90,7 @@ We did not open the IURC order. Bill figures come from AES's news release and Mi
 
 ## Indiana Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Indiana's average residential price at 17.02¢/kWh in August 2026, up 5.0% from 16.21¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $170.20 (1,000 × 17.02¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Indiana's average residential price at 17.05¢/kWh in September 2026, up 0.4% from 16.99¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $170.50 (1,000 × 17.05¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -100,4 +100,4 @@ The U.S. Energy Information Administration (EIA) puts Indiana's average resident
 - [AES Indiana, rate review page](https://www.aesindiana.com/rate-review)
 - [Indiana Public Media, "Here's what goes into your electricity bill and what could change," Sept. 14, 2026](https://www.ipm.org/news/2026-09-14/heres-what-goes-into-your-electricity-bill-and-what-could-change)
 - [AES Indiana, Rider 16: Excess Distributed Generation, effective July 27, 2026](https://www.aesindiana.com/sites/aesvault.com/files/2026-07/Rider-16-EDG-46258-Effective-07-27-26.pdf)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

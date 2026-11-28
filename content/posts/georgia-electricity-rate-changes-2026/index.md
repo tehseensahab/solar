@@ -2,8 +2,8 @@
 title: "Georgia Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/georgia/"
 date: 2026-10-03
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Two-story house with solar panels on its roof and a red pickup truck parked in the driveway."
 imageCredit: "Photo by Gary Cole on [Unsplash](https://unsplash.com/photos/a-red-pick-up-truck-parked-in-front-of-a-house-2pbElAv6K4I?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -110,7 +110,7 @@ We did not obtain the fuel rate in cents per kWh, the basic service charge or th
 
 ## Georgia Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Georgia's average residential price at 15.90¢/kWh in August 2026, up 2.3% from 15.55¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $159.00 (1,000 × 15.90¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Georgia's average residential price at 16.27¢/kWh in September 2026, up 6.5% from 15.28¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $162.70 (1,000 × 16.27¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -124,4 +124,4 @@ The U.S. Energy Information Administration (EIA) puts Georgia's average resident
 - [Georgia Power, RNR-11 tariff](https://www.georgiapower.com/content/dam/georgia-power/pdfs/residential-pdfs/residential-rate-plans/RNR-11.pdf)
 - [Georgia Recorder, "Commission approves Georgia Power fuel rate decrease," May 29, 2026](https://georgiarecorder.com/2026/05/29/commission-approves-georgia-power-fuel-rate-decrease/)
 - [Inside Climate News, "Georgia Power Rates Dip, But the Savings Aren't Likely to Last," June 5, 2026](https://insideclimatenews.org/news/05062026/georgia-power-rates-dip-but-utility-could-profit/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

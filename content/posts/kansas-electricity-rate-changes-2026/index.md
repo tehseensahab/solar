@@ -2,8 +2,8 @@
 title: "Kansas Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/kansas/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Close view of steel transmission towers and power lines against a green and yellow sky."
 imageCredit: "Photo by Fré Sonneveld on [Unsplash](https://unsplash.com/photos/black-transmission-towers-under-green-sky-q6n8nIrDQHE?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -74,11 +74,11 @@ We found one rate decision and no later one. We did not check whether Evergy has
 
 ## Kansas Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Kansas's average residential price at 15.47¢/kWh in August 2026, up 5.6% from 14.65¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $154.70 (1,000 × 15.47¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Kansas's average residential price at 15.83¢/kWh in September 2026, up 5.1% from 15.06¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $158.30 (1,000 × 15.83¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
 - [Kansas Corporation Commission, "KCC approves unanimous settlement agreement in Evergy rate case," Sept. 25, 2025](https://www.kcc.ks.gov/news-9-25-25)
 - [Citizens' Utility Ratepayer Board, CURB News, Evergy Kansas Central rate case update](https://www.kcc.ks.gov/images/PDFs/CURB/CURB_News_25Q2.pdf)
 - [EnergySage, Kansas Solar Incentives](https://www.energysage.com/local-data/solar-rebates-incentives/ks/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

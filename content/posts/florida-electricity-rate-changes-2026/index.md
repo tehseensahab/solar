@@ -2,8 +2,8 @@
 title: "Florida Electricity Rate Changes for October 2026: FPL Refund Ends and What Changed in 2026"
 url: "/rates/florida/"
 date: 2026-09-30
-lastmod: 2026-11-24
-lastVerified: 2026-11-24
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Aerial view of waterfront houses with palm trees beside turquoise water, some roofs fitted with solar panels."
 imageCredit: "Photo by Diwei Zhu on [Unsplash](https://unsplash.com/photos/coastal-houses-with-palm-trees-beside-a-turquoise-ocean-kBydV9ID5Ws?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -71,7 +71,7 @@ Duke Energy Florida said on Nov. 3, 2026 that the Public Service Commission appr
 
 ## Florida Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Florida's average residential price at 14.99¢/kWh in August 2026, down 2.2% from 15.33¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $149.90 (1,000 × 14.99¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Florida's average residential price at 14.74¢/kWh in September 2026, down 6.5% from 15.77¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $147.40 (1,000 × 14.74¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 24, 2026: Duke Energy Florida 2027 decrease; Nov. 20, 2026: FPL net metering link; Nov. 19, 2026: FPL 2027 proposal ($141.87 at 1,000 kWh).
 
@@ -82,4 +82,4 @@ The U.S. Energy Information Administration (EIA) puts Florida's average resident
 - FPL residential rates, October 2026: https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/residential-rates-oct2026.pdf
 - FPL, PSC approval of 2026-2029 rate agreement (Nov 20, 2025): https://newsroom.fpl.com/2025-11-20-Florida-regulators-approve-FPL-rate-agreement-that-keeps-customer-bills-low,-meets-needs-of-growing-state
 - Duke Energy Florida, third rate reduction (May 29, 2026): https://news.duke-energy.com/releases/duke-energy-florida-implements-third-rate-reduction-to-lower-residential-customer-bills-by-approximately-25-in-2026
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

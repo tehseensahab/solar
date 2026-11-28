@@ -3,8 +3,8 @@ title: "Massachusetts Electricity Rate Changes: What Changed in 2026 and What's 
 url: "/rates/massachusetts/"
 seoTitle: "Eversource & National Grid Rate Changes 2026 in Massachusetts"
 date: 2026-09-30
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 draft: false
 author: "Tehseen Arbab"
 slug: "massachusetts-electricity-rate-changes-2026"
@@ -85,7 +85,7 @@ Net metering terms on this page were last reviewed on October 5, 2026.
 
 ## Massachusetts Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Massachusetts's average residential price at 30.48¢/kWh in August 2026, down 0.2% from 30.55¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $304.80 (1,000 × 30.48¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Massachusetts's average residential price at 30.97¢/kWh in September 2026, up 2.2% from 30.31¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $309.70 (1,000 × 30.97¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -94,4 +94,4 @@ The U.S. Energy Information Administration (EIA) puts Massachusetts's average re
 - MA Energy Ratings, Basic service rates rising Aug. 1 (May 18, 2026): https://www.maenergyratings.com/blog/ma-basic-service-rates-rising-august-1/
 - Mass.gov, Net Metering Guide (updated July 13, 2026): https://www.mass.gov/info-details/net-metering-guide
 - Mass.gov, DPU Expands Net Metering Program (Nov. 29, 2024): https://www.mass.gov/news/dpu-expands-net-metering-program
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

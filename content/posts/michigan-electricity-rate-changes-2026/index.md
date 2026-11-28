@@ -3,8 +3,8 @@ title: "Michigan Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/michigan/"
 seoTitle: "DTE & Consumers Energy Rate Increase 2026: Michigan Guide"
 date: 2026-09-30
-lastmod: 2026-11-09
-lastVerified: 2026-11-09
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 draft: false
 author: "Tehseen Arbab"
 slug: "michigan-electricity-rate-changes-2026"
@@ -90,7 +90,7 @@ Net metering terms on this page were last reviewed on October 5, 2026.
 
 ## Michigan Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Michigan's average residential price at 22.99¢/kWh in August 2026, up 10.9% from 20.73¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $229.90 (1,000 × 22.99¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Michigan's average residential price at 23.17¢/kWh in September 2026, up 9.2% from 21.22¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $231.70 (1,000 × 23.17¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 9, 2026: DTE staff and Attorney General positions in U-22046.
 
@@ -105,5 +105,5 @@ The U.S. Energy Information Administration (EIA) puts Michigan's average residen
 - BridgeDetroit guide to pending cases (July 10, 2026): https://www.bridgedetroit.com/guide-how-michigans-process-for-setting-dte-consumers-rates-factors-into-midterms/
 - DTE Energy, Rooftop Solar and Private Generation (Rider 18): https://solutions.dteenergy.com/dte/en/Services/CleanVision-Service/Rooftop-Solar-and-Private-Generation/p/ROOFTOP_SOLAR
 - Michigan Public Service Commission, Distributed Generation: https://www.michigan.gov/mpsc/consumer/electricity/distributed-generation
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
 - MPSC, Consumers natural gas rate decision (Oct. 15, 2026): https://www.michigan.gov/mpsc/commission/news-releases/2026/10/15/mpsc-approves-continued-safety-investments-for-consumers-natural-gas-system

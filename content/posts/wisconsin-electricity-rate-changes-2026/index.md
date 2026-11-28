@@ -2,8 +2,8 @@
 title: "Wisconsin Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/wisconsin/"
 date: 2026-10-04
-lastmod: 2026-11-07
-lastVerified: 2026-11-07
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Brick barn with a roof covered in solar panels beside a green lawn and trees."
 imageCredit: "Photo by Sergej ***** on [Unsplash](https://unsplash.com/photos/barns-with-solar-panels-in-a-grassy-field-pvY0LKn3GDI?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -92,7 +92,7 @@ All figures are average residential impacts from Wisconsin Public Radio, not tar
 
 ## Wisconsin Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Wisconsin's average residential price at 19.41¢/kWh in August 2026, up 5.3% from 18.44¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $194.10 (1,000 × 19.41¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Wisconsin's average residential price at 19.42¢/kWh in September 2026, up 4.2% from 18.63¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $194.20 (1,000 × 19.42¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 7, 2026: PSC approval of We Energies and WPS rate cases.
 
@@ -102,4 +102,4 @@ The U.S. Energy Information Administration (EIA) puts Wisconsin's average reside
 - [Wisconsin Public Radio, "State regulators approve rate hikes for 3 Wisconsin utilities," Nov. 2025](https://www.wpr.org/news/state-regulators-approve-rate-hikes-for-3-wisconsin-utilities)
 - [Wisconsin Public Radio, "We Energies, Wisconsin Public Service seeking rate hikes in 2027, 2028"](https://www.wpr.org/news/we-energies-wisconsin-public-service-rate-hikes-2027-2028)
 - [EnergySage, Wisconsin Solar Incentives](https://www.energysage.com/local-data/solar-rebates-incentives/wi/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

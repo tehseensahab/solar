@@ -2,8 +2,8 @@
 title: "New Jersey Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/new-jersey/"
 date: 2026-09-30
-lastmod: 2026-11-21
-lastVerified: 2026-11-21
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 draft: false
 author: "Tehseen Arbab"
 slug: "new-jersey-electricity-rate-changes-2026"
@@ -106,7 +106,7 @@ Net metering terms on this page were last reviewed on October 5, 2026.
 
 ## New Jersey Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts New Jersey's average residential price at 24.61¢/kWh in August 2026, down 0.4% from 24.70¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $246.10 (1,000 × 24.61¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts New Jersey's average residential price at 24.64¢/kWh in September 2026, up 5.7% from 23.32¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $246.40 (1,000 × 24.64¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 21, 2026: BPU May 21 order and SREC-II cut; Nov. 16, 2026: PSE&G October 1 rider changes.
 
@@ -117,5 +117,5 @@ The U.S. Energy Information Administration (EIA) puts New Jersey's average resid
 - NJBPU order on results (Feb. 12, 2026): https://www.nj.gov/bpu/pdf/boardorders/2026/20260212/2A%20ORDER%202026%20BGS%20Auction%20Results.pdf
 - PSE&G electric tariffs page: https://nj.pseg.com/aboutpseg/regulatorypage/electrictariffs
 - NJBPU staff presentation, Jurisdictional Survey of NEM Reforms, Stakeholder Workshop 1 (Nov. 19, 2024): https://nj.gov/bpu/pdf/publicnotice/19.11.2024%20Jurisdictional%20Survey%20of%20NEM%20Reforms%20-%20Stakeholder%20Workshop%201%5b1%5d%20%20-%20%20Read-Only.pdf
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
 - FirstEnergy, JCP&L rate proposal release (Aug. 7, 2026): https://investors.firstenergycorp.com/investor-materials/news-releases/news-details/2026/JCPL-Rate-Proposal-Delays-Bill-Impact-for-Residential-Customers-Until-2028-While-Supporting-Reliability-Investments/default.aspx

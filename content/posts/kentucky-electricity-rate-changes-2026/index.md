@@ -2,8 +2,8 @@
 title: "Kentucky Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/kentucky/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Line of transmission towers crossing open fields at dusk."
 imageCredit: "Photo by Alexandru Boicu on [Unsplash](https://unsplash.com/photos/landscape-photography-of-electric-towers-under-a-calm-blue-sky-h0z0ptvGVR8?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -74,7 +74,7 @@ We did not find the exact effective date of the new rates, the basic service cha
 
 ## Kentucky Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Kentucky's average residential price at 13.80¢/kWh in August 2026, up 5.3% from 13.10¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $138.00 (1,000 × 13.80¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Kentucky's average residential price at 13.54¢/kWh in September 2026, up 1.0% from 13.40¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $135.40 (1,000 × 13.54¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -82,4 +82,4 @@ The U.S. Energy Information Administration (EIA) puts Kentucky's average residen
 - [Kentucky Lantern, "LG&E/KU customers will pay more though not as much as utility wanted," Feb. 18, 2026](https://kentuckylantern.com/2026/02/18/lge-ku-customers-will-pay-more-though-not-as-much-as-utility-wanted/)
 - [Mountain Association, "LG&E-KU Rate Case Update"](https://mtassociation.org/energy/lge-ku-rate-case-update/)
 - [Joint Intervenors' motion for rehearing, Case 2025-00114, March 9, 2026](https://psc.ky.gov/pscecf/2025-00114/byron%40kyrc.org/03092026091010/2026-03-09-JI-motn-rehrg.pdf)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

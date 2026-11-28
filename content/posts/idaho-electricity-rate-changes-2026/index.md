@@ -2,8 +2,8 @@
 title: "Idaho Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/idaho/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Highway through dry open country with a line of power poles alongside."
 imageCredit: "Photo by Oscar Madison on [Unsplash](https://unsplash.com/photos/highway-with-cars-and-power-towers-dNhdEzZC8Ik?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -84,7 +84,7 @@ The January figures come from a financial news summary of Idaho Power's filing, 
 
 ## Idaho Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Idaho's average residential price at 13.37¢/kWh in August 2026, up 10.7% from 12.08¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $133.70 (1,000 × 13.37¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Idaho's average residential price at 14.39¢/kWh in September 2026, up 15.1% from 12.50¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $143.90 (1,000 × 14.39¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -92,4 +92,4 @@ The U.S. Energy Information Administration (EIA) puts Idaho's average residentia
 - [Investing.com, "Idaho Power receives approval for $110 million rate increase effective January 2026"](https://www.investing.com/news/sec-filings/idaho-power-receives-approval-for-110-million-rate-increase-effective-january-2026-93CH-4426399)
 - [Idaho Press, "Idaho Power proposal looks to increase residential power rates by 17%, focus on fixed charges"](https://www.idahopress.com/news/local/idaho-power-proposal-looks-to-increase-residential-power-rates-by-17-focus-on-fixed-charges/article_890b9906-7ace-4906-8dbc-e572a61f2900.html)
 - [Idaho Power, Schedule 6: Residential Service On-Site Generation](https://docs.idahopower.com/pdfs/aboutus/ratesregulatory/tariffs/313.pdf)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

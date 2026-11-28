@@ -80,7 +80,7 @@ Rates come from a State of Delaware news release and a local news report. We did
 
 ## Delaware Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Delaware's average residential price at 18.70¢/kWh in August 2026, up 11.0% from 16.85¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $187.00 (1,000 × 18.70¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Delaware's average residential price at 18.89¢/kWh in September 2026, up 4.1% from 18.14¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $188.90 (1,000 × 18.89¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 28, 2026: SB 239 signed June 10, 2026.
 
@@ -91,4 +91,4 @@ The U.S. Energy Information Administration (EIA) puts Delaware's average residen
 - [WBOC, "Delmarva Power expects higher bills for Delaware customers following new rates filing"](https://www.wboc.com/news/delmarva-power-expects-higher-bills-for-delaware-customers-following-new-rates-filing/article_d1083f96-f31a-47dd-8c7e-22e38bdafe92.html)
 - [Delaware Division of the Public Advocate, statement on Delmarva Power's SOS filing, April 9, 2026](https://publicadvocate.delaware.gov/2026/04/09/dpas-statement-on-delmarva-powers-sos-filing/)
 - [Delaware Public Media, "Net metering bill gains Delaware State Senate approval," March 17, 2026](https://www.delawarepublic.org/politics-government/2026-03-17/net-metering-bill-gains-delaware-state-senate-appproval)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

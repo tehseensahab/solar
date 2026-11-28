@@ -2,8 +2,8 @@
 title: "Louisiana Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/louisiana/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Wall of round analog electric meters mounted in rows on a gray metal panel."
 imageCredit: "Photo by Alexander Schimmeck on [Unsplash](https://unsplash.com/photos/white-and-black-electric-meter-k_-KlaENC-Q?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -75,7 +75,7 @@ We compared two months, January and May 2026. We did not review later months, so
 
 ## Louisiana Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Louisiana's average residential price at 12.87¢/kWh in August 2026, up 2.5% from 12.55¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $128.70 (1,000 × 12.87¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Louisiana's average residential price at 13.33¢/kWh in September 2026, up 8.1% from 12.33¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $133.30 (1,000 × 13.33¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -83,4 +83,4 @@ The U.S. Energy Information Administration (EIA) puts Louisiana's average reside
 - [Louisiana PSC, Residential Electric Bill Comparison, January 2026](https://lpsc.louisiana.gov/docs/utilities/Comparisons/Electric/Residential-Electric-Bill-Comparison-January-2026.pdf)
 - [Alliance for Affordable Energy, "Louisiana Public Service Commission Approves a Rate Change for Entergy Louisiana Customers," Aug. 14, 2024](https://www.all4energy.org/watchdog/lpsc-approves-ell-rate-change/)
 - [Alliance for Affordable Energy, "Confused about changes to net metering in Louisiana? Here's the deal"](https://www.all4energy.org/watchdog/confused-about-changes-to-net-metering-in-louisiana-heres-the-deal/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

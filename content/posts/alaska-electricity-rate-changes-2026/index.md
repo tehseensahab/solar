@@ -2,8 +2,8 @@
 title: "Alaska Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/alaska/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Residential street with parked cars and a transmission tower rising behind the houses."
 imageCredit: "Photo by Arlind Photography on [Unsplash](https://unsplash.com/photos/residential-street-with-parked-cars-houses-and-power-lines-zhRbFT87Gxo?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -77,7 +77,7 @@ GVEA information comes from its own rate case page. Chugach details come from an
 
 ## Alaska Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Alaska's average residential price at 29.41¢/kWh in August 2026, up 5.8% from 27.79¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $294.10 (1,000 × 29.41¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Alaska's average residential price at 28.00¢/kWh in September 2026, up 2.9% from 27.22¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $280.00 (1,000 × 28.00¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -85,4 +85,4 @@ The U.S. Energy Information Administration (EIA) puts Alaska's average residenti
 - [Alaska Energy Transparency Project, "The Chugach Rate Case: A Wrap Up"](https://www.akenergytransparency.org/news/the-chugach-rate-casea-wrap-up)
 - [Renewable Energy Alaska Project, Net Metering](https://alaskarenewableenergy.org/ppf/net-metering/)
 - [Anchorage Daily News, "Dunleavy backs bill to require changes to net metering for Railbelt utility customers," Feb. 26, 2026](https://www.adn.com/politics/alaska-legislature/2026/02/26/dunleavy-backs-bill-to-require-net-metering-for-railbelt-utility-customers/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

@@ -2,8 +2,8 @@
 title: "North Dakota Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/north-dakota/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Rooftop solar panels in a residential neighborhood with a rainbow over hills behind."
 imageCredit: "Photo by Lara John on [Unsplash](https://unsplash.com/photos/rainbow-over-a-suburban-neighborhood-with-solar-panels-VNIjztzKF_U?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -79,7 +79,7 @@ Figures come from the North Dakota Monitor. We did not open PSC orders. We did n
 
 ## North Dakota Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts North Dakota's average residential price at 13.31¢/kWh in August 2026, up 2.6% from 12.97¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $133.10 (1,000 × 13.31¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts North Dakota's average residential price at 14.29¢/kWh in September 2026, up 4.7% from 13.65¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $142.90 (1,000 × 14.29¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -88,4 +88,4 @@ The U.S. Energy Information Administration (EIA) puts North Dakota's average res
 - [Montana-Dakota Utilities, rate cases](https://www.montana-dakota.com/rates-services/rate-cases/)
 - [American Council for an Energy-Efficient Economy, State Policy Database: North Dakota](https://database.aceee.org/state/north-dakota)
 - [National Conference of State Legislatures, State Net Metering Policies](https://www.ncsl.org/energy/state-net-metering-policies)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

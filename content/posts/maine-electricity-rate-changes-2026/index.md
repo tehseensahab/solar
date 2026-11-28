@@ -2,8 +2,8 @@
 title: "Maine Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/maine/"
 date: 2026-10-04
-lastmod: 2026-11-22
-lastVerified: 2026-11-22
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Utility pole, transformer and power lines silhouetted against a deep red sky."
 imageCredit: "Photo by Chauanna Lima on [Unsplash](https://unsplash.com/photos/utility-pole-against-red-sky-3uHuJ1XYaWA?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -81,7 +81,7 @@ The PUC set the 2027 standard offer on Nov. 17, 2026. News reports citing the PU
 
 ## Maine Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Maine's average residential price at 32.11¢/kWh in August 2026, up 14.1% from 28.14¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $321.10 (1,000 × 32.11¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Maine's average residential price at 31.29¢/kWh in September 2026, up 12.2% from 27.88¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $312.90 (1,000 × 31.29¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 22, 2026: 2027 standard offer (CMP 13.63 cents from Jan. 1, 2027).
 
@@ -91,4 +91,4 @@ The U.S. Energy Information Administration (EIA) puts Maine's average residentia
 - [Maine PUC, Standard Offer Rates for Versant Power, Bangor Hydro District](https://www1.maine.gov/mpuc/regulated-utilities/electricity/standard-offer-rates/bhd)
 - [WGME, "Maine electric bills set to rise next year as PUC sets new Standard Offer rate"](https://wgme.com/news/i-team/maine-electric-bills-set-to-rise-next-year-as-puc-sets-new-standard-offer-rate)
 - [NuWatt Energy, "Maine Net Metering 2026: NEB Guide"](https://nuwattenergy.com/en/maine/net-metering-guide-2026)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

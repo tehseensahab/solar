@@ -2,7 +2,7 @@
 title: "Texas Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/texas/"
 date: 2026-09-30
-lastmod: 2026-11-20
+lastmod: 2026-11-28
 imageAlt: "Dark solar panels mounted on a brown tiled roof behind a green hedge."
 imageCredit: "Photo by Watt A Lot on [Unsplash](https://unsplash.com/photos/a-building-with-solar-panels-4Wl2YkDqHjU?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -23,7 +23,7 @@ faq:
     a: "In competitive areas, your retail electricity provider sets the energy rate, while your local utility charges a delivery fee regulated by the Public Utility Commission of Texas."
   - q: "How much did Oncor's rate case add to a bill?"
     a: "Oncor estimated about 3%, or $4.64 per month, for a customer using 1,000 kWh a month on a retail plan priced at 15 cents per kWh. New rates began June 1, 2026."
-lastVerified: 2026-11-20
+lastVerified: 2026-11-28
 ---
 
 No October 1, 2026 rate change had been announced for Oncor or CenterPoint as of September 29, 2026. The biggest recent change in North Texas was Oncor's new delivery rates, which began June 1, 2026. This article explains what changed and what could still affect your bill.
@@ -64,7 +64,7 @@ Watch for the outcome of Oncor's tracker request and for the surcharge line on y
 
 ## Texas Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Texas's average residential price at 15.91¢/kWh in August 2026, up 3.3% from 15.40¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $159.10 (1,000 × 15.91¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Texas's average residential price at 15.91¢/kWh in September 2026, up 0.9% from 15.77¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $159.10 (1,000 × 15.91¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 20, 2026: Oncor delivery charges from Oct. 4 and temporary surcharge.
 
@@ -73,4 +73,4 @@ The U.S. Energy Information Administration (EIA) puts Texas's average residentia
 - Oncor rate case page: https://www.oncor.com/content/oncorwww/us/en/home/rate-case.html
 - Oncor first-quarter 2026 results: https://www.prnewswire.com/news-releases/oncor-reports-first-quarter-2026-results-302764848.html
 - Public Utility Commission of Texas: https://www.puc.texas.gov
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

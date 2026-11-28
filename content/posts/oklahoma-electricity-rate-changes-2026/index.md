@@ -80,7 +80,7 @@ PSO figures come from PSO and commission statements reported by KTUL and GCN, ea
 
 ## Oklahoma Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Oklahoma's average residential price at 14.82¢/kWh in August 2026, up 2.8% from 14.42¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $148.20 (1,000 × 14.82¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Oklahoma's average residential price at 15.22¢/kWh in September 2026, up 2.2% from 14.89¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $152.20 (1,000 × 15.22¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 28, 2026: PSO rate case decided Nov. 5 (2-1 vote); typical 1,100 kWh bill about $5.80 a month below interim rates from December billing (PSO); PSO says no residential refund of interim collections (commission has not confirmed); settlement and refund estimate removed.
 
@@ -95,4 +95,4 @@ The U.S. Energy Information Administration (EIA) puts Oklahoma's average residen
 - [AARP Oklahoma, "AARP Oklahoma Statement on PSO Rate Case Outcome"](https://www.aarp.org/states/oklahoma/aarp-oklahoma-statement-on-pso-rate-case/)
 - [KTUL, "OG&E files first rate review with Oklahoma Corporation Commission since 2023," Oct. 1, 2026](https://ktul.com/news/local/oge-files-first-rate-review-with-oklahoma-corporation-commission-since-2023-10-01-2026)
 - [Oklahoma Corporation Commission, Net Metering in Oklahoma](https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/netmetering.html)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

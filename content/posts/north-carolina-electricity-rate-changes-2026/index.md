@@ -2,8 +2,8 @@
 title: "North Carolina Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/north-carolina/"
 date: 2026-10-04
-lastmod: 2026-11-23
-lastVerified: 2026-11-23
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Cream-sided house with a two-car garage and solar panels on its roof, framed by trees."
 imageCredit: "Photo by Maverick Frame on [Unsplash](https://unsplash.com/photos/a-house-with-solar-panels-a-garage-and-green-landscaping-_Y4Uu2ORpe4?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -129,7 +129,7 @@ We could not open Duke Energy's tariff sheets or the commission's docket files d
 
 ## North Carolina Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts North Carolina's average residential price at 14.95¢/kWh in August 2026, up 2.5% from 14.59¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $149.50 (1,000 × 14.95¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts North Carolina's average residential price at 15.41¢/kWh in September 2026, up 2.2% from 15.08¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $154.10 (1,000 × 15.41¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 23, 2026: commission approved both Duke settlements (Nov. 16 orders).
 
@@ -148,4 +148,4 @@ The U.S. Energy Information Administration (EIA) puts North Carolina's average r
 - [NC Local, "Duke Energy wants an 18% rate hike for NC customers," June 5, 2026](https://nclocal.org/2026/06/05/duke-energy-rate-hike/)
 - [NC Sustainable Energy Association, "Understanding Solar Net Metering Changes Impacting Duke Energy Customers"](https://www.energync.org/blog/understanding-solar-net-metering-changes-impacting-duke-energy-customers/)
 - [Southern Energy Management, "Duke Energy Net Metering 2026," updated Sept. 8, 2026](https://southern-energy.com/north-carolina-net-metering-update/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

@@ -2,8 +2,8 @@
 title: "Arizona Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/arizona/"
 date: 2026-10-04
-lastmod: 2026-11-20
-lastVerified: 2026-11-20
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "Suburban homes at dusk with solar panels on a tile roof."
 imageCredit: "Photo by Vivint Solar on [Unsplash](https://unsplash.com/photos/a-house-with-a-solar-panel-on-the-roof-_ciUqT1HEuY?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -92,7 +92,7 @@ All APS and TEP figures here are requests, not approved rates. The ACC's docket 
 
 ## Arizona Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Arizona's average residential price at 15.05¢/kWh in August 2026, down 0.3% from 15.09¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $150.50 (1,000 × 15.05¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Arizona's average residential price at 14.92¢/kWh in September 2026, down 2.2% from 15.26¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $149.20 (1,000 × 14.92¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 20, 2026: ACC approval of TEP rates (about +9.4% Basic plan from Dec. 1); Oct. 28, 2026: ALJ recommended order (about +11.2%).
 
@@ -108,4 +108,4 @@ The U.S. Energy Information Administration (EIA) puts Arizona's average resident
 - [AZ Luminaria, "TEP rate case: What Tucson customers need to know," May 25, 2026](https://azluminaria.org/2026/05/25/tep-rate-case-what-tucson-customers-need-to-know/)
 - [ABC15, "Critics: Arizona Corporation Commission rushed vote on APS rate case," Feb. 2024](https://www.abc15.com/news/local-news/critics-arizona-corporation-commission-rushed-vote-on-aps-rate-case)
 - [SolarFY, "Arizona Net Metering & Solar Buyback Rates in 2026"](https://mysolarfy.com/arizona-net-billing-2026/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

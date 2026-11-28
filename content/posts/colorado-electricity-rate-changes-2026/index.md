@@ -2,8 +2,8 @@
 title: "Colorado Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/colorado/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "House with a metal roof and rooftop solar panels surrounded by dense green trees."
 imageCredit: "Photo by Jordi Villanova on [Unsplash](https://unsplash.com/photos/a-house-with-a-solar-panel-on-the-roof-2eeam_HMvIk?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -67,11 +67,11 @@ Figures come from the PUC's news release. We did not find the approved return on
 
 ## Colorado Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Colorado's average residential price at 17.17¢/kWh in August 2026, up 5.9% from 16.21¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $171.70 (1,000 × 17.17¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Colorado's average residential price at 17.88¢/kWh in September 2026, up 8.4% from 16.49¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $178.80 (1,000 × 17.88¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
 - [Colorado PUC, "PUC Cuts Xcel Energy's Electric Rate Request and Expands Consumer Protections"](https://puc.colorado.gov/press-release/puc-cuts-xcel-energys-electric-rate-request-and-expands-consumer-protections)
 - [The Colorado Sun, "Colorado residential electric bills will rise $5 per month, about half what Xcel requested," Aug. 20, 2026](https://coloradosun.com/2026/08/20/electric-bills-increase-xcel-energy-colorado/)
 - [EnergySage, "Xcel Energy Net Metering"](https://www.energysage.com/local-data/net-metering/xcel-energy/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

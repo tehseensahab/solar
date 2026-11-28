@@ -2,8 +2,8 @@
 title: "Connecticut Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/connecticut/"
 date: 2026-10-04
-lastmod: 2026-11-12
-lastVerified: 2026-11-12
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 imageAlt: "House with solar panels on a tiled roof behind a garden with lavender and shrubs."
 imageCredit: "Photo by Watt A Lot on [Unsplash](https://unsplash.com/photos/a-house-with-solar-panels-gqpuuF3a2tY?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -91,7 +91,7 @@ Rates come from the Connecticut Mirror, the governor's announcement and the Offi
 
 ## Connecticut Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Connecticut's average residential price at 24.51¢/kWh in August 2026, down 18.8% from 30.17¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $245.10 (1,000 × 24.51¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Connecticut's average residential price at 27.09¢/kWh in September 2026, down 10.9% from 30.41¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $270.90 (1,000 × 27.09¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 12, 2026: Eversource 2027 distribution request (Docket 26-05-10).
 
@@ -103,4 +103,4 @@ The U.S. Energy Information Administration (EIA) puts Connecticut's average resi
 - [Connecticut Mirror, "CT public benefits charge cut; electricity rates to fall by nearly 15%," April 22, 2026](https://ctmirror.org/2026/04/22/pura-cut-public-benefits-charge-electric-bills/)
 - [Connecticut Office of Consumer Counsel, "Understand your electric bill"](https://portal.ct.gov/occ/knowledge-base/articles/electricity/understand-your-electric-bill?language=en_US)
 - [Eversource, Connecticut Residential Solar Incentives](https://www.eversource.com/residential/save-money-energy/clean-energy-options/solar-energy/solar-incentives)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

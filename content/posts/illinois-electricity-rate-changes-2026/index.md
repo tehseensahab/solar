@@ -3,8 +3,8 @@ title: "Illinois Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/illinois/"
 seoTitle: "ComEd and Ameren Illinois Rates, October 2026: New Supply Prices"
 date: 2026-09-30
-lastmod: 2026-11-18
-lastVerified: 2026-11-18
+lastmod: 2026-11-28
+lastVerified: 2026-11-28
 draft: false
 author: "Tehseen Arbab"
 slug: "illinois-electricity-rate-changes-2026"
@@ -89,7 +89,7 @@ Neither utility has published a single "typical bill" estimate that we could ver
 
 ## Illinois Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Illinois's average residential price at 19.32¢/kWh in August 2026, up 7.2% from 18.03¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $193.20 (1,000 × 19.32¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Illinois's average residential price at 19.14¢/kWh in September 2026, up 0.7% from 19.01¢ in September 2025. The U.S. average was 18.17¢. At 1,000 kWh that works out to $191.40 (1,000 × 19.14¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 18, 2026: net billing statute and ComEd export example.
 
@@ -101,4 +101,4 @@ The U.S. Energy Information Administration (EIA) puts Illinois's average residen
 - Citizens Utility Board, Ameren non-summer 2025 price (Oct. 1, 2025): https://www.citizensutilityboard.org/blog/2025/10/01/cub-alerts-ameren-illinois-customers-utilitys-price-for-electricity-has-dropped-31-percent-as-of-october-1st/
 - Illinois Shines, Consumer FAQs: https://illinoisshines.com/faqs/
 - DSIRE, Illinois Net Billing: https://programs.dsireusa.org/system/program/detail/2700/net-billing
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (September 2026 data, released November 24, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
