@@ -1,3 +1,26 @@
+# Fact-check: we-energies-rate-increase-2027 (update 2026-11-29)
+
+Type: sourced update (both weekly limits full: timely 5/3, evergreen 4/4). Independent fact-checker subagent; re-fetched PSC release, WPR, Wisconsin Watch, WEC 8-K (all worked).
+
+| Claim | Source | Verdict |
+|---|---|---|
+| PSC voted Nov. 5, 2026 (preliminary, verbal); final order "will be posted to ERF in the coming weeks" | psc.wi.gov 11.06.2026PressRelease.PDF | VERIFIED |
+| PSC "approved rate changes" Nov. 5 | WEC 8-K wec-20261105.htm | VERIFIED |
+| Base electric increase cut to 3.9% (2027) / 3.5% (2028) from 4.6% / 4.5% | WPR Nov. 6 (upd. Nov. 9): "The PSC reduced the size of the hike to 3.9 percent in 2027 and 3.5 percent in 2028"; "a 4.6 percent increase to base electric rates in 2027" | QUALIFIED (news; first draft wrongly called the % WEC estimates, fixed) |
+| Typical residential +$7-8 (2027), +$6-7 (2028) | WPR, "estimates provided by WEC Energy Group"; Wisconsin Watch | QUALIFIED (company estimate, no kWh basis) |
+| ROE 9.8% -> 9.5% (9.9% requested) | WPR; Wisconsin Watch | VERIFIED |
+| ~7% over two years | Wisconsin Watch: "roughly 7% increase" | QUALIFIED |
+| ESM change; "also authorized the return of more than $25 million to We Energies customers" (electric/gas and timing not stated) | PSC release | VERIFIED (first draft tied $25M to ESM too tightly, fixed) |
+| Board of director expenses removed; LIFT eligibility expanded | PSC release | VERIFIED |
+| Request figures ($14.67, $13.35, $8.69, 4.7%/$175.8M incl. fuel, 4.5%/$179.6M) | we-energies.com/olb/26/2026-05-we-rr.pdf (verified Oct. 31) | VERIFIED |
+| Arithmetic: 157.46, 166.15, ~22; 13-15 sum | recomputed | VERIFIED |
+
+Fixes applied: % attribution; 2027 base-rate comparator 4.6% (not 4.7% incl. fuel); $25M wording; "well below" -> "less than"; removed $13-15 vs $22 comparison; Jan. 2027 marked company expectation. Removed: none.
+Dates: lastmod/lastVerified 2026-11-07 -> 2026-11-29 (figures changed: status, base %, ROE, $25M). Old "Update, Nov. 7" note folded into body; Changes line added.
+Not done: title still says "$14.67 a Month Requested" (title changes not permitted unattended; proposed to owner).
+
+---
+
 # Fact-check: we-energies-rate-increase-2027
 
 Checked October 31, 2026. Byline Craig Leslie. Independent fact-check by a separate agent (5 re-fetches across both of today's articles: We Energies requested-rates notice, We Energies 2026 rates brochure, EIA gasoline page, WPR Nov. 2024, CUB rate-hike page); findings applied. Counts: 22 verified, 9 qualified, 6 not verified (all rewritten or removed).
