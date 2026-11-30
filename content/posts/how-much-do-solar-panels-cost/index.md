@@ -91,7 +91,7 @@ Leases and power purchase agreements (PPAs), where a company owns the system, ha
 4. **Compare like with like.** Same size, similar panels and inverters, and the same production estimate.
 5. **Run the payback.** A fair price still has to pay off at your electric rate.
 
-Our guide to [comparing solar quotes](/posts/how-to-compare-solar-quotes/) walks through eight numbers to check on every proposal, and our [solar payback guide](/posts/solar-payback-period-without-federal-tax-credit/) shows how to work out the break-even year without the federal credit.
+Our guide to [comparing solar quotes](/posts/how-to-compare-solar-quotes/) walks through eight numbers to check on every proposal, and our [solar payback guide](/posts/solar-payback-period-without-federal-tax-credit/) shows how to work out the break-even year without the federal credit. For the whole decision in one place, see [is solar worth it in 2026?](/posts/is-solar-worth-it/)
 
 ## Sources and verification
 

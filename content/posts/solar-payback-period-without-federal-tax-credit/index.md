@@ -121,6 +121,8 @@ Panel warranties typically run 20 to 25 years according to NREL, so a payback be
 5. Compute first-year savings with the formula above, then divide the full contract price by it.
 6. Compare that with the payback on the installer's proposal. If theirs is much shorter, ask which rate escalation and export credit they assumed.
 
+If you are still deciding whether to go solar at all, our [is solar worth it guide](/posts/is-solar-worth-it/) puts payback next to the other questions that matter.
+
 ## Limitations
 
 The example uses one national median price from a single marketplace, one assumed production figure and a national average rate. Real quotes, roofs and tariffs vary widely. The 2% rate growth is an assumption, not a forecast. We did not model batteries, loans, taxes on savings, home value or state incentives. Nothing here is a guarantee of savings or personal financial or tax advice.
