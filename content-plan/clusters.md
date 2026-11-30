@@ -16,7 +16,7 @@ Cluster 7 (appliance running costs) is closed to new pages: improve and interlin
 ---
 
 ## 1. Solar buying decision
-Pillar: [ ] `is-solar-worth-it` — Is solar worth it in 2026? A decision guide (cost, payback, rates, export rules, financing)
+Pillar: [x] is-solar-worth-it (`is-solar-worth-it`) — Is solar worth it in 2026? A decision guide (cost, payback, rates, export rules, financing)
 
 Existing: how-much-do-solar-panels-cost, how-many-solar-panels-do-i-need, solar-payback-period-without-federal-tax-credit, solar-lease-vs-buy, solar-loans-2026, how-to-compare-solar-quotes, solar-installation-timeline, replace-roof-before-solar, solar-installer-out-of-business, do-solar-panels-increase-home-value, selling-a-house-with-a-solar-lease, hoa-solar-panel-rules, solar-panels-in-winter, solar-panels-power-outage, community-solar-vs-rooftop-solar
 

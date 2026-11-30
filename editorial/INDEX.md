@@ -1,6 +1,6 @@
 # Editorial index
 
-One row per post. Build-time source of truth for topic planning; update with every published post. Primary keyword for older posts is derived from the slug unless set. State pages live at /posts/<state>-electricity-rate-changes-2026/ (the /rates/<state>/ move was reverted Nov 1, 2026; /rates/ URLs 301 back).
+One row per post. Build-time source of truth for topic planning; update with every published post. Primary keyword for older posts is derived from the slug unless set. State pages live at /rates/<state>/ (since Nov 28, 2026; old /posts/<state>-electricity-rate-changes-2026/ URLs 301 there). See editorial/README.md.
 
 slug | title | date | category | state | primary keyword | url
 --- | --- | --- | --- | --- | --- | ---
@@ -176,3 +176,4 @@ electric-fireplace-cost-to-run | Electric Fireplace Cost to Run: Per Hour, Month
 hoa-solar-panel-rules | HOA Solar Panel Rules: What Your HOA Can and Cannot Ban | 2026-11-26 | costs-incentives | published | hoa solar panel rules | /posts/hoa-solar-panel-rules/
 pacific-gas-electric-rate-increase-2027 | PG&E Rate Increase 2027: $456M Interim Hike Starts Jan. 1 | 2026-11-27 | news | published | pg&e rate increase 2027 | /posts/pacific-gas-electric-rate-increase-2027/
 dehumidifier-cost-to-run | Dehumidifier Cost to Run: Per Hour, Day and Month | 2026-11-27 | electric-rates | published | dehumidifier cost to run | /posts/dehumidifier-cost-to-run/
+is-solar-worth-it | Is Solar Worth It in 2026? A Decision Guide | 2026-11-30 | costs-incentives | published | is solar worth it | /posts/is-solar-worth-it/
