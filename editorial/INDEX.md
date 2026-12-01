@@ -177,3 +177,4 @@ hoa-solar-panel-rules | HOA Solar Panel Rules: What Your HOA Can and Cannot Ban 
 pacific-gas-electric-rate-increase-2027 | PG&E Rate Increase 2027: $456M Interim Hike Starts Jan. 1 | 2026-11-27 | news | published | pg&e rate increase 2027 | /posts/pacific-gas-electric-rate-increase-2027/
 dehumidifier-cost-to-run | Dehumidifier Cost to Run: Per Hour, Day and Month | 2026-11-27 | electric-rates | published | dehumidifier cost to run | /posts/dehumidifier-cost-to-run/
 is-solar-worth-it | Is Solar Worth It in 2026? A Decision Guide | 2026-11-30 | costs-incentives | published | is solar worth it | /posts/is-solar-worth-it/
+solar-contract-red-flags | Solar Contract Red Flags and Your Right to Cancel | 2026-12-01 | costs-incentives | published | solar contract red flags | /posts/solar-contract-red-flags/

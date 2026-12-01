@@ -21,8 +21,8 @@ Pillar: [x] is-solar-worth-it (`is-solar-worth-it`) — Is solar worth it in 202
 Existing: how-much-do-solar-panels-cost, how-many-solar-panels-do-i-need, solar-payback-period-without-federal-tax-credit, solar-lease-vs-buy, solar-loans-2026, how-to-compare-solar-quotes, solar-installation-timeline, replace-roof-before-solar, solar-installer-out-of-business, do-solar-panels-increase-home-value, selling-a-house-with-a-solar-lease, hoa-solar-panel-rules, solar-panels-in-winter, solar-panels-power-outage, community-solar-vs-rooftop-solar
 
 Gaps:
-- [ ] `solar-ppa-explained` — Solar power purchase agreements: escalators, buyout, transfer on sale
-- [ ] `solar-contract-red-flags` — Solar contract red flags and how cancellation (cooling-off) rights work
+- [ ] `solar-ppa-explained` — Solar power purchase agreements: escalators, buyout, transfer on sale (dup check 2026-12-01: largely answered by solar-lease-vs-buy "Power Purchase Agreements", how-to-compare-solar-quotes §7 and selling-a-house-with-a-solar-lease; skipped. Owner: drop this row or narrow it, e.g. to PPA buyout pricing)
+- [x] solar-contract-red-flags — Solar contract red flags and how cancellation (cooling-off) rights work
 - [ ] `solar-panel-warranties-explained` — Product vs performance vs workmanship warranties
 - [ ] `solar-permit-interconnection-pto` — Permits, inspection, interconnection and permission to operate
 - [ ] `solar-production-per-kw` — How much a 1 kW system produces by region (NREL PVWatts method)
