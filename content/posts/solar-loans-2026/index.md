@@ -93,7 +93,7 @@ What it means for you:
 
 Often, but only for a short window. The Federal Trade Commission's Cooling-Off Rule "gives you three days to cancel certain sales made at your home, workplace, or dormitory," including when "you invite a salesperson to make a presentation in your home." Your "right to cancel for a full refund lasts until midnight of the third business day after the sale." Saturdays count as business days; Sundays and federal holidays do not.
 
-To cancel, sign and date the cancellation form and mail it so it is postmarked before the deadline, or send your own letter if you were not given a form. The FTC suggests certified mail. The rule does not cover sales under $25 at your home, or sales involving real estate, insurance or securities, and your state may have its own rules. If you are unsure whether it applies to your contract, ask your state attorney general's consumer office or a lawyer.
+To cancel, sign and date the cancellation form and mail it so it is postmarked before the deadline, or send your own letter if you were not given a form. The FTC suggests certified mail. The rule does not cover sales under $25 at your home, or sales involving real estate, insurance or securities, and your state may have its own rules. If you are unsure whether it applies to your contract, ask your state attorney general's consumer office or a lawyer. Our guide to [solar contract red flags and cancellation rights](/posts/solar-contract-red-flags/) walks through a deadline example and longer state windows such as California's.
 
 **Who this is for:** homeowners being offered installer-arranged solar financing, and borrowers who signed a solar loan expecting a federal tax credit. It does not cover leases, PPAs or community solar subscriptions in detail.
 

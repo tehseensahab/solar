@@ -104,6 +104,7 @@ In those cases, look at [community solar vs. rooftop solar](/posts/community-sol
 4. **Get at least three quotes** and convert each to price per watt, using the same system size where possible.
 5. **Run the per-kW test above** with your own numbers, then compare the payback with how long you expect to stay.
 6. **Price the financing separately:** cash, loan (with any dealer fee), lease and PPA for the same system.
+7. **Read the contract before you sign.** Our list of [solar contract red flags](/posts/solar-contract-red-flags/) covers dealer fees, escalators and how long you have to cancel.
 
 If the payback is comfortably shorter than your expected stay and the quote is near or below the median price, solar is likely worth it for you. If it is close, the export credit and the financing terms usually decide it.
 
