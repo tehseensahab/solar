@@ -178,3 +178,4 @@ pacific-gas-electric-rate-increase-2027 | PG&E Rate Increase 2027: $456M Interim
 dehumidifier-cost-to-run | Dehumidifier Cost to Run: Per Hour, Day and Month | 2026-11-27 | electric-rates | published | dehumidifier cost to run | /posts/dehumidifier-cost-to-run/
 is-solar-worth-it | Is Solar Worth It in 2026? A Decision Guide | 2026-11-30 | costs-incentives | published | is solar worth it | /posts/is-solar-worth-it/
 solar-contract-red-flags | Solar Contract Red Flags and Your Right to Cancel | 2026-12-01 | costs-incentives | published | solar contract red flags | /posts/solar-contract-red-flags/
+eversource-ui-supply-rates-january-2027 | Eversource and UI Supply Rates Jan. 2027: 29%, 31% Filed | 2026-12-02 | news | published | eversource ui supply rate january 2027 | /posts/eversource-ui-supply-rates-january-2027/
