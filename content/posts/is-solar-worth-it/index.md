@@ -52,7 +52,7 @@ For a benchmark, the U.S. Energy Information Administration (EIA) forecast an av
 
 Output per kW of panels is about half again higher in the sunniest locations than in the cloudiest, before shade and roof angle. NREL's 2023 Annual Technology Baseline models a 7.9 kW rooftop system and gives first-year capacity factors from 12.7% in the lowest-sunshine class to 19.6% in the sunniest. Multiplied by the 8,760 hours in a year, that is roughly 1,110 to 1,720 kWh per kW of panels a year (our arithmetic). A DOE guide to solar performance uses 1,500 kWh per kW per year in a worked example, which falls within that range.
 
-Your roof's direction, tilt and shade can push your number below your region's. Ask every installer for the expected first-year kWh and divide it by the system size in kW; a figure well above your region's range is a reason to ask how it was calculated. Output also changes with the seasons: see [solar panels in winter](/posts/solar-panels-in-winter/).
+Your roof's direction, tilt and shade can push your number below your region's; see [how much output each roof direction and shade costs](/posts/roof-direction-shading-solar/). Ask every installer for the expected first-year kWh and divide it by the system size in kW; a figure well above your region's range is a reason to ask how it was calculated. Output also changes with the seasons: see [solar panels in winter](/posts/solar-panels-in-winter/).
 
 ## What does a system cost now that 25D is gone?
 
