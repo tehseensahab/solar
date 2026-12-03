@@ -79,7 +79,7 @@ The mid-range answer is close to what installers actually build. Lawrence Berkel
 
 ## Check the Roof
 
-At about 21 square feet per panel (1,722 × 1,134 mm), 19 panels cover roughly 400 square feet of panel surface. Real layouts need more: gaps between rows, fire-code setbacks from ridges and edges, and space around vents and skylights. In the U.S., south-facing roofs usually produce the most per panel and east- or west-facing roofs less, so you need more panels for the same kWh. If your roof is nearing the end of its life, read our guide on [whether to replace your roof before solar](/posts/replace-roof-before-solar/).
+At about 21 square feet per panel (1,722 × 1,134 mm), 19 panels cover roughly 400 square feet of panel surface. Real layouts need more: gaps between rows, fire-code setbacks from ridges and edges, and space around vents and skylights. In the U.S., south-facing roofs usually produce the most per panel and east- or west-facing roofs less, so you need more panels for the same kWh. Our guide to [solar panel direction and shade](/posts/roof-direction-shading-solar/) puts numbers on the difference. If your roof is nearing the end of its life, read our guide on [whether to replace your roof before solar](/posts/replace-roof-before-solar/).
 
 ## When a Smaller System Makes More Sense
 

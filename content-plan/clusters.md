@@ -23,10 +23,10 @@ Existing: how-much-do-solar-panels-cost, how-many-solar-panels-do-i-need, solar-
 Gaps:
 - [ ] `solar-ppa-explained` — Solar power purchase agreements: escalators, buyout, transfer on sale (dup check 2026-12-01: largely answered by solar-lease-vs-buy "Power Purchase Agreements", how-to-compare-solar-quotes §7 and selling-a-house-with-a-solar-lease; skipped. Owner: drop this row or narrow it, e.g. to PPA buyout pricing)
 - [x] solar-contract-red-flags — Solar contract red flags and how cancellation (cooling-off) rights work
-- [ ] `solar-panel-warranties-explained` — Product vs performance vs workmanship warranties
-- [ ] `solar-permit-interconnection-pto` — Permits, inspection, interconnection and permission to operate
-- [ ] `solar-production-per-kw` — How much a 1 kW system produces by region (NREL PVWatts method)
-- [ ] `roof-direction-shading-solar` — Roof orientation, tilt and shading: how much output you lose
+- [ ] `solar-panel-warranties-explained` — Product vs performance vs workmanship warranties (dup check 2026-12-03: three warranty types, performance math and inverter warranties already in how-long-do-solar-panels-last "What Panel Warranties Cover"; skipped. Owner: drop or narrow, e.g. to making a warranty claim)
+- [ ] `solar-permit-interconnection-pto` — Permits, inspection, interconnection and permission to operate (dup check 2026-12-03: steps, medians and PTO covered by solar-installation-timeline; skipped)
+- [ ] `solar-production-per-kw` — How much a 1 kW system produces by region (NREL PVWatts method) (2026-12-03: national kWh/kW by NREL class already in how-many-solar-panels-do-i-need Step 2; a by-region table needs PVWatts runs we cannot source here; skipped)
+- [x] roof-direction-shading-solar — Roof orientation, tilt and shading: how much output you lose
 
 ## 2. Net metering & export credits
 Pillar: net-metering-state-guide (exists; expand into the hub: link every item below and every state-specific net metering post)
