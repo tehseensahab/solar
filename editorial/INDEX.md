@@ -180,3 +180,4 @@ is-solar-worth-it | Is Solar Worth It in 2026? A Decision Guide | 2026-11-30 | c
 solar-contract-red-flags | Solar Contract Red Flags and Your Right to Cancel | 2026-12-01 | costs-incentives | published | solar contract red flags | /posts/solar-contract-red-flags/
 eversource-ui-supply-rates-january-2027 | Eversource and UI Supply Rates Jan. 2027: 29%, 31% Filed | 2026-12-02 | news | published | eversource ui supply rate january 2027 | /posts/eversource-ui-supply-rates-january-2027/
 roof-direction-shading-solar | Solar Panel Direction and Shade: How Much Output You Lose | 2026-12-03 | equipment | published | solar panel direction | /posts/roof-direction-shading-solar/
+avoided-cost-rate-explained | Avoided Cost Rate: Why Solar Export Credits Pay So Little | 2026-12-04 | costs-incentives | published | avoided cost rate | /posts/avoided-cost-rate-explained/

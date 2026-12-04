@@ -85,7 +85,7 @@ Export credits are only part of a solar tariff. Fixed charges come off savings n
 
 ## How Export Credits Are Set
 
-Most low export rates are tied to "avoided cost": what the utility would otherwise pay to generate or buy that energy. A few details from the tariffs:
+Most low export rates are tied to "avoided cost": what the utility would otherwise pay to generate or buy that energy. Our [avoided cost rate explainer](/posts/avoided-cost-rate-explained/) covers how those formulas work. A few details from the tariffs:
 
 - **AES Indiana:** the average marginal price of energy the utility paid in the most recent calendar year, multiplied by 1.25. It resets every year.
 - **Georgia Power:** an annual Solar Avoided Cost Rate (3.2188¢ for 2026) plus a 4¢ adder approved in its 2022 rate case.

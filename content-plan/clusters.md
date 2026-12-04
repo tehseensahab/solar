@@ -34,8 +34,8 @@ Pillar: net-metering-state-guide (exists; expand into the hub: link every item b
 Existing: solar-export-credit-rates-by-utility-2026, net-metering-true-up, time-of-use-rates-and-solar, fixed-charges-and-solar-savings, illinois-net-metering-changes, maryland-net-metering-changes-2027, new-jersey-net-metering-2026, rhode-island-net-metering-2026, fpl-net-metering, duke-energy-florida-net-metering, duke-energy-net-metering-nc-2027, colorado-springs-utilities-net-metering-changes-2026, ohio-net-metering-rule-review-2026
 
 Gaps:
-- [ ] `net-metering-vs-net-billing` — Net metering vs net billing: what an exported kWh is worth
-- [ ] `avoided-cost-rate-explained` — What "avoided cost" means on a solar export tariff
+- [ ] `net-metering-vs-net-billing` — Net metering vs net billing: what an exported kWh is worth (dup check 2026-12-04: answered by solar-export-credit-rates-by-utility-2026 "Three Structures Behind the Numbers" and its worked value table; skipped)
+- [x] avoided-cost-rate-explained — What "avoided cost" means on a solar export tariff
 - [ ] `net-metering-grandfathering` — How grandfathering works when a state changes the rules
 - [ ] `self-consumption-solar-sizing` — Sizing solar for self-consumption under low export credits
 
