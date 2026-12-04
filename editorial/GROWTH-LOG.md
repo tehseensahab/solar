@@ -30,7 +30,8 @@ quality, not duplicates. Priority is earning real referring links, not publishin
   updates it), "Use this data" citation block, Dataset schema (CC BY 4.0). Layout change approved by the owner in chat, Dec 4.
 
 **Links.** Outreach started Dec 4: local energy/consumer reporters in the 10 states with the largest year-over-year increases.
-Pitch drafts and target list: `editorial/outreach/2026-12-rate-tracker.md`. Sent: 0. Replies: 0. Links won: 0.
+Pitch drafts and target list: `editorial/outreach/2026-12-rate-tracker.md`. Sent: 2 (Dec 4: Civil Beat, Columbus Dispatch; from Gmail, signed editorial@). Replies: 0. Links won: 0.
+Tracker live Dec 4 (PR #100); CSV verified 200.
 
 **Next.**
 - Request indexing for `/rates/` and `/rates/florida/` in the GSC UI.
