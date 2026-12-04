@@ -73,3 +73,5 @@ statewide average mixes all utilities. "Highest price in the Midwest", "second-h
 
 | Date | State | Reporter | Sent via | Reply | Link won |
 |---|---|---|---|---|---|
+| 2026-12-04 | Hawaii | Stewart Yerton, Civil Beat | Gmail (tehseenchaudhry40@gmail.com) | — | — |
+| 2026-12-04 | Ohio | Samantha Hendrickson, Columbus Dispatch | Gmail (tehseenchaudhry40@gmail.com) | — | — |
