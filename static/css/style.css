@@ -438,3 +438,11 @@ a:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
 .calc .load-row .unit { height: 40px; }
 @media (max-width: 560px) { .calc .load-head, .calc .load-row { grid-template-columns: 1fr 1fr; } .calc .load-head span:first-child { display: none; } .calc .load-name { grid-column: 1 / -1; } }
 .calc-hub-sub{margin:2.5rem 0 1rem;font-size:1.25rem}
+
+/* /rates/ tracker: sortable table */
+.post-body table.sortable th button { all: unset; cursor: pointer; font-weight: 600; }
+.post-body table.sortable th button:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.post-body table.sortable th button::after { content: " ↕"; opacity: .45; font-size: .8em; }
+.post-body table.sortable th[aria-sort="ascending"] button::after { content: " ↑"; opacity: 1; }
+.post-body table.sortable th[aria-sort="descending"] button::after { content: " ↓"; opacity: 1; }
+.post-body table.sortable td:not(:first-child), .post-body table.sortable th:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
