@@ -23,25 +23,75 @@
 </section>
 {{- end }}
 {{ with site.Data.eia_prices }}
-<section class="section wrap post-body">
+{{- $e := . }}
+{{- $rows := slice }}
+{{- range sort site.Data.states "name" }}
+{{- $s := . }}
+{{- with index $e.states .slug }}
+{{- $c26 := float .y2026 }}{{ $c25 := float .y2025 }}
+{{- $dc := sub $c26 $c25 }}
+{{- $pct := mul (div $dc $c25) 100 }}
+{{- $page := site.GetPage (printf "/posts/%s-electricity-rate-changes-2026" $s.slug) }}
+{{- $url := "" }}{{ $rel := "" }}{{ with $page }}{{ $url = .Permalink }}{{ $rel = .RelPermalink }}{{ end }}
+{{- $rows = $rows | append (dict "name" $s.name "abbr" $s.abbr "region" $s.region "slug" $s.slug "c26" $c26 "c25" $c25 "dc" $dc "pct" $pct "change" .change "bill" .bill "dbill" (mul $dc 10) "url" $url "rel" $rel) }}
+{{- end }}
+{{- end }}
+{{- /* rank 1 = highest average price */}}
+{{- $byPrice := sort $rows "c26" "desc" }}
+{{- $rank := dict }}{{ range $i, $r := $byPrice }}{{ $rank = merge $rank (dict $r.slug (add $i 1)) }}{{ end }}
+{{- /* downloadable CSV, built from the same data on every deploy */}}
+{{- $csv := printf "state,abbr,region,rank_by_price,price_cents_per_kwh_%s,price_cents_per_kwh_%s,change_cents_per_kwh,change_percent,cost_of_1000_kwh_usd,change_in_cost_of_1000_kwh_usd,data_month,year_ago_month,eia_release_date,source,solar_examiner_page\n" (replace (lower $e.month) " " "_") (replace (lower $e.prev_month) " " "_") }}
+{{- range $rows }}
+{{- $csv = printf "%s%s,%s,%s,%d,%.2f,%.2f,%.2f,%.1f,%.2f,%.2f,%s,%s,%s,\"%s\",%s\n" $csv .name .abbr .region (index $rank .slug) .c26 .c25 .dc .pct (mul .c26 10) .dbill $e.month $e.prev_month (string $e.released) $e.source .url }}
+{{- end }}
+{{- $csvRes := resources.FromString "rates/us-residential-electricity-prices-by-state.csv" $csv }}
+{{- $released := (time $e.released).Format "January 2, 2006" }}
+<section class="section wrap post-body" id="tracker">
   <h2>Average residential electricity price by state</h2>
-  <p>Average residential price in {{ .month }} and {{ .prev_month }}, from the U.S. Energy Information Administration (EIA). The U.S. average was {{ .us.y2026 }}¢/kWh, against {{ .us.y2025 }}¢ a year earlier. The 1,000 kWh column is the price × 1,000 kWh.</p>
-  <table>
-    <thead><tr><th>State</th><th>{{ .month }} (¢/kWh)</th><th>{{ .prev_month }} (¢/kWh)</th><th>Change</th><th>Cost of 1,000 kWh</th></tr></thead>
+  <p>Average residential price in {{ $e.month }} and {{ $e.prev_month }}, from the U.S. Energy Information Administration (EIA). The U.S. average was {{ $e.us.y2026 }}¢/kWh, against {{ $e.us.y2025 }}¢ a year earlier. Click a column heading to sort.</p>
+  {{- $up := first 5 (sort $rows "pct" "desc") }}
+  {{- $down := first 3 (sort $rows "pct" "asc") }}
+  <p><strong>Largest year-over-year increases:</strong> {{ range $i, $r := $up }}{{ if $i }}, {{ end }}{{ if $r.rel }}<a href="{{ $r.rel }}">{{ $r.name }}</a>{{ else }}{{ $r.name }}{{ end }} ({{ $r.change }}){{ end }}. <strong>Largest decreases:</strong> {{ range $i, $r := $down }}{{ if $i }}, {{ end }}{{ if $r.rel }}<a href="{{ $r.rel }}">{{ $r.name }}</a>{{ else }}{{ $r.name }}{{ end }} ({{ $r.change }}){{ end }}.</p>
+  <p><a class="btn" href="{{ $csvRes.RelPermalink }}" download>Download all 50 states (CSV)</a></p>
+  <table class="sortable" id="rate-table">
+    <thead><tr><th scope="col" aria-sort="none"><button type="button" data-col="0">State</button></th><th scope="col"><button type="button" data-col="1" data-num>Rank</button></th><th scope="col"><button type="button" data-col="2" data-num>{{ $e.month }} (¢/kWh)</button></th><th scope="col"><button type="button" data-col="3" data-num>{{ $e.prev_month }} (¢/kWh)</button></th><th scope="col"><button type="button" data-col="4" data-num>Change</button></th><th scope="col"><button type="button" data-col="5" data-num>Cost of 1,000 kWh</button></th><th scope="col"><button type="button" data-col="6" data-num>Change on 1,000 kWh</button></th></tr></thead>
     <tbody>
-    {{- $prices := .states }}
-    {{- range sort site.Data.states "name" }}
-    {{- $p := index $prices .slug }}
-    {{- $name := .name }}
-    {{- $page := site.GetPage (printf "/posts/%s-electricity-rate-changes-2026" .slug) }}
-    {{- with $p }}
-    <tr><td>{{ if $page }}<a href="{{ $page.RelPermalink }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}</td><td>{{ .y2026 }}</td><td>{{ .y2025 }}</td><td>{{ .change }}</td><td>{{ .bill }}</td></tr>
-    {{- end }}
+    {{- range $rows }}
+    <tr><td>{{ if .rel }}<a href="{{ .rel }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</td><td data-v="{{ index $rank .slug }}">{{ index $rank .slug }}</td><td data-v="{{ .c26 }}">{{ printf "%.2f" .c26 }}</td><td data-v="{{ .c25 }}">{{ printf "%.2f" .c25 }}</td><td data-v="{{ .pct }}">{{ .change }}</td><td data-v="{{ .c26 }}">{{ .bill }}</td><td data-v="{{ .dbill }}">{{ if ge .dbill 0.0 }}+${{ printf "%.2f" .dbill }}{{ else }}−${{ printf "%.2f" (mul .dbill -1) }}{{ end }}</td></tr>
     {{- end }}
     </tbody>
   </table>
-  <p><strong>How to read this:</strong> EIA divides each state's total residential revenue by the kWh sold, so the figure includes fixed monthly charges and covers every utility in the state. It is not a tariff rate, and your utility's rate can be well above or below it. Summer months reflect summer pricing where utilities charge seasonal rates. Values are preliminary estimates.</p>
-  <p>Source: <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a">EIA, Electric Power Monthly, Table 5.6.A</a>, {{ .month }} data, released {{ (time .released).Format "January 2, 2006" }}.</p>
+  <p><strong>How to read this:</strong> EIA divides each state's total residential revenue by the kWh sold, so the figure includes fixed monthly charges and covers every utility in the state. It is not a tariff rate, and your utility's rate can be well above or below it. Summer months reflect summer pricing where utilities charge seasonal rates. Values are preliminary estimates. Rank 1 is the highest average price. "Cost of 1,000 kWh" is the average price × 1,000 kWh; "Change on 1,000 kWh" is the change in that figure from {{ $e.prev_month }} (price change in ¢ × 10). Both are illustrations, not bills: taxes and each utility's own charges are not modeled.</p>
+  <p>Source: <a href="{{ $e.source_url }}">EIA, Electric Power Monthly, Table 5.6.A</a>, {{ $e.month }} data, released {{ $released }}. Updated monthly after each EIA release.</p>
+  <h3 id="cite">Use this data</h3>
+  <p>Reporters, researchers and site owners are welcome to use these figures, the table and the CSV. Please credit Solar Examiner and link to this page. Suggested citation:</p>
+  <blockquote><p>Solar Examiner, "Rates by State," analysis of EIA Electric Power Monthly Table 5.6.A ({{ $e.month }} data, released {{ $released }}), {{ $.Permalink }}</p></blockquote>
+  <p>Questions about the data or a state's utility rates: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>.</p>
 </section>
+<script type="application/ld+json">
+{{- $ds := dict
+  "@context" "https://schema.org"
+  "@type" "Dataset"
+  "name" (printf "U.S. residential electricity prices by state, %s vs. %s" $e.month $e.prev_month)
+  "description" (printf "Average residential electricity price (cents per kWh) for all 50 states in %s and %s, with the year-over-year change, a price rank and the cost of 1,000 kWh. Compiled by Solar Examiner from EIA Electric Power Monthly Table 5.6.A, released %s. Values are EIA preliminary estimates." $e.month $e.prev_month $released)
+  "url" $.Permalink
+  "creator" (dict "@type" "Organization" "name" "Solar Examiner" "url" site.BaseURL)
+  "isBasedOn" $e.source_url
+  "license" "https://creativecommons.org/licenses/by/4.0/"
+  "isAccessibleForFree" true
+  "spatialCoverage" "United States"
+  "dateModified" ((time $e.released).Format "2006-01-02")
+  "distribution" (slice (dict "@type" "DataDownload" "encodingFormat" "text/csv" "contentUrl" $csvRes.Permalink))
+}}
+{{ $ds | jsonify | safeJS }}
+</script>
+<script>
+(function(){var t=document.getElementById("rate-table");if(!t)return;var b=t.tBodies[0];
+t.querySelectorAll("thead button").forEach(function(btn){btn.addEventListener("click",function(){
+var c=+btn.dataset.col,num=btn.hasAttribute("data-num"),th=btn.parentNode,asc=th.getAttribute("aria-sort")!=="ascending";
+t.querySelectorAll("thead th").forEach(function(h){h.removeAttribute("aria-sort")});th.setAttribute("aria-sort",asc?"ascending":"descending");
+Array.from(b.rows).sort(function(x,y){var a=x.cells[c],z=y.cells[c];var r=num?(parseFloat(a.dataset.v)-parseFloat(z.dataset.v)):a.textContent.localeCompare(z.textContent);return asc?r:-r}).forEach(function(r){b.appendChild(r)});});});})();
+</script>
 {{ end }}
+
 {{ end }}
