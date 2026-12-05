@@ -16,3 +16,21 @@ Checked November 27, 2026. Byline John Marshall. One independent fact-check agen
 - State term California; in-body link to /posts/california-electricity-rate-changes-2026/ in paragraph 2 (anchor "guide to California electric rates and rooftop solar"). California page got a dated Nov. 27 body note linking here (lastmod set).
 
 COVER: Unsplash 88Chc9OJ3sg (Alivia Alva, utility pole with transformers), free Unsplash License.
+
+## Update 2026-12-05: 2027 ERRA decision (A.26-05-007)
+
+Changed text: takeaway 4, new FAQ (ERRA decision), intro para 2, bill table (ERRA row replaced; Climate Credit row added), ERRA section rewritten, solar caution sentence, Changes line, sources table. lastmod/lastVerified moved to 2026-12-05 (figures changed: ERRA $3.447B, -0.9 c/kWh / -2.5% bundled system average, $42.11 credits replace the $10.55 request estimate).
+
+Independent fact-check (fresh subagent; re-fetched PG&E Fall Update PDF, Stoel Rives Dec. 2 update, CRI Dec. 4 voting report):
+
+| Claim | Verdict | Source |
+|---|---|---|
+| Oct. update: total ERRA revenue requirement $3,447 million | VERIFIED | PG&E Fall Update, Oct. 16, 2026, p. 3 (docs.cpuc.ca.gov SupDoc/A2605007/9872/623865860.pdf) |
+| Bundled system average rate down ~0.9 c/kWh, 2.5% (all classes, not residential) | VERIFIED | Fall Update p. 5 (33.6 -> 32.7 c/kWh; 0.9/33.6 = 2.68% on rounded figures; PG&E's stated 2.5% quoted) |
+| Two $42.11 Climate Credits (semi-annual), residential and small business | VERIFIED | Fall Update p. 39; Stoel agenda summary |
+| June request $3,176M / $10.55 at 500 kWh superseded | VERIFIED | June bill insert (verified 11-27) + Fall Update |
+| CPUC approved Dec. 3, 2026; 5-0; D.26-12-009; subject to final adjustments | QUALIFIED (trade press) | calregulatory.com Dec. 4 report; Stoel page is a pre-vote agenda preview, cited only for agenda wording |
+| CCA/DA about +0.6% from higher PCIA, before supplier generation charges | QUALIFIED (trade press) | calregulatory.com Dec. 4 |
+| "raises the delivery side" | NOT VERIFIED -> reworded to "raises other parts of the bill" | - |
+
+Fixes applied: approval attributed to CRI only; Stoel described as pre-vote agenda text; bundled definition adds direct access; Changes line says "added the CPUC's Dec. 3 approval". Not seen: adopted decision text (PD PDF 629331472 fetch failed: provenance); Jan. 1 net residential figure; Climate Credit months.
