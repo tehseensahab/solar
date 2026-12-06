@@ -72,6 +72,7 @@ For context, EIA's [residential consumption data](https://www.eia.gov/tools/faqs
 - **Round-trip losses.** Energy you store is not all energy you get back. We use no single efficiency here; ask for the datasheet figure.
 - **Solar recharge.** If panels cannot refill the battery on a cloudy day, plan for the battery as one-shot energy.
 - **Reserve.** Leaving some capacity unused is common practice; ask how each system's reserve setting works.
+- **Utility limits on output.** In California, PG&E, SCE and SDG&E tariffs can cap how much kW a large battery paired with net metering solar may deliver; see [California's NEM battery size limit](/posts/california-nem-battery-size-limit-2030/).
 
 ## Step 5: Match the battery
 
