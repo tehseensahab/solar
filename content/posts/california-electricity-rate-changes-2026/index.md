@@ -2,8 +2,8 @@
 title: "California Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/california/"
 date: 2026-09-30
-lastmod: 2026-11-28
-lastVerified: 2026-11-28
+lastmod: 2026-12-07
+lastVerified: 2026-12-07
 imageAlt: "Aerial view of a suburban neighborhood with solar panels on many rooftops along curving streets."
 imageCredit: "Photo by Shanjir H | Photo4life AU on [Unsplash](https://unsplash.com/photos/aerial-view-of-a-suburban-neighborhood-with-houses-and-streets-MXR6DAo8NCo?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -37,6 +37,7 @@ These are the most recent verified changes for each utility, not October 1 chang
 | Southern California Edison | October 1, 2026 | 34.4 ¢/kWh | 34.5 ¢/kWh | +0.1 ¢/kWh | Typical 500 kWh bill: $185.85 to $188.64, +1.5% (SCE estimate, TOU-D-4-9PM plan) |
 | Southern California Edison (earlier) | June 1, 2026 | 34.5 ¢/kWh | 34.4 ¢/kWh | -0.1% | Typical 500 kWh bill: $187.56 to $187.40 |
 | PG&E (bundled customers) | March 1, 2026 | February 2026 rates | Not stated in source | -1.8% | Typical 500 kWh bill down about $5.14 per month |
+| SDG&E (approved Dec. 3, 2026) | January 1, 2027 | 2026 rates | Not yet published | Wildfire cost recovery about +3.7% on the average non-CARE electric bill; bundled system average rate about -0.9 ¢/kWh from the 2027 procurement forecast | About +$6.76 a month (average non-CARE bill, CPUC agenda estimate); community choice customer at 400 kWh about +$27 a month (+22.1%) |
 | SDG&E (bundled customers) | January 1, 2026 | Not stated in source | Not stated in source | About +4.7 ¢/kWh | Average bundled residential rate increase |
 
 ## What Is Changing on October 1, 2026?
@@ -56,7 +57,9 @@ SCE's 2027 fuel and power-purchase forecast (CPUC application A.26-05-006) is pe
 
 ### PG&E and SDG&E
 
-Neither had posted an October 1 residential change when we checked on September 29, 2026; we have not re-checked SDG&E since. PG&E's next change is the interim increase described below.
+Neither had posted an October 1 residential change when we checked on September 29, 2026. PG&E's next change is the interim increase described below.
+
+SDG&E's next change is January 1, 2027. On Dec. 3, 2026 the CPUC approved $620.552 million of SDG&E's $766.121 million wildfire mitigation request; the CPUC agenda estimated the average non-CARE electric bill rises $6.76 a month (3.7%). The same day it adopted SDG&E's 2027 procurement forecast of $1,440.71 million, which lowers the bundled system average rate by about 0.9 cents per kWh (2.3%) but is projected to raise a typical non-CARE community choice customer's bill at 400 kWh by about $27 a month (22.1%). Our [SDG&E rate increase 2027 explainer](/posts/sdge-rate-increase-2027/) covers both decisions and SDG&E's pending rate case.
 
 ## How Much Could Your Electric Bill Change?
 
@@ -86,7 +89,7 @@ PG&E's 2027-2030 General Rate Case is pending. On Nov. 19, 2026, the CPUC approv
 
 The U.S. Energy Information Administration (EIA) puts California's average residential price at 29.75¢/kWh in August 2026, down 3.8% from 30.92¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $297.50 (1,000 × 29.75¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
-**Changes since first publication:** Nov. 28, 2026: net billing details added; Nov. 27, 2026: PG&E interim increase for Jan. 1, 2027; Nov. 17, 2026: SCE 2027 fuel forecast; Nov. 13, 2026: SCE October 1 change.
+**Changes since first publication:** Dec. 7, 2026: SDG&E Jan. 1, 2027 changes approved Dec. 3 (wildfire cost recovery and 2027 procurement forecast); Nov. 28, 2026: net billing details added; Nov. 27, 2026: PG&E interim increase for Jan. 1, 2027; Nov. 17, 2026: SCE 2027 fuel forecast; Nov. 13, 2026: SCE October 1 change.
 
 ## Sources
 
@@ -100,4 +103,6 @@ The U.S. Energy Information Administration (EIA) puts California's average resid
 - SDG&E January 2026 Electric Rate Change Alert: https://www.sdge.com/sites/default/files/January%202026%20Electric%20Rate%20Change%20Alert.pdf
 - CPUC Public Advocates Office, Q2 2026 Electric Rates Report: https://www.publicadvocates.cpuc.ca.gov/-/media/cal-advocates-website/files/press-room/reports-and-analyses/260727-public-advocates-office-q2-2026-electric-rates-report.pdf
 - CPUC Rate Change Advisories: https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-rates/rate-change-advisories
+- [CPUC, Public Agenda, Oct. 29, 2026 (SDG&E Track 3 wildfire costs, Item 50)](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M625/K894/625894106.pdf)
+- [Stoel Rives, Energy Regulatory Update, Dec. 2, 2026 (SDG&E Items 15 and 30)](https://www.stoel.com/insights/reports/energy-regulatory-updates/december-2-2026)
 - [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
