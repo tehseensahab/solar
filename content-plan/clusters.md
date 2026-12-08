@@ -36,7 +36,7 @@ Existing: solar-export-credit-rates-by-utility-2026, net-metering-true-up, time-
 Gaps:
 - [ ] `net-metering-vs-net-billing` — Net metering vs net billing: what an exported kWh is worth (dup check 2026-12-04: answered by solar-export-credit-rates-by-utility-2026 "Three Structures Behind the Numbers" and its worked value table; skipped)
 - [x] avoided-cost-rate-explained — What "avoided cost" means on a solar export tariff
-- [ ] `net-metering-grandfathering` — How grandfathering works when a state changes the rules
+- [x] net-metering-grandfathering — How grandfathering works when a state changes the rules
 - [ ] `self-consumption-solar-sizing` — Sizing solar for self-consumption under low export credits
 
 ## 3. Reading your rates
