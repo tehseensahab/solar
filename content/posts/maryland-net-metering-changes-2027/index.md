@@ -70,7 +70,7 @@ Under § 7-306(d)(5), a customer-generator that "on July 1, 2027, is under a net
 
 The law defines repowered as replacing "more than 80% of the direct current nameplate capacity" of the system, in one action or a series of actions. Routine equipment repair and maintenance is excluded.
 
-**What it means:** if you already have solar, you do not need to do anything to keep net metering. Before you add panels, upgrade to a bigger inverter or replace most of your modules, ask your utility in writing whether the work would end your grandfathered status.
+**What it means:** if you already have solar, you do not need to do anything to keep net metering. Before you add panels, upgrade to a bigger inverter or replace most of your modules, ask your utility in writing whether the work would end your grandfathered status. Our guide to [net metering grandfathering](/posts/net-metering-grandfathering/) compares how other states handle expansions and home sales.
 
 ## What Counts as "In" by July 1, 2027?
 

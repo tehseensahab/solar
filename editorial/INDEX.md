@@ -183,3 +183,4 @@ roof-direction-shading-solar | Solar Panel Direction and Shade: How Much Output 
 avoided-cost-rate-explained | Avoided Cost Rate: Why Solar Export Credits Pay So Little | 2026-12-04 | costs-incentives | published | avoided cost rate | /posts/avoided-cost-rate-explained/
 california-nem-battery-size-limit-2030 | California NEM Battery Size Limit Lifted Until 2030 | 2026-12-06 | news | published | california nem battery size limit | /posts/california-nem-battery-size-limit-2030/
 sdge-rate-increase-2027 | SDG&E Rate Increase 2027: What Changes on Jan. 1 | 2026-12-07 | news | published | sdge rate increase 2027 | /posts/sdge-rate-increase-2027/
+net-metering-grandfathering | Net Metering Grandfathering: How Long Your Solar Deal Lasts | 2026-12-08 | costs-incentives | published | net metering grandfathering | /posts/net-metering-grandfathering/

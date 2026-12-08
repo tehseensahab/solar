@@ -17,7 +17,7 @@ weight: 3
 
 The U.S. Energy Information Administration defines net metering as utility tariffs or billing programs that let certain customers reduce the volume of billed electricity from the grid, taking into account electricity they sold back during times when self-generation exceeded consumption.
 
-Many states are replacing the original design with a successor program (often called net billing) that credits exports at a different, usually lower, rate. Many of those lower rates are based on the utility's [avoided cost](/posts/avoided-cost-rate-explained/). The details differ, so the terms in your own tariff matter more than the label.
+Many states are replacing the original design with a successor program (often called net billing) that credits exports at a different, usually lower, rate. Many of those lower rates are based on the utility's [avoided cost](/posts/avoided-cost-rate-explained/). The details differ, so the terms in your own tariff matter more than the label. If you already have solar when the rules change, see [how net metering grandfathering works](/posts/net-metering-grandfathering/) for how long existing customers keep the old terms.
 
 ## What is changing in 2026
 
