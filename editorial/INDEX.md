@@ -185,3 +185,4 @@ california-nem-battery-size-limit-2030 | California NEM Battery Size Limit Lifte
 sdge-rate-increase-2027 | SDG&E Rate Increase 2027: What Changes on Jan. 1 | 2026-12-07 | news | published | sdge rate increase 2027 | /posts/sdge-rate-increase-2027/
 net-metering-grandfathering | Net Metering Grandfathering: How Long Your Solar Deal Lasts | 2026-12-08 | costs-incentives | published | net metering grandfathering | /posts/net-metering-grandfathering/
 aps-rate-increase-2027 | APS Rate Increase 2027: What the Dec. 17 Vote Decides | 2026-12-09 | news | published | aps rate increase 2027 | /posts/aps-rate-increase-2027/
+solar-self-consumption-sizing | Solar Self-Consumption: Sizing When Export Credits Are Low | 2026-12-10 | costs-incentives | published | solar self-consumption | /posts/solar-self-consumption-sizing/
