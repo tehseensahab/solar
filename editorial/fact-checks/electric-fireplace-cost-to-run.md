@@ -9,3 +9,4 @@ Checked November 26, 2026. Byline Craig Leslie. One independent fact-check agent
 - No state term (national guide). Internal links: space-heater-cost-to-run, kw-vs-kwh, how-much-electricity-does-a-house-use, heat-pump-vs-gas-furnace-cost.
 
 COVER: Unsplash photo aqdQyt580zY (Clay Banks, cabin living room with lit fireplace), free Unsplash License. Rejected EstnBZqJkJ4 ("opened electric fireplace" title but shows a wood fire with stacked logs).
+- Dec 10, 2026 clarification: a reader email (Elias Hawthorne, HearthX, Dec 8) noted the 50% cycling row assumes zero draw while the heater is off. Added a note after the per-hour table: flame left on adds its draw for the off half; 300 W x 0.5 h x $0.1816 = 2.72c, using the Dimplex figure already verified above. The reader's Amantii BI-50-XTRASLIM standby figure was not verified at the manufacturer's site and is not used.

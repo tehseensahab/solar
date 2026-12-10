@@ -49,7 +49,7 @@ At EIA's August 2026 U.S. average residential price of 18.16 cents per kWh (rele
 | Thermostat cycling, heater on half the time | 1,500 watts × 50% | 0.75 (average) | 13.6¢ |
 | Flame effect only (Dimplex figure) | just under 300 watts | under 0.3 | under 5.4¢ |
 
-How we calculated it: watts ÷ 1,000 × $0.1816. The 50% cycling row is an example, not a measurement; how often the heater runs depends on the room, the thermostat setting and the outside temperature.
+How we calculated it: watts ÷ 1,000 × $0.1816. The 50% cycling row is an example, not a measurement; how often the heater runs depends on the room, the thermostat setting and the outside temperature. That row also counts the heater alone. If you leave the flame effect on while the heater is off, add the flame's draw for those off periods: at Dimplex's just-under-300 watts, that is up to about 2.7 cents more an hour at 18.16 cents (our math).
 
 ### What the manufacturers say
 
