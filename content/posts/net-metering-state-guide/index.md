@@ -45,7 +45,7 @@ Annual bill savings from solar can be written as:
 
 savings = (kWh used on site × retail rate) + (kWh exported × export credit rate)
 
-An illustration with made-up round numbers, not any state's actual rates: a home that exports 4,000 kWh a year, with a 20¢ retail rate. At a 20¢ export credit the exports are worth $800. At a 10¢ credit they are worth $400. The $400 a year gap comes entirely from the export rate. Confirm your own numbers before you compare quotes, and see [solar payback without the federal tax credit](/posts/solar-payback-period-without-federal-tax-credit/) for how the rest of the math fits.
+An illustration with made-up round numbers, not any state's actual rates: a home that exports 4,000 kWh a year, with a 20¢ retail rate. At a 20¢ export credit the exports are worth $800. At a 10¢ credit they are worth $400. The $400 a year gap comes entirely from the export rate. Confirm your own numbers before you compare quotes, and see [solar payback without the federal tax credit](/posts/solar-payback-period-without-federal-tax-credit/) for how the rest of the math fits. Where exports earn much less than retail, see [how to size solar for self-consumption](/posts/solar-self-consumption-sizing/).
 
 ## Limits
 

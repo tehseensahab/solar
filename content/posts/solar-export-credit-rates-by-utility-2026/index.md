@@ -98,7 +98,7 @@ Rates that reset annually add uncertainty to a 25-year investment. A locked rate
 
 1. **Get the tariff, not a summary.** Search for your utility's name plus "net metering" or "net billing" tariff and check the effective date.
 2. **Ask which structure applies:** every exported kWh, monthly surplus, or annual surplus.
-3. **Ask your installer what self-use share the quote assumes.** If the savings estimate values every kWh at the retail rate, and your utility uses net billing, the estimate is too high.
+3. **Ask your installer what self-use share the quote assumes.** If the savings estimate values every kWh at the retail rate, and your utility uses net billing, the estimate is too high. Our guide to [sizing solar for self-consumption](/posts/solar-self-consumption-sizing/) shows how to work out that share from your own hourly data.
 4. **List the fixed charges** that solar customers pay.
 5. **Ask whether your terms are locked** and for how long. Existing customers are often kept on older rules. New customers usually are not.
 6. **Size to your own use.** Where export credits are low, extra panels mostly produce low-value kWh.
