@@ -2,8 +2,8 @@
 title: "Indiana Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/indiana/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-12-11
+lastVerified: 2026-12-11
 imageAlt: "Steel transmission tower and power lines above a plowed field under a cloudy sky."
 imageCredit: "Photo by Daniel Barnes on [Unsplash](https://unsplash.com/photos/gray-metal-electric-towers-under-blue-sky-during-daytime-khQIi4vjLIg?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -39,7 +39,7 @@ This article covers AES Indiana, which serves about 490,000 homes and businesses
 | Base rates, phase 1 | AES Indiana | July 2026 | Less than $5 a month at 1,000 kWh |
 | Base rates, phase 2 | AES Indiana | January 2027 | Less than $5 a month at 1,000 kWh |
 | Base rates | Duke, NIPSCO, CenterPoint | Approved in 2025 | Not detailed here |
-| Base rates | Indiana Michigan Power | Set in 2024 | Not detailed here |
+| Interim bill credit | Indiana Michigan Power | Jan. 1, 2027 | About 5% off non-fuel rates; $8.08 less a month at 1,000 kWh |
 | October 1, 2026 | All | n/a | No base rate change found |
 
 Per-phase figures are from AES Indiana's June 17, 2026 news release. Mirror Indy reported the two-phase total as about $9.50 a month.
@@ -57,6 +57,8 @@ Per-phase figures are from AES Indiana's June 17, 2026 news release. Mirror Indy
 **Not final yet.** Governor Mike Braun asked for the order to be reconsidered, and the state's consumer counselor had until July 7, 2026 to file. Indiana Public Media reported in September that the order was under reconsideration, and a later headline said the review would stretch into 2027. The phase 1 rates are in bills in the meantime.
 
 **A separate charge at the same time.** Mirror Indy noted a temporary fuel adjustment of $9.52 a month at 1,000 kWh that ran through August 2026. That is not part of the base rate increase.
+
+**Indiana Michigan Power.** The IURC voted Dec. 9, 2026 to give I&M's Indiana residential customers an approximate 5% cut in total non-fuel rates from Jan. 1, 2027, or $8.08 a month at 1,000 kWh, through a temporary Bill Reduction Credit that lasts until the final order in Cause No. 46454. See our [Indiana Michigan Power rate decrease article](/posts/indiana-michigan-power-rate-decrease-2027/).
 
 ## Why Bills Move Without a Rate Case
 
@@ -92,6 +94,8 @@ We did not open the IURC order. Bill figures come from AES's news release and Mi
 
 The U.S. Energy Information Administration (EIA) puts Indiana's average residential price at 17.02¢/kWh in August 2026, up 5.0% from 16.21¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $170.20 (1,000 × 17.02¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
+**Changes since first publication:** Dec. 11, 2026: added Indiana Michigan Power's interim 5% residential non-fuel decrease ($8.08 a month at 1,000 kWh) from Jan. 1, 2027.
+
 ## Sources
 
 - [Indiana Capital Chronicle, "State regulators approve $71M increase for AES, less than utility originally sought," June 17, 2026](https://indianacapitalchronicle.com/2026/06/17/state-regulators-approve-70m-increase-for-aes-less-than-utility-originally-sought/)
@@ -100,4 +104,5 @@ The U.S. Energy Information Administration (EIA) puts Indiana's average resident
 - [AES Indiana, rate review page](https://www.aesindiana.com/rate-review)
 - [Indiana Public Media, "Here's what goes into your electricity bill and what could change," Sept. 14, 2026](https://www.ipm.org/news/2026-09-14/heres-what-goes-into-your-electricity-bill-and-what-could-change)
 - [AES Indiana, Rider 16: Excess Distributed Generation, effective July 27, 2026](https://www.aesindiana.com/sites/aesvault.com/files/2026-07/Rider-16-EDG-46258-Effective-07-27-26.pdf)
+- [IURC, Order on interim relief, Cause No. 46454, Dec. 9, 2026 (copy posted by Indiana Capital Chronicle)](https://indianacapitalchronicle.com/wp-content/uploads/2026/12/ord_46454_120926.pdf)
 - [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
