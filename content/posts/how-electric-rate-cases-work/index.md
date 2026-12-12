@@ -90,7 +90,7 @@ Rate design is where solar owners are most affected. Moving revenue from per-kWh
 
 Many bills have charges that change outside rate cases:
 
-- **Fuel and purchased power adjustments,** often updated monthly, quarterly or yearly.
+- **Fuel and purchased power adjustments,** often updated monthly, quarterly or yearly (see [how the fuel adjustment charge works](/posts/fuel-adjustment-charge-explained/)).
 - **Riders** for specific costs, such as storm recovery, energy efficiency programs or transmission.
 - **Supply prices** in states where customers can choose a supplier, set by auctions or contracts.
 
