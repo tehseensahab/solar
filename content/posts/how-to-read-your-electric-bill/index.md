@@ -74,7 +74,7 @@ Delivery charges stay with your local utility no matter who supplies your power.
 
 ## 4. Riders, Fees and Taxes
 
-This is the long list of small lines. Each rider recovers one specific cost outside base rates. Massachusetts lists more than a dozen on its consumer guide, including:
+This is the long list of small lines. Each rider recovers one specific cost outside base rates; the biggest is often fuel, explained in our guide to the [fuel adjustment charge](/posts/fuel-adjustment-charge-explained/). Massachusetts lists more than a dozen on its consumer guide, including:
 
 - Energy efficiency programs
 - Storm fund replenishment

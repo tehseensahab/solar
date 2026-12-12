@@ -45,8 +45,8 @@ Pillar: how-to-read-your-electric-bill (exists; make it the hub)
 Existing: kw-vs-kwh, how-much-electricity-does-a-house-use, residential-demand-charges-explained, budget-billing-explained, how-electric-rate-cases-work, how-to-compare-electricity-supplier-offers, why-is-my-electric-bill-so-high, comed-time-of-day-rates, energyguide-label-explained
 
 Gaps:
-- [ ] `supply-vs-delivery-charges` — Supply vs delivery charges: who sets each and what you can shop
-- [ ] `fuel-adjustment-charge-explained` — Fuel and purchased power adjustment charges
+- [ ] `supply-vs-delivery-charges` — Supply vs delivery charges: who sets each and what you can shop (dup check 2026-12-12: answered by how-to-read-your-electric-bill "The Four Parts at a Glance", "2. Supply" and "3. Delivery" (what each is, who sets it, switching changes only supply); skipped. Owner: drop or narrow)
+- [x] fuel-adjustment-charge-explained — Fuel and purchased power adjustment charges
 - [ ] `electric-bill-riders-explained` — Riders and surcharges on an electric bill
 - [ ] `price-to-compare-explained` — The Price to Compare (PA, OH, MD and other choice states)
 - [ ] `tiered-vs-seasonal-rates` — Tiered and seasonal residential rates, with a worked bill
