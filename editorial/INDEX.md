@@ -188,3 +188,4 @@ aps-rate-increase-2027 | APS Rate Increase 2027: What the Dec. 17 Vote Decides |
 solar-self-consumption-sizing | Solar Self-Consumption: Sizing When Export Credits Are Low | 2026-12-10 | costs-incentives | published | solar self-consumption | /posts/solar-self-consumption-sizing/
 indiana-michigan-power-rate-decrease-2027 | Indiana Michigan Power Rate Decrease Starts Jan. 1, 2027 | 2026-12-11 | news | published | indiana michigan power rate decrease | /posts/indiana-michigan-power-rate-decrease-2027/
 fuel-adjustment-charge-explained | Fuel Adjustment Charge: Why It Changes on Your Bill | 2026-12-12 | electric-rates | published | fuel adjustment charge | /posts/fuel-adjustment-charge-explained/
+electric-bill-riders-explained | Electric Bill Riders Explained: What Each Surcharge Pays For | 2026-12-13 | electric-rates | published | electric bill riders | /posts/electric-bill-riders-explained/

@@ -36,7 +36,7 @@ This guide explains how the charge is calculated, why it changes, and how to che
 
 It pays for two things: the fuel burned in the utility's own power plants and the energy cost of electricity the utility buys from other generators. Kentucky's regulation, 807 KAR 5:056, counts "the net energy cost of energy purchases, exclusive of capacity or demand charges" alongside fuel. It also excludes "the cost of fuel related to purchases to substitute for the forced outages," so the fuel cost of power bought to replace a broken-down plant is kept out of the clause.
 
-What it does not pay for: the plants themselves, the wires, salaries or the utility's return on investment. Those sit in base rates, set in a [rate case](/posts/how-electric-rate-cases-work/). That split is why the fuel line can change several times between rate cases.
+What it does not pay for: the plants themselves, the wires, salaries or the utility's return on investment. Those sit in base rates, set in a [rate case](/posts/how-electric-rate-cases-work/). That split is why the fuel line can change several times between rate cases. Fuel is one of several such clauses; our guide to [electric bill riders](/posts/electric-bill-riders-explained/) covers the others, from storm protection to energy efficiency.
 
 Kentucky's Public Service Commission puts the profit question plainly: the clause "serves strictly as a mechanism for reflecting the costs of fuel and purchased power," recovered dollar for dollar. Oklahoma's Corporation Commission describes the goal the same way, "to ensure that only the actual cost of fuel, no more and no less, is billed to the consumers."
 
