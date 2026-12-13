@@ -83,7 +83,7 @@ This is the long list of small lines. Each rider recovers one specific cost outs
 - Net metering recovery
 - A renewable energy charge of $0.0005 per kWh, set by law
 
-That last one shows the scale. At 600 kWh, it adds 600 × $0.0005 = $0.30. Individual riders are small. Together they can be a meaningful share of the bill, and they change more often than base rates.
+That last one shows the scale. At 600 kWh, it adds 600 × $0.0005 = $0.30. Individual riders are small. Together they can be a meaningful share of the bill, and they change more often than base rates. Our guide to [electric bill riders](/posts/electric-bill-riders-explained/) shows what each common rider pays for, how often it changes and how much riders add on a real bill.
 
 ## Why the Rate on Your Plan Is Not What You Pay
 
