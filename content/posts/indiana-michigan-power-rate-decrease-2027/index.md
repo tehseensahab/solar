@@ -29,7 +29,7 @@ faq:
 
 **Indiana Michigan Power (I&M) residential customers in Indiana get an approximate 5% cut in non-fuel rates starting Jan. 1, 2027, or $8.08 a month at 1,000 kWh.** The Indiana Utility Regulatory Commission (IURC) voted Dec. 9, 2026 to approve it as interim relief in I&M's multi-year rate case, Cause No. 46454. The cut comes as a temporary bill credit that lasts until the commission's final order, which I&M expected in June 2027.
 
-For Indiana's other utilities, statewide average prices and solar export credits, see our [Indiana electricity rates page](/rates/indiana/). This article covers only I&M's Indiana customers; its Michigan customers are not part of this case.
+For Indiana's other utilities, statewide average prices and solar export credits, see our [Indiana electricity rates page](/rates/indiana/); for Duke Energy Indiana's pending three-year request, see our [Duke Energy Indiana rate increase article](/posts/duke-energy-indiana-rate-increase-2027/). This article covers only I&M's Indiana customers; its Michigan customers are not part of this case.
 
 ## What did the IURC approve for I&M?
 

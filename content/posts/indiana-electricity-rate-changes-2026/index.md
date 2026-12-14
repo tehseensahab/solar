@@ -2,8 +2,8 @@
 title: "Indiana Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/indiana/"
 date: 2026-10-04
-lastmod: 2026-12-11
-lastVerified: 2026-12-11
+lastmod: 2026-12-14
+lastVerified: 2026-12-14
 imageAlt: "Steel transmission tower and power lines above a plowed field under a cloudy sky."
 imageCredit: "Photo by Daniel Barnes on [Unsplash](https://unsplash.com/photos/gray-metal-electric-towers-under-blue-sky-during-daytime-khQIi4vjLIg?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -16,7 +16,7 @@ takeaways:
   - "We found no new base rate change for Indiana's large utilities dated October 1, 2026."
   - "AES Indiana's increase was approved on June 17, 2026: $71 million against a $193 million request, phased in July 2026 and January 2027."
   - "AES Indiana says each phase adds less than $5 a month at 1,000 kWh, and less than $10 in total by 2027. Mirror Indy put the total at about $9.50."
-  - "A 2026 state law moves utilities to three-year rate cycles, with Duke Energy Indiana due to file first, by mid-December."
+  - "A 2026 state law moves utilities to multi-year rate plans. Duke Energy Indiana filed first, on Nov. 30, 2026: a requested $431.3 million (about 11%; 13% for residential) in four steps from late 2027 to April 2030, not yet approved."
 faq:
   - q: "Did Indiana electric rates change on October 1, 2026?"
     a: "We found no base rate change on that date. AES Indiana's first phase took effect in July 2026 and its second is set for January 2027. Trackers such as the fuel adjustment change on their own schedules."
@@ -39,6 +39,7 @@ This article covers AES Indiana, which serves about 490,000 homes and businesses
 | Base rates, phase 1 | AES Indiana | July 2026 | Less than $5 a month at 1,000 kWh |
 | Base rates, phase 2 | AES Indiana | January 2027 | Less than $5 a month at 1,000 kWh |
 | Base rates | Duke, NIPSCO, CenterPoint | Approved in 2025 | Not detailed here |
+| Base rates, requested | Duke Energy Indiana | Four steps, late 2027 to April 2030 | 13% residential class increase requested (Cause No. 46507); not approved |
 | Interim bill credit | Indiana Michigan Power | Jan. 1, 2027 | About 5% off non-fuel rates; $8.08 less a month at 1,000 kWh |
 | October 1, 2026 | All | n/a | No base rate change found |
 
@@ -73,7 +74,9 @@ Fixed monthly charges range from $11 at CenterPoint to $17 at AES Indiana, accor
 
 ## What Changes Next: Three-Year Rate Cycles
 
-House Enrolled Act 1002, approved in March 2026, moves utilities to three-year base rate cycles and ties their allowed returns partly to affordability and outage restoration. Duke Energy Indiana, which has the most customers, must file by mid-December. The others follow on a set schedule.
+House Enrolled Act 1002, approved in February 2026, moves utilities to three-year base rate cycles and ties their allowed returns partly to affordability and outage restoration. The others follow on a set schedule.
+
+**Duke Energy Indiana filed first.** Its Nov. 30, 2026 petition (IURC Cause No. 46507) asks for about $431.3 million, about 11% of retail revenue, with a 13.00% increase for residential customers. Step 1 ($275.1 million) would follow an order Duke wants by Sept. 22, 2027; Steps 2 to 4 ($71.1 million, $42.6 million and $42.5 million) would start April 1 of 2028, 2029 and 2030. Nothing is approved. See our [Duke Energy Indiana rate increase article](/posts/duke-energy-indiana-rate-increase-2027/) for a bill estimate and the schedule.
 
 ## Indiana Net Metering and Solar Export Credits
 
@@ -94,7 +97,7 @@ We did not open the IURC order. Bill figures come from AES's news release and Mi
 
 The U.S. Energy Information Administration (EIA) puts Indiana's average residential price at 17.02¢/kWh in August 2026, up 5.0% from 16.21¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $170.20 (1,000 × 17.02¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
-**Changes since first publication:** Dec. 11, 2026: added Indiana Michigan Power's interim 5% residential non-fuel decrease ($8.08 a month at 1,000 kWh) from Jan. 1, 2027.
+**Changes since first publication:** Dec. 14, 2026: added Duke Energy Indiana's Nov. 30 rate request ($431.3 million, 13% residential, Cause No. 46507); corrected House Enrolled Act 1002 approval to February 2026. Dec. 11, 2026: added Indiana Michigan Power's interim 5% residential non-fuel decrease ($8.08 a month at 1,000 kWh) from Jan. 1, 2027.
 
 ## Sources
 
@@ -104,5 +107,7 @@ The U.S. Energy Information Administration (EIA) puts Indiana's average resident
 - [AES Indiana, rate review page](https://www.aesindiana.com/rate-review)
 - [Indiana Public Media, "Here's what goes into your electricity bill and what could change," Sept. 14, 2026](https://www.ipm.org/news/2026-09-14/heres-what-goes-into-your-electricity-bill-and-what-could-change)
 - [AES Indiana, Rider 16: Excess Distributed Generation, effective July 27, 2026](https://www.aesindiana.com/sites/aesvault.com/files/2026-07/Rider-16-EDG-46258-Effective-07-27-26.pdf)
+- [Duke Energy Indiana, Verified Petition, IURC Cause No. 46507, Nov. 30, 2026 (copy posted by Indiana Capital Chronicle)](https://indianacapitalchronicle.com/wp-content/uploads/2026/11/NEW-CAUSE_DEI_Verified-Petition_113026.pdf)
+- [Indiana Capital Chronicle, "Duke files for 3-year, $431M electricity rate increase on Indiana customers," Nov. 30, 2026](https://indianacapitalchronicle.com/2026/11/30/duke-files-for-3-year-431m-electricity-rate-increase-on-indiana-customers/)
 - [IURC, Order on interim relief, Cause No. 46454, Dec. 9, 2026 (copy posted by Indiana Capital Chronicle)](https://indianacapitalchronicle.com/wp-content/uploads/2026/12/ord_46454_120926.pdf)
 - [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
