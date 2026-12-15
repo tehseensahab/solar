@@ -190,3 +190,4 @@ indiana-michigan-power-rate-decrease-2027 | Indiana Michigan Power Rate Decrease
 fuel-adjustment-charge-explained | Fuel Adjustment Charge: Why It Changes on Your Bill | 2026-12-12 | electric-rates | published | fuel adjustment charge | /posts/fuel-adjustment-charge-explained/
 electric-bill-riders-explained | Electric Bill Riders Explained: What Each Surcharge Pays For | 2026-12-13 | electric-rates | published | electric bill riders | /posts/electric-bill-riders-explained/
 duke-energy-indiana-rate-increase-2027 | Duke Energy Indiana Rate Increase: 13% Residential Request | 2026-12-14 | news | published | duke energy indiana rate increase | /posts/duke-energy-indiana-rate-increase-2027/
+lge-rate-increase-2027 | LG&E Rate Increase 2027: 7% for LG&E, 9.5% for KU Planned | 2026-12-15 | news | published | lg&e rate increase 2027 | /posts/lge-rate-increase-2027/
