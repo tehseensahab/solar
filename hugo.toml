@@ -151,3 +151,8 @@ copyright = "Solar Examiner"
   baseName = "news-sitemap"
   isPlainText = true
   notAlternative = true
+
+# Keep HTML comments when minifying: Cloudflare needs <!--email_off--> (layouts/_default/baseof.html)
+# or it rewrites email links to /cdn-cgi/l/email-protection, which crawlers report as broken.
+[minify.tdewolff.html]
+  keepComments = true
