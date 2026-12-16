@@ -1,5 +1,6 @@
 ---
 title: "Home Solar Prices Edged Up 3% in the First Half of 2026, EnergySage Reports"
+seoTitle: "EnergySage H1 2026 Report: Home Solar Prices Up 3%"
 description: "EnergySage's H1 2026 marketplace data shows a median price of $2.57 per watt, more installers quoting leases and PPAs, and strong interest in home batteries."
 date: 2026-10-02
 lastVerified: 2026-10-02

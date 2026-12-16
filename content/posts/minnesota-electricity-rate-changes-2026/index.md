@@ -1,5 +1,6 @@
 ---
 title: "Minnesota Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Minnesota Electricity Rate Changes 2026 and What's Next"
 url: "/rates/minnesota/"
 date: 2026-10-04
 lastmod: 2026-11-05

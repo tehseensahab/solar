@@ -1,5 +1,6 @@
 ---
 title: "How to Read Your Electric Bill: Supply, Delivery, Fixed Charges and Riders Explained"
+seoTitle: "How to Read Your Electric Bill: Supply, Delivery and Riders"
 date: 2026-10-03
 lastVerified: 2026-10-03
 imageAlt: "Man sitting at a kitchen table reading a paper bill, with a cup and a bowl of fruit in front of him."

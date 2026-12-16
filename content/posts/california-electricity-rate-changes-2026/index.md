@@ -1,5 +1,6 @@
 ---
 title: "California Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "California Electricity Rate Changes 2026 and What's Next"
 url: "/rates/california/"
 date: 2026-09-30
 lastmod: 2026-12-07

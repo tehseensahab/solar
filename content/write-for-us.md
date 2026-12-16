@@ -1,5 +1,6 @@
 ---
 title: "Write for us"
+seoTitle: "Write for Us: Solar and Energy Guest Posts"
 description: "How to publish a sponsored article on Solar Examiner: what we accept, link rules, editorial review and how to pitch. Plus how energy experts can contribute."
 ---
 

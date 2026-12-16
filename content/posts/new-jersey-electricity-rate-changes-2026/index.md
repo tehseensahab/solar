@@ -1,5 +1,6 @@
 ---
 title: "New Jersey Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "New Jersey Electricity Rate Changes 2026 and What's Next"
 url: "/rates/new-jersey/"
 date: 2026-09-30
 lastmod: 2026-11-21

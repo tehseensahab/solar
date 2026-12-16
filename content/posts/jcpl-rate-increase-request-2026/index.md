@@ -1,5 +1,6 @@
 ---
 title: "JCP&L Rate Increase Request: $14.23 a Month for a Typical Home, Starting in 2028"
+seoTitle: "JCP&L Rate Increase Request 2026: $14.23 a Month Asked"
 date: 2026-10-13
 lastVerified: 2026-10-13
 imageAlt: "Utility worker in a bucket truck repairing a power line beside a green field."

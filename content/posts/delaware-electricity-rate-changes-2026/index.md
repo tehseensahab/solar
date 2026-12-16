@@ -1,5 +1,6 @@
 ---
 title: "Delaware Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Delaware Electricity Rate Changes 2026 and What's Next"
 url: "/rates/delaware/"
 date: 2026-10-04
 lastmod: 2026-11-28

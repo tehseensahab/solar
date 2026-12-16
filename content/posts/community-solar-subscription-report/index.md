@@ -1,5 +1,6 @@
 ---
 title: "Community solar in 2026: what the DOE data shows and what to ask before subscribing"
+seoTitle: "Community Solar in 2026: What to Ask Before Subscribing"
 date: 2026-09-11
 lastVerified: 2026-11-06
 imageAlt: "Aerial view of rows of solar panels across a grassy field."

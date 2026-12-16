@@ -1,5 +1,6 @@
 ---
 title: "Hawaii Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Hawaii Electricity Rate Changes 2026 and What's Next"
 url: "/rates/hawaii/"
 date: 2026-10-04
 lastmod: 2026-10-28

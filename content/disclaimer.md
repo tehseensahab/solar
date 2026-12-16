@@ -1,5 +1,6 @@
 ---
 title: "Disclaimer"
+seoTitle: "Disclaimer: Limits of Our Information"
 description: "What Solar Examiner's articles can and cannot tell you."
 ---
 

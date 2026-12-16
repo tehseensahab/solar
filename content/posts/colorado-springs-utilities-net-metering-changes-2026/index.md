@@ -1,5 +1,6 @@
 ---
 title: "Colorado Springs Utilities Net Metering Changes: Two New Solar Rate Options, About $38 a Month More"
+seoTitle: "Colorado Springs Utilities Net Metering Changes 2026"
 date: 2026-10-11
 lastVerified: 2026-10-11
 imageAlt: "Aerial view of a Colorado Springs neighborhood and highway with mountains in the distance."

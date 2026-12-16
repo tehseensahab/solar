@@ -1,5 +1,6 @@
 ---
 title: "Electricity Prices by State, July 2026: Where Residential Rates Rose Most"
+seoTitle: "Electricity Prices by State, July 2026: Biggest Increases"
 date: 2026-10-05
 lastVerified: 2026-10-05
 imageAlt: "Rows of transmission towers and power lines silhouetted against an orange sunset."

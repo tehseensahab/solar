@@ -1,5 +1,6 @@
 ---
 title: "How Electric Rate Cases Work: From Utility Request to Your Bill"
+seoTitle: "How Electric Rate Cases Work: Request to Final Bill"
 date: 2026-10-12
 lastmod: 2026-10-12
 lastVerified: 2026-10-12

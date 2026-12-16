@@ -1,5 +1,6 @@
 ---
 title: "New U.S. Duties on Solar Panels From India, Indonesia and Laos: What Homeowners Should Know"
+seoTitle: "Solar Panel Tariffs 2026: India, Indonesia and Laos"
 date: 2026-10-18
 lastVerified: 2026-10-18
 imageAlt: "Rows of dark blue monocrystalline solar panels in white aluminum frames against a clear blue sky."

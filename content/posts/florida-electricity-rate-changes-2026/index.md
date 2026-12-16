@@ -1,5 +1,6 @@
 ---
 title: "Florida Electricity Rate Changes for October 2026: FPL Refund Ends and What Changed in 2026"
+seoTitle: "Florida Electricity Rate Changes 2026: FPL Refund Ends"
 url: "/rates/florida/"
 date: 2026-09-30
 lastmod: 2026-11-24

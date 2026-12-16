@@ -1,5 +1,6 @@
 ---
 title: "Help Paying Electric and Heating Bills This Winter: LIHEAP and Other Assistance, 2026–27"
+seoTitle: "LIHEAP 2026–27: Help Paying Electric and Heating Bills"
 date: 2026-10-15
 lastVerified: 2026-10-15
 imageAlt: "Snowy neighborhood at dusk with lit windows below a snow-capped mountain."

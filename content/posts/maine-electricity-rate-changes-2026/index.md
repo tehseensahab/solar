@@ -1,5 +1,6 @@
 ---
 title: "Maine Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Maine Electricity Rate Changes 2026 and What's Next"
 url: "/rates/maine/"
 date: 2026-10-04
 lastmod: 2026-11-22

@@ -1,5 +1,6 @@
 ---
 title: "Ohio Net Metering in 2026: State Review Leaves the Rules Unchanged, for Now"
+seoTitle: "Ohio Net Metering 2026: Review Proposes No Rule Changes"
 date: 2026-10-06
 lastVerified: 2026-10-06
 imageAlt: "Red brick house with dormer windows under a deep blue sky with scattered clouds."

@@ -1,5 +1,6 @@
 ---
 title: "Federal solar tax credit after 2025: what ended and what to check before you sign"
+seoTitle: "Treasury and IRS Solar ITC Guidance: What Ended After 2025"
 date: 2026-09-21
 lastVerified: 2026-11-06
 imageAlt: "Corinthian columns and carved cornice of a neoclassical building against a blue sky."

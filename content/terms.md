@@ -1,5 +1,6 @@
 ---
 title: "Terms of use"
+seoTitle: "Terms of Use for This Website"
 description: "The terms for using the Solar Examiner website."
 ---
 

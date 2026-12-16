@@ -1,5 +1,6 @@
 ---
 title: "Residential Demand Charges Explained: How One 15-Minute Spike Can Set Your Bill"
+seoTitle: "Residential Demand Charges Explained: The 15-Minute Spike"
 date: 2026-10-11
 lastVerified: 2026-10-11
 imageAlt: "Front-loading washer and dryer side by side in a bright laundry room."

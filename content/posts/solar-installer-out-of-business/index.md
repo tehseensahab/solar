@@ -1,5 +1,6 @@
 ---
 title: "Your Solar Installer Went Out of Business: What Still Works, What Doesn't, and What to Do"
+seoTitle: "Solar Installer Out of Business? What to Do Next"
 date: 2026-10-17
 lastVerified: 2026-10-17
 imageAlt: "Worker carrying a black solar panel across a shingled roof under a blue sky."

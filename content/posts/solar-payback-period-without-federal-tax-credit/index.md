@@ -1,5 +1,6 @@
 ---
 title: "Solar Payback Period in 2026: How to Calculate It Without the Federal Tax Credit"
+seoTitle: "Solar Payback Period in 2026 Without the Federal Tax Credit"
 date: 2026-10-04
 lastVerified: 2026-10-04
 imageAlt: "Hands typing on a blue calculator at a desk beside a keyboard and a yellow mug."

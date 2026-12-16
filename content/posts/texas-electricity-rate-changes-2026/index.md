@@ -1,5 +1,6 @@
 ---
 title: "Texas Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Texas Electricity Rate Changes 2026 and What's Next"
 url: "/rates/texas/"
 date: 2026-09-30
 lastmod: 2026-11-20

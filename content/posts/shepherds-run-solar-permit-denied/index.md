@@ -1,5 +1,6 @@
 ---
 title: "New York Denies Permit for 42 MW Shepherd's Run Solar Project in Copake"
+seoTitle: "Shepherd's Run Solar Permit Denied in Copake, New York"
 date: 2026-10-16
 lastVerified: 2026-10-16
 imageAlt: "Red barns at the edge of a harvested field glowing in late-day sun."

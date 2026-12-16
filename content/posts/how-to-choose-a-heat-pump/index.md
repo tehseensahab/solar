@@ -1,5 +1,6 @@
 ---
 title: "How to Choose a Heat Pump: Sizing, SEER2, HSPF2 and Incentives"
+seoTitle: "How to Choose a Heat Pump: Sizing, SEER2 and HSPF2"
 date: 2026-10-24T00:30:00+05:00
 lastVerified: 2026-10-24
 imageAlt: "Modern house exterior with an outdoor heat pump unit on the wall."

@@ -1,5 +1,6 @@
 ---
 title: "Old Dominion Power Rate Increase Request: Bills Would Rise About 23%, or $36.66 a Month at 1,000 kWh"
+seoTitle: "Old Dominion Power Rate Increase 2026: 23% Requested"
 date: 2026-10-19
 lastVerified: 2026-10-19
 imageAlt: "High-voltage transmission towers and power lines crossing a wooded valley with hazy mountains behind."

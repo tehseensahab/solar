@@ -1,5 +1,6 @@
 ---
 title: "Corrections"
+seoTitle: "Corrections Policy and Public Log"
 description: "How Solar Examiner handles errors, and a public log of the corrections we publish."
 ---
 
@@ -20,4 +21,7 @@ Tell us what is wrong, which article it is in, and, if you can, a source for the
 
 Newest first.
 
-_No corrections have been published yet._
+### November 6, 2026
+
+- **[Federal solar tax credit after 2025](/posts/treasury-itc-guidance/):** an earlier version described new Treasury guidance on the domestic-content bonus and said the residential credit was unchanged. We could not confirm that guidance in IRS or Treasury publications, and the statement about the residential credit was wrong: it is not allowed for expenditures made after December 31, 2025. Both claims were removed.
+- **[Community solar in 2026](/posts/community-solar-subscription-report/):** an earlier version cited a 14% subscriber growth rate, a 9% cancellation rate and a 19-state count. We could not trace those figures to a published source, so they were removed.

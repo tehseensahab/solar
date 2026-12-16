@@ -1,5 +1,6 @@
 ---
 title: "Connecticut Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Connecticut Electricity Rate Changes 2026 and What's Next"
 url: "/rates/connecticut/"
 date: 2026-10-04
 lastmod: 2026-12-02

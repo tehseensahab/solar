@@ -1,5 +1,6 @@
 ---
 title: "About"
+seoTitle: "About Us: Independent Solar and Rate Reporting"
 description: "Solar Examiner is an independent publication covering residential and community solar and the electricity rates that drive solar savings."
 ---
 

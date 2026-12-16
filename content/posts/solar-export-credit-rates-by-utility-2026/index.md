@@ -1,5 +1,6 @@
 ---
 title: "Solar Export Credit Rates in 2026: What 10 Utilities Pay for Power You Send to the Grid"
+seoTitle: "Solar Export Credit Rates 2026: What 10 Utilities Pay"
 date: 2026-10-05
 lastVerified: 2026-10-05
 imageAlt: "Installer in a bright yellow shirt working at open electrical boxes mounted on a stucco wall."

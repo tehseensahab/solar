@@ -1,6 +1,6 @@
 ---
 title: "Solar and Home Energy Incentive Finder"
-seoTitle: "Solar Incentives by State: What Applies in 2026 After the Federal Credit Ended"
+seoTitle: "Solar Incentives by State in 2026: What Still Applies"
 description: "See what federal tax credits still apply for solar, batteries, heat pumps and EV chargers, then choose your state for its export-credit status and the incentives we have recorded."
 layout: "lookup"
 lookup: "incentives"

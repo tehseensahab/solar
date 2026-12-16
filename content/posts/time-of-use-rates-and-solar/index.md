@@ -1,5 +1,6 @@
 ---
 title: "Time-of-Use Rates and Solar: Why When You Use Power Matters as Much as How Much"
+seoTitle: "Time-of-Use Rates and Solar: Why Timing Matters"
 date: 2026-10-08
 lastVerified: 2026-10-08
 imageAlt: "Single-story house with lit windows under a purple dusk sky."
