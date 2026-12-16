@@ -1,5 +1,6 @@
 ---
 title: "New York PSC October 2026: Winter Bills Steady, $25 Thermostat Credits, 14 Energy Companies Lose Eligibility"
+seoTitle: "New York PSC October 2026 Session: What Was Decided"
 date: 2026-10-16
 lastVerified: 2026-10-16
 imageAlt: "The ornate stone facade and red-roofed towers of the New York State Capitol in Albany."

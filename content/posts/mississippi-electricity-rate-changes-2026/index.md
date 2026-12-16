@@ -1,5 +1,6 @@
 ---
 title: "Mississippi Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Mississippi Electricity Rate Changes 2026 and What's Next"
 url: "/rates/mississippi/"
 date: 2026-10-04
 lastmod: 2026-10-28

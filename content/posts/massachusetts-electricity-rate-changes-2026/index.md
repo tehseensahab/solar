@@ -1,7 +1,7 @@
 ---
 title: "Massachusetts Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/massachusetts/"
-seoTitle: "Eversource & National Grid Rate Changes 2026 in Massachusetts"
+seoTitle: "Eversource & National Grid Rates 2026: Massachusetts"
 date: 2026-09-30
 lastmod: 2026-10-28
 lastVerified: 2026-10-28

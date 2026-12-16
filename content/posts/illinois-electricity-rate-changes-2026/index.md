@@ -1,7 +1,7 @@
 ---
 title: "Illinois Electricity Rate Changes: What Changed in 2026 and What's Next"
 url: "/rates/illinois/"
-seoTitle: "ComEd and Ameren Illinois Rates, October 2026: New Supply Prices"
+seoTitle: "ComEd and Ameren Illinois Rates 2026: New Supply Prices"
 date: 2026-09-30
 lastmod: 2026-11-18
 lastVerified: 2026-11-18

@@ -1,5 +1,6 @@
 ---
 title: "New York Revokes Sunnova and PosiGen as Solar Suppliers: What Customers Should Do"
+seoTitle: "New York Revokes Sunnova and PosiGen: What Customers Can Do"
 date: 2026-10-16
 lastVerified: 2026-10-16
 imageAlt: "Large brick house with rooftop solar panels behind a wall and palm trees."

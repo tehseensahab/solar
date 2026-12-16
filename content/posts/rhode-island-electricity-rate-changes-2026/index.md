@@ -1,5 +1,6 @@
 ---
 title: "Rhode Island Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Rhode Island Electricity Rate Changes 2026 and What's Next"
 url: "/rates/rhode-island/"
 date: 2026-10-04
 lastmod: 2026-10-28

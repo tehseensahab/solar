@@ -1,5 +1,6 @@
 ---
 title: "Best EV Chargers for Renters and Apartments: Plug-In and Portable Options"
+seoTitle: "Best EV Chargers for Renters and Apartments (2026)"
 date: 2026-10-24T00:30:00+05:00
 lastVerified: 2026-10-24
 imageAlt: "A blue charging cable plugged into a black electric car parked on a city street."

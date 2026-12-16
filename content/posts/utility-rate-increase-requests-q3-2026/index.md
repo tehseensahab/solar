@@ -1,5 +1,6 @@
 ---
 title: "Utilities Asked for $23.1 Billion in Rate Increases Through Q3 2026, PowerLines Says"
+seoTitle: "Utility Rate Increase Requests Q3 2026: $23.1B So Far"
 date: 2026-10-12
 lastVerified: 2026-10-12
 imageAlt: "Suburban street lined with houses, bare trees and parked cars at dusk."

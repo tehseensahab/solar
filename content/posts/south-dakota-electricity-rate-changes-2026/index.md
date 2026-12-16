@@ -1,5 +1,6 @@
 ---
 title: "South Dakota Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "South Dakota Electricity Rate Changes 2026 and What's Next"
 url: "/rates/south-dakota/"
 date: 2026-10-04
 lastmod: 2026-11-06

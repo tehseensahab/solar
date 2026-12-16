@@ -1,6 +1,6 @@
 ---
 title: "EV Charger Cost and Charge Time Calculator"
-seoTitle: "EV Charger Calculator: Charge Time, Cost per Charge and Breaker Size"
+seoTitle: "EV Charger Calculator: Charge Time, Cost and Breaker Size"
 description: "Enter a charger's amps and volts, how many miles or kWh you need, and your electric rate. See charge time, cost per session, cost per mile and the breaker size a 125% continuous-load rule implies."
 layout: "tool"
 tool: "ev"

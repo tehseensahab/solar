@@ -1,5 +1,6 @@
 ---
 title: "Washington Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Washington Electricity Rate Changes 2026 and What's Next"
 url: "/rates/washington/"
 date: 2026-10-04
 lastmod: 2026-11-07

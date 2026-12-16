@@ -1,5 +1,6 @@
 ---
 title: "Fixed Charges and Solar: The Part of Your Electric Bill Panels Can't Reduce"
+seoTitle: "Fixed Charges and Solar: The Bill Panels Can't Reduce"
 date: 2026-10-07
 lastVerified: 2026-10-07
 imageAlt: "Rows of round electric meters mounted on a gray metal panel."

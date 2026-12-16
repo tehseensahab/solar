@@ -1,5 +1,6 @@
 ---
 title: "Columbia, Missouri Raises Electric Usage Fees 6% Starting October 1, 2026"
+seoTitle: "Columbia, Missouri Electric Rates: Usage Fees Up 6%"
 description: "The City of Columbia's electric utility raised usage fees 6% on Oct. 1, 2026. The customer charge did not change, and the power cost adjustment cap was updated."
 date: 2026-10-02
 lastVerified: 2026-10-02

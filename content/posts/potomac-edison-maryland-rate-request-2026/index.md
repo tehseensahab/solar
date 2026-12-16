@@ -1,5 +1,6 @@
 ---
 title: "Potomac Edison Asks Maryland for a $52.8 Million Distribution Increase: About 5.3% for Homes"
+seoTitle: "Potomac Edison Maryland Rate Increase 2026: 5.3% Asked"
 date: 2026-10-15
 lastVerified: 2026-10-15
 imageAlt: "Two line workers in hard hats repairing equipment on a utility pole from a bucket truck."

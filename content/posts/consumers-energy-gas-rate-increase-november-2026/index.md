@@ -1,5 +1,6 @@
 ---
 title: "Consumers Energy Gas Rates Rise November 1: $3.92 a Month for a Typical Michigan Home"
+seoTitle: "Consumers Energy Gas Rate Increase: $3.92 a Month More"
 date: 2026-10-17
 lastVerified: 2026-10-17
 imageAlt: "Gray residential gas meter with copper and yellow pipes on a pale green wall."

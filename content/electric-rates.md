@@ -1,6 +1,6 @@
 ---
 title: "Electricity Rate Lookup by State"
-seoTitle: "Electricity Rates by State: Average Price per kWh and Estimated Bill"
+seoTitle: "Electricity Rates by State: Price per kWh and Bill Lookup"
 description: "Pick a state to see its average residential electricity price per kWh, how it changed from last year, where it ranks, and what a typical monthly bill would be."
 layout: "lookup"
 lookup: "rates"

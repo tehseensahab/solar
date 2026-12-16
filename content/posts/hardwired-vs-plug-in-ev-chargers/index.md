@@ -1,5 +1,6 @@
 ---
 title: "Hardwired vs Plug-In EV Chargers: Costs, Installation and Which to Choose"
+seoTitle: "Hardwired vs Plug-In EV Chargers: Cost and How to Choose"
 date: 2026-10-24T00:30:00+05:00
 lastVerified: 2026-10-24
 imageAlt: "An electric car charger mounted on a brick wall."

@@ -1,6 +1,6 @@
 ---
 title: "Solar System Size Calculator"
-seoTitle: "Solar System Size Calculator: How Many kW and Panels You Need"
+seoTitle: "Solar System Size Calculator: How Many kW and Panels?"
 description: "Enter your yearly electricity use and get an estimated system size in kW, a panel count and a rough price. Every default is sourced and can be changed."
 layout: "calculator"
 calculator: "size"

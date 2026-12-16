@@ -1,5 +1,6 @@
 ---
 title: "Minnesota Opens a Statewide Investigation Into Utility Affordability: What It Covers and How to Comment"
+seoTitle: "Minnesota PUC Energy Affordability Investigation 2026"
 date: 2026-10-14
 lastVerified: 2026-10-14
 imageAlt: "Minnesota State Capitol in St. Paul with snow on the grounds under a blue sky."

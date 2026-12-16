@@ -1,5 +1,6 @@
 ---
 title: "How to Compare Solar Quotes in 2026: 8 Numbers to Check on Every Proposal"
+seoTitle: "How to Compare Solar Quotes in 2026: 8 Numbers to Check"
 date: 2026-10-06
 lastVerified: 2026-10-06
 imageAlt: "People reviewing printed documents together at a light wooden table."

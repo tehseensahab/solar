@@ -13,9 +13,12 @@
 </head>
 <body>
   {{ partial "header.html" . }}
+  {{- /* Stops Cloudflare rewriting email addresses into /cdn-cgi/l/email-protection links, which crawlers report as 404s. */}}
+  {{ "<!--email_off-->" | safeHTML }}
   <main>
     {{ block "main" . }}{{ end }}
   </main>
+  {{ "<!--/email_off-->" | safeHTML }}
   {{ partial "footer.html" . }}
   <script>
   (function () {

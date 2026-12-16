@@ -1,5 +1,6 @@
 ---
 title: "Pennsylvania Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Pennsylvania Electricity Rate Changes 2026 and What's Next"
 url: "/rates/pennsylvania/"
 date: 2026-09-30
 lastmod: 2026-12-10

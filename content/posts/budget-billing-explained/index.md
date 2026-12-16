@@ -1,5 +1,6 @@
 ---
 title: "Budget Billing Explained: How Levelized Electric Bills Work, and the Catch"
+seoTitle: "Budget Billing Explained: How It Works and the Catch"
 date: 2026-10-13
 lastVerified: 2026-10-13
 imageAlt: "House glowing with warm lights at night behind snow-covered evergreen branches."

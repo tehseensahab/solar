@@ -1,5 +1,6 @@
 ---
 title: "Georgia Electricity Rate Changes: What Changed in 2026 and What's Next"
+seoTitle: "Georgia Electricity Rate Changes 2026 and What's Next"
 url: "/rates/georgia/"
 date: 2026-10-03
 lastmod: 2026-10-28

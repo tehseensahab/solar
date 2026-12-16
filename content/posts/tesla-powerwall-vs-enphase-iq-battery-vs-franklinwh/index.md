@@ -1,5 +1,6 @@
 ---
 title: "Tesla Powerwall vs Enphase IQ Battery vs FranklinWH: Which Should You Buy?"
+seoTitle: "Tesla Powerwall vs Enphase IQ Battery vs FranklinWH"
 date: 2026-10-24T00:30:00+05:00
 lastVerified: 2026-10-24
 imageAlt: "Open grey service panel on a dark wooden wall housing white electrical junction boxes and cables, with trees in the background."

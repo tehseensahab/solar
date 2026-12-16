@@ -1,6 +1,6 @@
 ---
 title: "Solar Payback and ROI Calculator"
-seoTitle: "Solar Payback and ROI Calculator (2026, No Federal Tax Credit)"
+seoTitle: "Solar Payback and ROI Calculator (2026, No Tax Credit)"
 description: "Estimate how many years a home solar system takes to pay for itself, and its return over 25 years, from your price, electric rate and your utility's export rules."
 layout: "calculator"
 calculator: "payback"

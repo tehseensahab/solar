@@ -1,5 +1,6 @@
 ---
 title: "EIA October 2026 Outlook: Residential Electricity Price Forecast Rises to 18.7¢ for 2027"
+seoTitle: "EIA Electricity Price Forecast, October 2026: 18.7¢ in 2027"
 date: 2026-10-07
 lastVerified: 2026-10-07
 imageAlt: "Steel transmission tower and power lines against a green and yellow evening sky."

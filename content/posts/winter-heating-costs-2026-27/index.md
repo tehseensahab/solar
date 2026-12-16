@@ -1,5 +1,6 @@
 ---
 title: "Winter Heating Costs 2026–27: EIA Expects Electric-Heated Homes to Pay 4% More"
+seoTitle: "Winter Heating Costs 2026–27: Electric Homes Up 4%"
 date: 2026-10-08
 lastVerified: 2026-10-08
 imageAlt: "Round smart thermostat on a white wall showing a heat setting of 63 degrees."

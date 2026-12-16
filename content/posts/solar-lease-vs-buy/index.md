@@ -1,5 +1,6 @@
 ---
 title: "Solar Lease vs. Buying in 2026: Cash, Loan, Lease or PPA Without the Federal Tax Credit"
+seoTitle: "Solar Lease vs Buy in 2026: Cash, Loan, Lease or PPA"
 date: 2026-10-18
 lastVerified: 2026-10-18
 imageAlt: "Black solar panels on the gray shingled roof of a red brick house, above a large window."

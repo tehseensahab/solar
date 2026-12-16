@@ -1,5 +1,6 @@
 ---
 title: "EIA: U.S. Residential Electricity Prices Forecast to Average 18.2¢/kWh in 2026"
+seoTitle: "EIA Residential Electricity Price Forecast: 18.2¢ in 2026"
 description: "EIA's September outlook projects the average U.S. residential price rising from 17.3¢ to 18.2¢ per kWh this year and to 18.6¢ in 2027. It is a national average, not your rate."
 date: 2026-10-02
 lastmod: 2026-10-02

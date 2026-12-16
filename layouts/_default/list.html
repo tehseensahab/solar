@@ -5,7 +5,8 @@
 </div>
 <section class="section wrap">
   {{ $pager := .Paginate .Pages }}
-  {{ partial "card-grid.html" $pager.Pages }}
+  {{ if ne .Section "authors" }}{{ partial "card-grid.html" $pager.Pages }}{{ end }}
   {{ template "_internal/pagination.html" . }}
+  {{ if eq $pager.PageNumber 1 }}{{ with .Content }}<div class="post-body">{{ . }}</div>{{ end }}{{ end }}
 </section>
 {{ end }}

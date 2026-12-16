@@ -1,5 +1,6 @@
 ---
 title: "Methodology"
+seoTitle: "Methodology: How We Source and Check Data"
 description: "How Solar Examiner finds, checks, dates and presents the figures in its reporting."
 ---
 

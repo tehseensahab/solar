@@ -1,5 +1,6 @@
 ---
 title: "How Long Does It Take to Go Solar? NREL Data Puts the Typical Wait at About 4.5 Months"
+seoTitle: "Solar Installation Timeline: About 4.5 Months, NREL Finds"
 date: 2026-10-19
 lastVerified: 2026-10-19
 imageAlt: "Two roofing workers in bright green shirts and safety harnesses working on a dark shingle roof."

@@ -1,5 +1,6 @@
 ---
 title: "How to Compare Electricity Supplier Offers Against Your Utility's Price to Compare"
+seoTitle: "How to Compare Electricity Supplier Offers: Price to Compare"
 date: 2026-10-14
 lastVerified: 2026-10-14
 imageAlt: "Calculator and mechanical pencil resting on a page of handwritten math."
