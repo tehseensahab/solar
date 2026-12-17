@@ -1,0 +1,47 @@
+name: IndexNow
+
+# After a push to main is live on Cloudflare Pages, submit the changed pages to IndexNow (Bing and others).
+# Run by hand from the Actions tab to resubmit the whole site.
+on:
+  push:
+    branches: [main]
+    paths: ["content/**", "static/cb3c09d319163a08fc4d881ed150036a.txt"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  checks: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for the Cloudflare Pages deploy
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 80); do
+            c=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/check-runs" \
+              --jq '[.check_runs[] | select(.app.slug == "cloudflare-workers-and-pages" or (.name | startswith("Cloudflare Pages"))) | .conclusion // "pending"][0] // "pending"')
+            echo "deploy: $c"
+            case "$c" in
+              success) sleep 20; exit 0 ;;
+              failure|cancelled|timed_out) echo "Deploy did not succeed"; exit 1 ;;
+            esac
+            sleep 15
+          done
+          echo "Timed out waiting for the deploy"; exit 1
+      - name: Submit to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || git diff --name-only "$BEFORE" "$GITHUB_SHA" | grep -q "^static/cb3c09d319163a08fc4d881ed150036a.txt$"; then
+            python3 scripts/indexnow.py all
+          else
+            python3 scripts/indexnow.py changed "$BEFORE" "$GITHUB_SHA"
+          fi
