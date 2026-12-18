@@ -2,7 +2,7 @@
 
 Updated 2026-12-15; replace stale ideas each run; check editorial/INDEX.md for overlap before using. Cadence: Tuesday and Saturday only. Week of Mon. Dec. 14 (PKT): timely 2/3, evergreen 0/4. Evergreen by Ubersuggest (Dec. 15): `generator-vs-home-battery` ("generator vs battery backup" 320/SD 34, rising), `microinverters-vs-string-inverters` (480/SD 16, stable), `price-to-compare-explained` (260/SD 31, stable; dup-check first); `tiered-vs-seasonal-rates` and `solar-battery-payback` have almost no volume (20 and 10).
 
-1. **APS Dec. 17 ACC vote (update, not new).** After the vote on E-01345A-25-0105, update /posts/aps-rate-increase-2027/ and /rates/arizona/ (adopted increase, bill impact, FRAM, grid access charge). Primary: azcc.gov news release, APS rate case page. INDEX overlap: aps-rate-increase-2027 (so update).
+1. **APS final order and 2027 rate sheets (update, not new).** Dec. 17 approval is on /posts/aps-rate-increase-2027/ and /rates/arizona/ (done Dec. 18). Early January: add final bill impacts, the grid access charge outcome, final ESP tiers and adopted amendments. Primary: azcc.gov news, aps.com rate sheets.
 2. **SCE 2027 ERRA decision, A.26-05-006 (CPUC Dec. 17; update, not new).** If adopted, update /posts/sce-rate-increase-2026/ and /rates/california/ with the adopted 2027 fuel/purchased power revenue and bundled rate change (October Update: $4.510B); link the SCE page to /posts/fuel-adjustment-charge-explained/. INDEX overlap: sce-rate-increase-2026 (update).
 3. **LG&E/KU application (Dec. 30; update, not new).** Once filed, update /posts/lge-rate-increase-2027/ and /rates/kentucky/ with total revenue, service charge, ROE and case number. Primary: PSC case filings via search. INDEX overlap: lge-rate-increase-2027 (update).
 
