@@ -15,7 +15,7 @@ takeaways:
   - "The October 1 change was a small increase: SCE estimated a typical residential bill at 500 kWh a month on its TOU-D-4-9PM plan rose $2.79, from $185.85 to $188.64 (1.5%). For income-qualified CARE customers it rose $0.19 (0.2%)."
   - "SCE attributed the October increase to Phase 2 of its 2025 General Rate Case, which reallocates costs among customer groups and raises residential rates, and to Woolsey Fire costs, partly offset by removing $628.062 million of costs already fully recovered from customers."
   - "Counting all three changes, SCE's average residential rate on November 17, 2026 (34.5 cents) is 0.8 cents, about 2.3%, below the 35.3 cents in effect at the end of 2025. Counting the California Climate Credit, it is unchanged at 33.3 cents."
-  - "For 2027, SCE's May filing estimated a $2.20 a month (1.2%) increase at 500 kWh for non-CARE customers from its fuel and power-purchase forecast, if the forecast stayed unchanged. That estimate is now out of date: in October SCE raised its 2027 revenue request by $159.856 million, to $4.510 billion. A CPUC proposed decision is due by November 24, and a final vote is scheduled for December 17, 2026."
+  - "For 2027, SCE's May filing estimated a $2.20 a month (1.2%) increase at 500 kWh for non-CARE customers from its fuel and power-purchase forecast, if the forecast stayed unchanged. That estimate is now out of date: in October SCE raised its 2027 revenue request by $159.856 million, to $4.510 billion. The CPUC's proposed decision adopts that amount, which is $200.8 million less than current rates collect, and it was on the CPUC's December 17, 2026 agenda."
 faq:
   - q: "Did SCE raise rates in 2026?"
     a: "Only slightly, and only once. On October 1, 2026, SCE's average residential rate rose from 34.4 to 34.5 cents per kWh, and SCE estimated a typical 500 kWh bill on its TOU-D-4-9PM plan rose $2.79 a month (1.5%). Its January 1 and June 1 changes were decreases, so the average residential rate is lower than at the end of 2025."
@@ -24,12 +24,12 @@ faq:
   - q: "Why did SCE rates go up on October 1, 2026?"
     a: "SCE cited Phase 2 of its 2025 General Rate Case, which changes how costs are split among customer groups; SCE says residential rates rise as a result. It also added $49.674 million for Woolsey Fire restoration costs and $140.110 million for wildfire recovery bonds, while removing $628.062 million in costs already fully recovered."
   - q: "Will SCE rates go up in January 2027?"
-    a: "It is not decided. SCE's 2027 fuel and power-purchase forecast (A.26-05-006) estimated a $2.20 a month increase at 500 kWh in May, and SCE raised its revenue request in an October 15 update. A proposed decision is due by November 24, 2026 and a final CPUC vote is set for December 17, 2026. Other January changes had not been announced when we checked."
+    a: "It depends on who sells you power. The proposed CPUC decision on SCE's 2027 power-cost forecast (A.26-05-006) is $200.8 million lower than current rates collect. A trade publication's summary of SCE's projections shows total rates about 3.9% lower for non-CARE customers who buy power from SCE, and SCE charges about 6.2% higher for community choice customers. We had not found the final decision or SCE's January rate sheet when we checked on December 18, 2026."
   - q: "How does the SCE Base Services Charge work?"
     a: "Since November 2025, SCE residential bills, including solar customers' bills, carry a fixed monthly Base Services Charge: $24.15 for most customers, $12.08 for FERA customers and qualifying deed-restricted affordable housing, and $6.00 for CARE customers. SCE says per-kWh charges fell by about 10% when it started."
 ---
 
-**Southern California Edison did raise rates in 2026, but only slightly and only once: on October 1, its average residential rate went from 34.4 to 34.5 cents per kWh, and SCE estimated a typical 500 kWh monthly bill rose $2.79 (1.5%). Its January and June changes were cuts, so SCE's average home rate is still about 2.3% below where it stood at the end of 2025 (and unchanged at 33.3 cents counting the California Climate Credit).** The next change depends on decisions the California Public Utilities Commission (CPUC) is scheduled to make in December.
+**Southern California Edison did raise rates in 2026, but only slightly and only once: on October 1, its average residential rate went from 34.4 to 34.5 cents per kWh, and SCE estimated a typical 500 kWh monthly bill rose $2.79 (1.5%). Its January and June changes were cuts, so SCE's average home rate is still about 2.3% below where it stood at the end of 2025 (and unchanged at 33.3 cents counting the California Climate Credit).** The next change depends on decisions the California Public Utilities Commission (CPUC) took up on December 17.
 
 This page lays out each 2026 change from SCE's own rate advisories, explains why October went up, and shows what is pending for 2027. For PG&E, SDG&E and statewide context, see our [California electricity rates and solar guide](/rates/california/).
 
@@ -81,18 +81,18 @@ SCE says the exact amount depends on the days in your billing cycle, and that wh
 
 ## Is an SCE Rate Increase Coming in 2027?
 
-Possibly, but the main decision has not been made. The piece we can track is SCE's 2027 Energy Resource Recovery Account (ERRA) forecast, CPUC application A.26-05-006. SCE describes it as "an estimate of how much it will cost SCE to buy and produce electricity for customers in the coming year."
+*Updated December 18, 2026.* For customers who buy power from SCE, the main case points to a decrease, and for community choice customers to an increase. The piece we can track is SCE's 2027 Energy Resource Recovery Account (ERRA) forecast, CPUC application A.26-05-006. SCE describes it as "an estimate of how much it will cost SCE to buy and produce electricity for customers in the coming year."
 
 | Date | Step | What it says |
 |---|---|---|
 | May 15, 2026 | SCE files A.26-05-006 | Proposed 2027 ERRA revenue of $4.350 billion. SCE's customer notice: residential rates +0.39 ¢/kWh (1.1%); at 500 kWh, about +$2.20 a month (1.2%) "if the forecast remains unchanged and is approved." CARE: +$1.45 (1.3%). |
 | October 15, 2026 | SCE's October Update | Requests $4.510 billion beginning January 1, 2027, "an increase of $159.856 million" from the May estimate. Expects a semi-annual Climate Credit of $47.00 in 2027, less than the $54.00 in its May testimony. |
-| By November 24, 2026 | CPUC proposed decision | Scheduled in the CPUC scoping memo. |
-| December 17, 2026 | CPUC final decision | Scheduled in the CPUC scoping memo. |
+| Proposed decision (Revision 1 dated December 14, 2026) | CPUC proposed decision | Adopts $4,510.3 million for 2027, $200.8 million less than the $4,711.1 million in current rates, effective January 1, 2027 ([Stoel Rives summary](https://www.stoel.com/insights/reports/energy-regulatory-updates/december-16-2026)). |
+| December 17, 2026 | CPUC voting meeting | Item 21 on the agenda. A [meeting review](https://www.calregulatory.com/data-center-rulemaking-opens-sces-pcia-charges-rise/) covers it among the results. We have not found the final decision text. |
 
-The October Update raised the revenue request, but we did not find an updated residential bill estimate in it, so the $2.20 figure from May should be treated as out of date. SCE's October Update also estimates that average generation rates for customers who buy power from SCE will decrease about 7.36%, "from 10.15 to 9.40 cents/kWh." That is SCE's forecast for one part of the bill, not a statement about total bills.
+The October Update raised the revenue request, but we did not find an updated residential bill estimate in it, so the $2.20 figure from May should be treated as out of date. California Regulatory Intelligence [summarized SCE's projected rates](https://www.calregulatory.com/sce-rates-utility-risk-and-rowe-news/) under the proposed decision: non-CARE customers who buy power from SCE would pay 3.9% less than in October 2026, while SCE's charges to community choice customers would rise 6.2% (18.7% for CARE). SCE's October Update also estimates that average generation rates for customers who buy power from SCE will decrease about 7.36%, "from 10.15 to 9.40 cents/kWh." That is SCE's forecast for one part of the bill, not a statement about total bills.
 
-Other pieces can also change on January 1; SCE says, for example, "Every January 1 we adjust transmission rates." We had not found a January 1, 2027 advisory when we checked on November 17, 2026. We will update this page when the CPUC rules.
+Other pieces can also change on January 1; SCE says, for example, "Every January 1 we adjust transmission rates." We had not found a January 1, 2027 advisory when we checked on December 18, 2026.
 
 ## What SCE's 2026 Rates Mean for Solar Owners
 

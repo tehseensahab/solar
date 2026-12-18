@@ -96,7 +96,7 @@ Two caveats. If part of the wildfire increase lands in fixed or non-bypassable c
 
 ## How does SDG&E compare with PG&E and SCE in January 2027?
 
-All three big California utilities have January 2027 changes in motion. The CPUC approved up to $456 million of interim revenue for PG&E from Jan. 1, 2027 while its rate case is pending ([PG&E 2027 rate increase](/posts/pacific-gas-electric-rate-increase-2027/)). SCE's 2027 fuel forecast is scheduled for a CPUC decision on Dec. 17, 2026 ([SCE rate increase timeline](/posts/sce-rate-increase-2026/)).
+All three big California utilities have January 2027 changes in motion. The CPUC approved up to $456 million of interim revenue for PG&E from Jan. 1, 2027 while its rate case is pending ([PG&E 2027 rate increase](/posts/pacific-gas-electric-rate-increase-2027/)). SCE's 2027 fuel forecast was on the CPUC's Dec. 17, 2026 agenda ([SCE rate increase timeline](/posts/sce-rate-increase-2026/)).
 
 ## Sources
 

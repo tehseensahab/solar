@@ -3,29 +3,48 @@ title: "California Electricity Rate Changes: What Changed in 2026 and What's Nex
 seoTitle: "California Electricity Rate Changes 2026 and What's Next"
 url: "/rates/california/"
 date: 2026-09-30
-lastmod: 2026-12-07
+lastmod: 2026-12-18
 lastVerified: 2026-12-07
 imageAlt: "Aerial view of a suburban neighborhood with solar panels on many rooftops along curving streets."
 imageCredit: "Photo by Shanjir H | Photo4life AU on [Unsplash](https://unsplash.com/photos/aerial-view-of-a-suburban-neighborhood-with-houses-and-streets-MXR6DAo8NCo?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
 states: ["California"]
-description: "Southern California Edison raised its average residential rate slightly on October 1, 2026, PG&E has an interim increase approved for January 2027, and SDG&E's 2026 change came in January. Here is what is in effect, what to check, and what could still change."
+description: "California electric rates change on January 1, 2027. PG&E has an approved interim increase, SDG&E adds wildfire costs, and SCE's power-cost forecast falls. What each means for your bill."
 readtime: "5 min read"
 author: "Tehseen Arbab"
 weight: 7
 takeaways:
+  - "January 1, 2027 is the next change for all three big utilities. PG&E: an approved interim increase, about $6 a month on the average bill according to NBC Bay Area. SDG&E: about +$6.76 a month from wildfire costs, with lower procurement costs for customers who buy power from SDG&E. SCE: a $200.8 million lower power-cost forecast was on the CPUC's December 17 agenda."
   - "SCE changed rates on October 1, 2026: average residential rate 34.4 to 34.5 cents per kWh, about +$2.79 a month on a 500 kWh bill. PG&E and SDG&E posted no October 1 change."
-  - "SCE's most recent posted change was June 1, 2026: the average residential rate moved from 34.5 to 34.4 cents per kWh, a 0.1% decrease."
+  - "SCE's change before that was June 1, 2026: the average residential rate moved from 34.5 to 34.4 cents per kWh, a 0.1% decrease."
   - "PG&E's last residential change was March 1, 2026, a 1.8% decrease for customers who buy both supply and delivery from PG&E."
   - "PG&E does not expect rates tied to its 2027-2030 rate case to change before January 2027."
 faq:
+  - q: "Are California electricity rates going up in January 2027?"
+    a: "It depends on your utility. PG&E has an approved interim increase. SDG&E adds wildfire costs of about $6.76 a month on the average non-CARE bill, partly offset for customers who also buy their power from SDG&E. SCE's 2027 power-cost forecast is lower, and a trade publication's summary of SCE's projections shows lower rates for customers who buy power from SCE and higher SCE charges for community choice customers. Final January rate sheets were not posted when we checked on December 18, 2026."
   - q: "Are California electricity rates going up on October 1, 2026?"
-    a: "No official October 1, 2026 increase had been published by PG&E, SCE or SDG&E as of September 29, 2026. Utilities can still file changes, so check your utility's rate advisory page."
+    a: "Only SCE's did. Its average residential rate rose from 34.4 to 34.5 cents per kWh on October 1, 2026, about $2.79 a month on a 500 kWh bill. PG&E and SDG&E had posted no October 1 residential change when we checked on September 29, 2026."
   - q: "What was the last SCE rate change?"
-    a: "SCE's June 1, 2026 change lowered the average residential rate from 34.5 to 34.4 cents per kWh. For a typical 500 kWh month, SCE estimated the bill fell from $187.56 to $187.40."
+    a: "October 1, 2026. SCE's average residential rate rose from 34.4 to 34.5 cents per kWh, and SCE estimated a typical 500 kWh bill rose from $185.85 to $188.64. The change before that, on June 1, 2026, was a small decrease."
   - q: "Will my rate change if I buy power from a Community Choice Aggregator?"
     a: "Possibly. PG&E says it does not set the generation rates that Community Choice Aggregator and Direct Access providers charge, so those customers should ask their provider."
 ---
+
+**The next rate change at PG&E, SCE and SDG&E is January 1, 2027, and it differs by utility.** PG&E has an approved interim increase. SDG&E adds wildfire costs while its power costs fall. SCE's 2027 power-cost forecast is $200.8 million lower than today's. If you buy power from a community choice provider, your bill can move the other way from your neighbor's.
+
+## What Changes on January 1, 2027?
+
+| Utility | If you buy power from the utility | If you buy from a community choice provider | Status |
+|---|---|---|---|
+| PG&E | About +$6 a month on the average bill from interim rate case revenue (NBC Bay Area) | Not stated in the sources we checked | Approved Nov. 19, 2026 |
+| SDG&E | Wildfire costs: about +$6.76 a month (average non-CARE bill). Procurement: about -0.9 ¢/kWh on the bundled system average rate | About +$27 a month at 400 kWh (typical non-CARE, procurement decision) | Approved Dec. 3, 2026 |
+| SCE | Projected -3.9% (non-CARE) and -4.1% (CARE) against October 2026 rates | Projected +6.2% (non-CARE) and +18.7% (CARE) on the SCE part of the bill | On the CPUC's Dec. 17, 2026 agenda |
+
+The SCE percentages are SCE projections for the proposed decision, as [summarized by California Regulatory Intelligence](https://www.calregulatory.com/sce-rates-utility-risk-and-rowe-news/). They cover this one case, not every January change. The community choice column leaves out what your provider charges for power.
+
+**What we could not confirm:** the CPUC's final SCE decision and the January rate sheets were not available to us on December 18, 2026. A [review of the December 17 meeting](https://www.calregulatory.com/data-center-rulemaking-opens-sces-pcia-charges-rise/) covers the SCE forecast among its results and does not list it among the two items postponed to January. Check your utility's rate page before you budget.
+
+## What Changed in 2026?
 
 Of California's three big investor-owned utilities, only Southern California Edison changed residential rates on October 1, 2026: its average residential rate moved from 34.4 to 34.5 cents per kWh, and a typical 500 kWh bill rose $2.79 a month (1.5%). That is far smaller than October 2025, when SCE raised its average residential rate from 31.2 to 35.3 cents. PG&E has an interim increase approved for January 1, 2027.
 
@@ -54,7 +73,7 @@ SCE raised its average residential rate from 34.4 to 34.5 cents per kWh on Octob
 
 These are SCE's estimates before the Climate Credit. SCE says the total it collects went down, but the rate design from Phase 2 of its 2025 General Rate Case shifts a modestly larger share of costs to residential customers. The change also adds Woolsey Fire restoration and claims costs and removes costs that have been fully recovered. Your own change depends on your plan and usage.
 
-SCE's 2027 fuel and power-purchase forecast (CPUC application A.26-05-006) is pending. SCE's May customer notice estimated about +$2.20 a month at 500 kWh, and its October 15 update raised the 2027 request to $4.510 billion; the CPUC scoping memo schedules a final decision for December 17, 2026. Our [SCE rate increase 2026 timeline](/posts/sce-rate-increase-2026/) has all three 2026 changes and the 2027 outlook.
+SCE's 2027 fuel and power-purchase forecast (CPUC application A.26-05-006) was on the CPUC's December 17, 2026 agenda. The [proposed decision](https://www.stoel.com/insights/reports/energy-regulatory-updates/december-16-2026) adopts $4,510.3 million, which is $200.8 million less than the $4,711.1 million in current rates. SCE's May estimate of about +$2.20 a month at 500 kWh was based on an earlier forecast and is out of date. Our [SCE rate increase 2026 timeline](/posts/sce-rate-increase-2026/) has all three 2026 changes and the 2027 outlook.
 
 ### PG&E and SDG&E
 
@@ -90,7 +109,7 @@ PG&E's 2027-2030 General Rate Case is pending. On Nov. 19, 2026, the CPUC approv
 
 The U.S. Energy Information Administration (EIA) puts California's average residential price at 29.75¢/kWh in August 2026, down 3.8% from 30.92¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $297.50 (1,000 × 29.75¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
-**Changes since first publication:** Dec. 7, 2026: SDG&E Jan. 1, 2027 changes approved Dec. 3 (wildfire cost recovery and 2027 procurement forecast); Nov. 28, 2026: net billing details added; Nov. 27, 2026: PG&E interim increase for Jan. 1, 2027; Nov. 17, 2026: SCE 2027 fuel forecast; Nov. 13, 2026: SCE October 1 change.
+**Changes since first publication:** Dec. 18, 2026: January 1, 2027 section added and SCE 2027 forecast updated; Dec. 7, 2026: SDG&E Jan. 1, 2027 changes approved Dec. 3 (wildfire cost recovery and 2027 procurement forecast); Nov. 28, 2026: net billing details added; Nov. 27, 2026: PG&E interim increase for Jan. 1, 2027; Nov. 17, 2026: SCE 2027 fuel forecast; Nov. 13, 2026: SCE October 1 change.
 
 ## Sources
 
@@ -106,4 +125,7 @@ The U.S. Energy Information Administration (EIA) puts California's average resid
 - CPUC Rate Change Advisories: https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-rates/rate-change-advisories
 - [CPUC, Public Agenda, Oct. 29, 2026 (SDG&E Track 3 wildfire costs, Item 50)](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M625/K894/625894106.pdf)
 - [Stoel Rives, Energy Regulatory Update, Dec. 2, 2026 (SDG&E Items 15 and 30)](https://www.stoel.com/insights/reports/energy-regulatory-updates/december-2-2026)
+- [Stoel Rives, Energy Regulatory Update, Dec. 16, 2026 (SCE Item 21)](https://www.stoel.com/insights/reports/energy-regulatory-updates/december-16-2026)
+- [California Regulatory Intelligence, Dec. 2, 2026 (SCE projected 2027 rates)](https://www.calregulatory.com/sce-rates-utility-risk-and-rowe-news/)
+- [California Regulatory Intelligence, Dec. 17 voting meeting results](https://www.calregulatory.com/data-center-rulemaking-opens-sces-pcia-charges-rise/)
 - [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
