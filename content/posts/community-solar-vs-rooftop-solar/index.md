@@ -78,7 +78,7 @@ That is a best case. In practice:
 
 ## When community solar makes more sense
 
-- **You rent**, or live in a condo or apartment where you can't put panels on the roof. DOE says community solar "can be a great option for people who are unable to install solar panels on their roofs."
+- **You rent**, or live in a condo or apartment where you can't put panels on the roof. DOE says community solar "can be a great option for people who are unable to install solar panels on their roofs." If you have a sunny balcony or yard, a [plug-in solar kit](/posts/plug-in-solar-guide/) is another route where state law allows it.
 - **Your roof won't work**: heavy shade, wrong orientation, too small, or due for replacement. NREL says "42% of households and 44% of businesses are unable to utilize behind-the-meter solar."
 - **You may move** within a few years and don't want to recover a large investment.
 - **You can't or don't want to borrow** thousands of dollars.
