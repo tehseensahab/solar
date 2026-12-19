@@ -94,7 +94,7 @@ Rooftop solar is often a weak buy if several of these apply:
 - **Short stay:** you expect to move before the payback year and the sale terms are unclear.
 - **Roof near the end of its life** and no budget to replace it first.
 
-In those cases, look at [community solar vs. rooftop solar](/posts/community-solar-vs-rooftop-solar/), which can cut a bill without buying panels. If backup power is your main goal, note that grid-tied systems without a battery or backup-capable inverter generally shut off in a blackout for safety; see [do solar panels work in a power outage?](/posts/solar-panels-power-outage/) Berkeley Lab reports that 37% of residential solar systems installed in 2025 were paired with storage, up from 25% in 2024.
+In those cases, look at [community solar vs. rooftop solar](/posts/community-solar-vs-rooftop-solar/), which can cut a bill without buying panels, or at small [plug-in solar panels](/posts/plug-in-solar-guide/) that use a wall outlet. If backup power is your main goal, note that grid-tied systems without a battery or backup-capable inverter generally shut off in a blackout for safety; see [do solar panels work in a power outage?](/posts/solar-panels-power-outage/) Berkeley Lab reports that 37% of residential solar systems installed in 2025 were paired with storage, up from 25% in 2024.
 
 ## How to decide in one afternoon
 

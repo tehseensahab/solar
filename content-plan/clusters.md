@@ -18,9 +18,9 @@ Cluster 7 (appliance running costs) is closed to new pages: improve and interlin
 ---
 
 ## 8. Plug-in (balcony) solar
-Pillar: [ ] `plug-in-solar-guide` — Plug-In Solar Panels: How They Work, Rules and Limits. Keyword: plug in solar panels (18,100/mo, SD 22). Hub: how it works, limits, safety, who can use it; links every item below.
+Pillar: [x] plug-in-solar-guide (`plug-in-solar-guide`) — Plug-In Solar Panels: How They Work, Rules and Limits. Keyword: plug in solar panels (18,100/mo, SD 22). Hub: how it works, limits, safety, who can use it; links every item below.
 
-Existing: none on this topic. Siblings to link until others exist: community-solar-vs-rooftop-solar, hoa-solar-panel-rules, is-solar-worth-it
+Existing: plug-in-solar-guide. Siblings to link until others exist: community-solar-vs-rooftop-solar, hoa-solar-panel-rules, is-solar-worth-it
 
 Gaps:
 - [ ] `plug-in-solar-legal-states` — Is Plug-In Solar Legal in Your State? Law Tracker. Keyword: what states allow plug in solar (110/mo, SD 35). ONE tracker for all states (no page per state). Confirm each law in the statute: secondary trackers disagree on Colorado's effective date and on MA and RI. Cover FL, TX, PA, WA, OH, AZ, MI, VA as sections.
