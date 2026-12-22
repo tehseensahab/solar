@@ -3,8 +3,8 @@ title: "Washington Electricity Rate Changes: What Changed in 2026 and What's Nex
 seoTitle: "Washington Electricity Rate Changes 2026 and What's Next"
 url: "/rates/washington/"
 date: 2026-10-04
-lastmod: 2026-11-07
-lastVerified: 2026-11-07
+lastmod: 2026-12-22
+lastVerified: 2026-12-22
 imageAlt: "Rooftop solar panels in the foreground with wooded hills and blue sky behind."
 imageCredit: "Photo by Aron Schmitz on [Unsplash](https://unsplash.com/photos/solar-panels-on-roof-over-hillside-Fm30OtHVonE?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -31,7 +31,7 @@ faq:
 
 Washington's largest investor-owned utility did not change rates on October 1, 2026. Puget Sound Energy (PSE) raised electric rates on January 1, 2026, under orders from the Washington Utilities and Transportation Commission (UTC).
 
-This article covers PSE, which serves more than 1.2 million electric customers in eight counties, and notes 2026 changes at three large public utilities. It does not cover Avista or PacifiCorp in detail.
+This article covers PSE, which serves more than 1.2 million electric customers in eight counties, notes 2026 changes at three large public utilities, and summarizes Avista's approved 2027 and 2028 increases. It does not cover PacifiCorp.
 
 ## Quick Summary
 
@@ -41,6 +41,8 @@ This article covers PSE, which serves more than 1.2 million electric customers i
 | Base rates, year 2 | PSE | January 2026 | +$7.67 a month (6.3%) at 800 kWh |
 | Power cost and other filings, net | PSE | Jan. 1, 2026 | +$16.84 a month (12.18%) at 800 kWh |
 | October 1, 2026 | PSE | n/a | No change found |
+| Base rates, year 1 (approved Dec. 15, 2026) | Avista | Jan. 1, 2027 | +$14.58 a month (11.2%) at 925 kWh |
+| Base rates, year 2 (approved Dec. 15, 2026) | Avista | Jan. 1, 2028 | +$5.43 a month (3.8%) at 925 kWh |
 
 ## What the UTC Approved
 
@@ -67,6 +69,10 @@ In December 2025 the UTC approved five more PSE filings, all effective January 1
 The UTC said PSE's energy unit costs rose 59% between 2025 and 2026, which drove the power cost filing.
 
 **How this relates to the $7.67.** The five dockets above are separate from the general rate case that set the $7.67 base rate step. The UTC's December release does not list that step, so the two appear to add together. We did not find a UTC document giving the combined total, so we do not state one.
+
+## Avista: 2027 and 2028 Increases Approved
+
+On Dec. 15, 2026, the UTC approved a two-year rate plan for Avista (dockets UE-260007 and UG-260008) and rejected the last two years of the four-year plan Avista had asked for. For a home using 925 kWh a month, the UTC puts the electric increase at about $14.58 (11.2%) on Jan. 1, 2027, and about $5.43 (3.8%) on Jan. 1, 2028; Avista had requested $17.21 and $6.76. The basic charge does not change in 2027 and rises $1 in 2028, and the allowed return on equity falls from 9.8% to 9.55%. Details, gas figures and what it means for solar: [Avista rate increase 2027](/posts/avista-rate-increase-2027/).
 
 ## Public Utilities
 
@@ -95,13 +101,13 @@ PSE's approved two-year plan covered 2025 and 2026. PSE filed a three-year rate 
 
 ## Limitations
 
-The typical bill figures use 800 kWh a month, not the 1,000 kWh used in most of our state articles. We did not confirm the combined effect of the base rate step and the December 2025 filings. Avista and PacifiCorp rates were not researched. Public utility figures come from an installer blog. Net metering terms on this page were last reviewed on October 5, 2026.
+The typical bill figures use 800 kWh a month, not the 1,000 kWh used in most of our state articles. We did not confirm the combined effect of the base rate step and the December 2025 filings. Avista figures are the UTC's, at 925 kWh. PacifiCorp rates were not researched. Public utility figures come from an installer blog. Net metering terms on this page were last reviewed on October 5, 2026.
 
 ## Washington Statewide Average
 
 The U.S. Energy Information Administration (EIA) puts Washington's average residential price at 14.63¢/kWh in August 2026, up 7.2% from 13.65¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $146.30 (1,000 × 14.63¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
-**Changes since first publication:** Nov. 7, 2026: PSE 2027 rate plan (UE-260005).
+**Changes since first publication:** Dec. 22, 2026: Avista 2027-2028 approved increases (UE-260007). Nov. 7, 2026: PSE 2027 rate plan (UE-260005).
 
 ## Sources
 
@@ -110,4 +116,5 @@ The U.S. Energy Information Administration (EIA) puts Washington's average resid
 - [Vashon-Maury Island Beachcomber, "Puget Sound Energy electric, natural gas rates go up," Jan. 2, 2026](https://www.vashonbeachcomber.com/2026/01/02/puget-sound-energy-electric-natural-gas-rates-go-up/)
 - [Northwest Electric & Solar, "Washington Utility Rate Increases Coming in 2026"](https://nwsolar.com/blog/washington-utility-rate-increases-coming-in-2026/)
 - [A&R Solar, "Washington Net Metering in 2026: What Homeowners Should Know"](https://www.a-rsolar.com/incentives-financing-policy/washington-net-metering/)
+- [Washington UTC, "UTC approves Avista electric and natural gas rates for two years," Dec. 17, 2026 (via EIN Presswire)](https://www.einnews.com/pr_news/963287072/utc-approves-avista-electric-and-natural-gas-rates-for-two-years)
 - [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

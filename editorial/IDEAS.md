@@ -1,10 +1,14 @@
 # Topic ideas (not drafted)
 
-Updated 2026-12-19; replace stale ideas each run; check editorial/INDEX.md for overlap before using. Cadence: Tuesday and Saturday only. Week of Mon. Dec. 14 (PKT): timely 2/3, evergreen 1/4. Next evergreen by priority: cluster 8 gaps (`plug-in-solar-legal-states` first; statute sources for UT, CO, CA, VA, ME, VT are in editorial/fact-checks/plug-in-solar-guide.md; CT, MD, NH, NJ still to read), then pillar `average-electric-bill` (6,600/mo, SD 15, stable).
+Updated 2026-12-22; replace stale ideas each run; check editorial/INDEX.md for overlap before using. Cadence: Tuesday and Saturday only. Week of Mon. Dec. 21 (PKT): timely 1/3, evergreen 0/4. Next evergreen by priority: cluster 8 gaps (`plug-in-solar-legal-states` first; statute sources for UT, CO, CA, VA, ME, VT are in editorial/fact-checks/plug-in-solar-guide.md; CT, MD, NH, NJ still to read), then pillar `average-electric-bill` (6,600/mo, SD 15, stable).
 
-1. **New York SUNNY Act outcome (update, not new).** Governor's deadline was Dec. 19, 2026. Update /posts/plug-in-solar-guide/ (New York paragraph and the "Ten states" count) and consider /rates/new-york/. Primary: nysenate.gov S8512 or governor.ny.gov. INDEX overlap: plug-in-solar-guide (update).
-2. **Minnesota Power interim rates, January 2027 (update, not new).** News reports on an approved interim increase of about 15% came up in search on Dec. 19 (not opened, not verified). Update /posts/minnesota-power-rate-increase-2027/ and /rates/minnesota/ from the PUC order. INDEX overlap: minnesota-power-rate-increase-2027 (update).
-3. **SCE 2027 ERRA decision, A.26-05-006 (CPUC Dec. 17; update, not new).** If adopted, update /posts/sce-rate-increase-2026/ and /rates/california/ with the adopted 2027 revenue and bundled rate change (October Update: $4.510B). INDEX overlap: sce-rate-increase-2026 (update).
+1. **Minnesota Power interim rates, January 2027 (update, not new).** Search on Dec. 22 returned a MN PUC GovDelivery bulletin (content.govdelivery.com/accounts/MNPUBUC/bulletins/4360718) and Valley News Live Dec. 11 ("customers face interim rate increase"); not opened. Update /posts/minnesota-power-rate-increase-2027/ (interim row says "Requested") and /rates/minnesota/ from the PUC order or bulletin. INDEX overlap: minnesota-power-rate-increase-2027 (update).
+2. **SCE 2027 ERRA decision, A.26-05-006 (CPUC Dec. 17; update, not new).** If adopted, update /posts/sce-rate-increase-2026/ and /rates/california/ with the adopted 2027 revenue and bundled rate change (October Update: $4.510B). INDEX overlap: sce-rate-increase-2026 (update).
+3. **Puget Sound Energy 2027 decision (UE-260005; expected January 2027; update, not new).** When the UTC rules, update /posts/puget-sound-energy-rate-increase-2027/ and /rates/washington/ (compare with Avista's Dec. 15 order: ROE cut to 9.55%, years 3-4 rejected). INDEX overlap: puget-sound-energy-rate-increase-2027 (update).
+
+Also carried: New York SUNNY Act outcome (governor's deadline Dec. 19) -> update /posts/plug-in-solar-guide/.
+
+Used 2026-12-22: timely, Avista Washington two-year rate plan, final order Dec. 15 (UTC Dec. 17 release via EIN Presswire, Avista Dec. 16 release, Avista GRC bill insert, WA State Standard, KREM/Yahoo, Schedule 63, RCW 80.60.020). /rates/washington/ updated (dates moved: Avista rows added). PR #61 still has merge conflicts; not merged.
 
 Carried: APS final 2027 rate sheets (early January) -> /posts/aps-rate-increase-2027/ and /rates/arizona/; LG&E/KU application (Dec. 30) -> /posts/lge-rate-increase-2027/ and /rates/kentucky/.
 
