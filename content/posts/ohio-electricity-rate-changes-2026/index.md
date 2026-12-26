@@ -59,7 +59,7 @@ Ohio's default rates come from wholesale auctions overseen by the Public Utiliti
 
 ## How Much Could Your Electric Bill Change?
 
-AES Ohio's official estimate is +$14.06 per month (7.5%) for a customer using 1,000 kWh. AEP Ohio described its increase as 0.9%. For FirstEnergy, a trade publication reporting on tariff filings put the Ohio Edison residential supply rate up about 13%, with the headline range for residential customers "up to 14%." Because supply is only part of your bill, the change to your **total** bill is smaller.
+AES Ohio's official estimate is +$14.06 per month (7.5%) for a customer using 1,000 kWh. AEP Ohio described its increase as 0.9%. For FirstEnergy, a trade publication reporting on tariff filings put the Ohio Edison residential supply rate up about 13%, with the headline range for residential customers "up to 14%." Because supply is only part of your bill, the change to your **total** bill is smaller. AES Ohio's separate delivery (distribution) rates for 2027 to 2029 are covered in our [AES Ohio rate increase 2027](/posts/aes-ohio-rate-increase-2027/) article.
 
 ## Which Customers Are Affected?
 

@@ -193,3 +193,4 @@ duke-energy-indiana-rate-increase-2027 | Duke Energy Indiana Rate Increase: 13% 
 lge-rate-increase-2027 | LG&E Rate Increase 2027: 7% for LG&E, 9.5% for KU Planned | 2026-12-15 | news | published | lg&e rate increase 2027 | /posts/lge-rate-increase-2027/
 plug-in-solar-guide | Plug-In Solar Panels: How They Work, Rules and Limits | 2026-12-19 | equipment | published | plug in solar panels | /posts/plug-in-solar-guide/
 avista-rate-increase-2027 | Avista Rate Increase 2027: $14.58 a Month Approved | 2026-12-22 | news | published | avista rate increase | /posts/avista-rate-increase-2027/
+aes-ohio-rate-increase-2027 | AES Ohio Rate Increase 2027: $2.43 a Month From Jan. 1 | 2026-12-26 | news | published | aes ohio rate increase | /posts/aes-ohio-rate-increase-2027/
