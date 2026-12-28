@@ -3,8 +3,8 @@ title: "Kentucky Electricity Rate Changes: What Changed in 2026 and What's Next"
 seoTitle: "Kentucky Electricity Rate Changes 2026 and What's Next"
 url: "/rates/kentucky/"
 date: 2026-10-04
-lastmod: 2026-12-15
-lastVerified: 2026-12-15
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Line of transmission towers crossing open fields at dusk."
 imageCredit: "Photo by Alexandru Boicu on [Unsplash](https://unsplash.com/photos/landscape-photography-of-electric-towers-under-a-calm-blue-sky-h0z0ptvGVR8?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -88,7 +88,7 @@ The typical bills above reflect the February 2026 order, before the small August
 
 ## Kentucky Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Kentucky's average residential price at 13.80¢/kWh in August 2026, up 5.3% from 13.10¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $138.00 (1,000 × 13.80¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Kentucky's average residential price at 14.17¢/kWh in October 2026, up 5.1% from 13.48¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $141.70 (1,000 × 14.17¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Dec. 15, 2026: added the planned 2027 LG&E and KU increases, the Aug. 14, 2026 base rates and the NMS-2 export credits; replaced the 2028 stay-out statement.
 
@@ -102,4 +102,4 @@ The U.S. Energy Information Administration (EIA) puts Kentucky's average residen
 - [Kentucky PSC, KU net metering rate correction, March 4, 2026](https://psc.ky.gov/order_vault/Orders_2026/202500113_03042026.pdf)
 - [Kentucky PSC, LG&E net metering rate correction, March 4, 2026](https://psc.ky.gov/pscscf/2025%20Cases/2025-00114/20260304_PSC_ORDER.pdf)
 - [The Lane Report, "LG&E and KU plan 2027 rate increases," December 2026](https://www.lanereport.com/190991/2026/12/lge-ku-2027-rate-increases-infrastructure-investments/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

@@ -1,62 +1,62 @@
 # EIA Electric Power Monthly, Table 5.6.A, residential average price, cents/kWh.
-# August 2026 and August 2025, released October 23, 2026. Preliminary estimates.
+# October 2026 and October 2025, released December 22, 2026. Preliminary estimates.
 # Refresh: replace y2026/y2025 (and change/bill) with the latest Table 5.6.A release,
 # then update the four fields below. State hub pages read them for the
 # "Last updated" line, the rate section and schema dateModified.
-month: "August 2026"        # data month for y2026
-prev_month: "August 2025"   # data month for y2025
-released: 2026-10-23      # EIA release date of this table
+month: "October 2026"        # data month for y2026
+prev_month: "October 2025"   # data month for y2025
+released: 2026-12-22      # EIA release date of this table
 source: "EIA, Electric Power Monthly, Table 5.6.A"
 source_url: "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a"
-us: {y2026: "18.16", y2025: "17.57"}
+us: {y2026: "18.64", y2025: "17.95"}
 states:
-  alabama: {y2026: "16.33", y2025: "16.26", change: "+0.4%", bill: "$163.30"}
-  alaska: {y2026: "29.41", y2025: "27.79", change: "+5.8%", bill: "$294.10"}
-  arizona: {y2026: "15.05", y2025: "15.09", change: "-0.3%", bill: "$150.50"}
-  arkansas: {y2026: "14.37", y2025: "13.33", change: "+7.8%", bill: "$143.70"}
-  california: {y2026: "29.75", y2025: "30.92", change: "-3.8%", bill: "$297.50"}
-  colorado: {y2026: "17.17", y2025: "16.21", change: "+5.9%", bill: "$171.70"}
-  connecticut: {y2026: "24.51", y2025: "30.17", change: "-18.8%", bill: "$245.10"}
-  delaware: {y2026: "18.70", y2025: "16.85", change: "+11.0%", bill: "$187.00"}
-  florida: {y2026: "14.99", y2025: "15.33", change: "-2.2%", bill: "$149.90"}
-  georgia: {y2026: "15.90", y2025: "15.55", change: "+2.3%", bill: "$159.00"}
-  hawaii: {y2026: "47.18", y2025: "38.53", change: "+22.5%", bill: "$471.80"}
-  idaho: {y2026: "13.37", y2025: "12.08", change: "+10.7%", bill: "$133.70"}
-  illinois: {y2026: "19.32", y2025: "18.03", change: "+7.2%", bill: "$193.20"}
-  indiana: {y2026: "17.02", y2025: "16.21", change: "+5.0%", bill: "$170.20"}
-  iowa: {y2026: "17.06", y2025: "15.48", change: "+10.2%", bill: "$170.60"}
-  kansas: {y2026: "15.47", y2025: "14.65", change: "+5.6%", bill: "$154.70"}
-  kentucky: {y2026: "13.80", y2025: "13.10", change: "+5.3%", bill: "$138.00"}
-  louisiana: {y2026: "12.87", y2025: "12.55", change: "+2.5%", bill: "$128.70"}
-  maine: {y2026: "32.11", y2025: "28.14", change: "+14.1%", bill: "$321.10"}
-  maryland: {y2026: "21.40", y2025: "19.89", change: "+7.6%", bill: "$214.00"}
-  massachusetts: {y2026: "30.48", y2025: "30.55", change: "-0.2%", bill: "$304.80"}
-  michigan: {y2026: "22.99", y2025: "20.73", change: "+10.9%", bill: "$229.90"}
-  minnesota: {y2026: "17.20", y2025: "16.89", change: "+1.8%", bill: "$172.00"}
-  mississippi: {y2026: "14.43", y2025: "13.61", change: "+6.0%", bill: "$144.30"}
-  missouri: {y2026: "16.02", y2025: "15.32", change: "+4.6%", bill: "$160.20"}
-  montana: {y2026: "15.57", y2025: "14.29", change: "+9.0%", bill: "$155.70"}
-  nebraska: {y2026: "13.54", y2025: "12.80", change: "+5.8%", bill: "$135.40"}
-  nevada: {y2026: "12.72", y2025: "12.54", change: "+1.4%", bill: "$127.20"}
-  new-hampshire: {y2026: "27.64", y2025: "24.44", change: "+13.1%", bill: "$276.40"}
-  new-jersey: {y2026: "24.61", y2025: "24.70", change: "-0.4%", bill: "$246.10"}
-  new-mexico: {y2026: "16.51", y2025: "15.98", change: "+3.3%", bill: "$165.10"}
-  new-york: {y2026: "28.65", y2025: "26.64", change: "+7.5%", bill: "$286.50"}
-  north-carolina: {y2026: "14.95", y2025: "14.59", change: "+2.5%", bill: "$149.50"}
-  north-dakota: {y2026: "13.31", y2025: "12.97", change: "+2.6%", bill: "$133.10"}
-  ohio: {y2026: "19.38", y2025: "17.55", change: "+10.4%", bill: "$193.80"}
-  oklahoma: {y2026: "14.82", y2025: "14.42", change: "+2.8%", bill: "$148.20"}
-  oregon: {y2026: "15.92", y2025: "15.85", change: "+0.4%", bill: "$159.20"}
-  pennsylvania: {y2026: "21.77", y2025: "19.93", change: "+9.2%", bill: "$217.70"}
-  rhode-island: {y2026: "28.18", y2025: "26.53", change: "+6.2%", bill: "$281.80"}
-  south-carolina: {y2026: "15.76", y2025: "15.16", change: "+4.0%", bill: "$157.60"}
-  south-dakota: {y2026: "15.15", y2025: "13.90", change: "+9.0%", bill: "$151.50"}
-  tennessee: {y2026: "13.42", y2025: "13.09", change: "+2.5%", bill: "$134.20"}
-  texas: {y2026: "15.91", y2025: "15.40", change: "+3.3%", bill: "$159.10"}
-  utah: {y2026: "13.31", y2025: "13.62", change: "-2.3%", bill: "$133.10"}
-  vermont: {y2026: "23.84", y2025: "22.10", change: "+7.9%", bill: "$238.40"}
-  virginia: {y2026: "17.64", y2025: "15.85", change: "+11.3%", bill: "$176.40"}
-  washington: {y2026: "14.63", y2025: "13.65", change: "+7.2%", bill: "$146.30"}
-  west-virginia: {y2026: "16.31", y2025: "15.62", change: "+4.4%", bill: "$163.10"}
-  wisconsin: {y2026: "19.41", y2025: "18.44", change: "+5.3%", bill: "$194.10"}
-  wyoming: {y2026: "14.43", y2025: "14.33", change: "+0.7%", bill: "$144.30"}
+  alabama: {y2026: "16.80", y2025: "16.70", change: "+0.6%", bill: "$168.00"}
+  alaska: {y2026: "28.54", y2025: "26.50", change: "+7.7%", bill: "$285.40"}
+  arizona: {y2026: "15.46", y2025: "15.55", change: "-0.6%", bill: "$154.60"}
+  arkansas: {y2026: "13.84", y2025: "13.29", change: "+4.1%", bill: "$138.40"}
+  california: {y2026: "32.78", y2025: "33.62", change: "-2.5%", bill: "$327.80"}
+  colorado: {y2026: "17.04", y2025: "16.08", change: "+6.0%", bill: "$170.40"}
+  connecticut: {y2026: "25.26", y2025: "27.66", change: "-8.7%", bill: "$252.60"}
+  delaware: {y2026: "19.90", y2025: "18.33", change: "+8.6%", bill: "$199.00"}
+  florida: {y2026: "15.38", y2025: "15.72", change: "-2.2%", bill: "$153.80"}
+  georgia: {y2026: "15.11", y2025: "14.51", change: "+4.1%", bill: "$151.10"}
+  hawaii: {y2026: "49.68", y2025: "39.74", change: "+25.0%", bill: "$496.80"}
+  idaho: {y2026: "13.25", y2025: "12.46", change: "+6.3%", bill: "$132.50"}
+  illinois: {y2026: "19.95", y2025: "18.70", change: "+6.7%", bill: "$199.50"}
+  indiana: {y2026: "18.14", y2025: "17.02", change: "+6.6%", bill: "$181.40"}
+  iowa: {y2026: "14.45", y2025: "13.36", change: "+8.2%", bill: "$144.50"}
+  kansas: {y2026: "15.45", y2025: "15.03", change: "+2.8%", bill: "$154.50"}
+  kentucky: {y2026: "14.17", y2025: "13.48", change: "+5.1%", bill: "$141.70"}
+  louisiana: {y2026: "13.50", y2025: "12.37", change: "+9.1%", bill: "$135.00"}
+  maine: {y2026: "30.44", y2025: "26.56", change: "+14.6%", bill: "$304.40"}
+  maryland: {y2026: "22.20", y2025: "22.36", change: "-0.7%", bill: "$222.00"}
+  massachusetts: {y2026: "30.94", y2025: "31.29", change: "-1.1%", bill: "$309.40"}
+  michigan: {y2026: "22.84", y2025: "20.47", change: "+11.6%", bill: "$228.40"}
+  minnesota: {y2026: "15.80", y2025: "16.34", change: "-3.3%", bill: "$158.00"}
+  mississippi: {y2026: "15.34", y2025: "14.45", change: "+6.2%", bill: "$153.40"}
+  missouri: {y2026: "13.46", y2025: "12.79", change: "+5.2%", bill: "$134.60"}
+  montana: {y2026: "15.12", y2025: "14.27", change: "+6.0%", bill: "$151.20"}
+  nebraska: {y2026: "13.73", y2025: "12.74", change: "+7.8%", bill: "$137.30"}
+  nevada: {y2026: "13.77", y2025: "13.78", change: "-0.1%", bill: "$137.70"}
+  new-hampshire: {y2026: "29.24", y2025: "27.22", change: "+7.4%", bill: "$292.40"}
+  new-jersey: {y2026: "23.36", y2025: "22.49", change: "+3.9%", bill: "$233.60"}
+  new-mexico: {y2026: "16.15", y2025: "14.72", change: "+9.7%", bill: "$161.50"}
+  new-york: {y2026: "28.59", y2025: "27.00", change: "+5.9%", bill: "$285.90"}
+  north-carolina: {y2026: "16.77", y2025: "15.01", change: "+11.7%", bill: "$167.70"}
+  north-dakota: {y2026: "13.42", y2025: "12.81", change: "+4.8%", bill: "$134.20"}
+  ohio: {y2026: "19.77", y2025: "17.77", change: "+11.3%", bill: "$197.70"}
+  oklahoma: {y2026: "14.66", y2025: "14.52", change: "+1.0%", bill: "$146.60"}
+  oregon: {y2026: "16.37", y2025: "16.23", change: "+0.9%", bill: "$163.70"}
+  pennsylvania: {y2026: "22.14", y2025: "20.48", change: "+8.1%", bill: "$221.40"}
+  rhode-island: {y2026: "34.22", y2025: "31.18", change: "+9.7%", bill: "$342.20"}
+  south-carolina: {y2026: "16.95", y2025: "15.82", change: "+7.1%", bill: "$169.50"}
+  south-dakota: {y2026: "15.75", y2025: "14.01", change: "+12.4%", bill: "$157.50"}
+  tennessee: {y2026: "13.21", y2025: "13.08", change: "+1.0%", bill: "$132.10"}
+  texas: {y2026: "16.17", y2025: "16.03", change: "+0.9%", bill: "$161.70"}
+  utah: {y2026: "12.78", y2025: "13.61", change: "-6.1%", bill: "$127.80"}
+  vermont: {y2026: "25.77", y2025: "24.65", change: "+4.5%", bill: "$257.70"}
+  virginia: {y2026: "17.89", y2025: "16.35", change: "+9.4%", bill: "$178.90"}
+  washington: {y2026: "15.04", y2025: "14.07", change: "+6.9%", bill: "$150.40"}
+  west-virginia: {y2026: "16.76", y2025: "16.17", change: "+3.6%", bill: "$167.60"}
+  wisconsin: {y2026: "18.94", y2025: "18.27", change: "+3.7%", bill: "$189.40"}
+  wyoming: {y2026: "15.75", y2025: "15.09", change: "+4.4%", bill: "$157.50"}

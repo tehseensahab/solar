@@ -3,8 +3,8 @@ title: "South Dakota Electricity Rate Changes: What Changed in 2026 and What's N
 seoTitle: "South Dakota Electricity Rate Changes 2026 and What's Next"
 url: "/rates/south-dakota/"
 date: 2026-10-04
-lastmod: 2026-11-06
-lastVerified: 2026-11-06
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Rows of solar panels installed on a large corrugated metal roof, seen from above."
 imageCredit: "Photo by Rafael Moreno on [Unsplash](https://unsplash.com/photos/solar-panels-are-installed-on-a-rooftop-73JOOymZQTQ?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -78,7 +78,7 @@ Xcel figures come from the PUC's news release. Black Hills Energy figures come f
 
 ## South Dakota Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts South Dakota's average residential price at 15.15¢/kWh in August 2026, up 9.0% from 13.90¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $151.50 (1,000 × 15.15¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts South Dakota's average residential price at 15.75¢/kWh in October 2026, up 12.4% from 14.01¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $157.50 (1,000 × 15.75¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 6, 2026: Black Hills settlement approved (about +$16.34 a month from Dec. 1).
 
@@ -87,4 +87,4 @@ The U.S. Energy Information Administration (EIA) puts South Dakota's average res
 - [South Dakota PUC, "PUC approves settlement to increase Xcel Energy electric rates below request," May 8, 2026](https://puc.sd.gov/News/2026/05082026.aspx)
 - [KOTA, "PUC begins Black Hills Energy rate case as businesses, hospitals join proceedings," May 2026](https://www.kotatv.com/2026/05/10/puc-begins-black-hills-energy-rate-case-businesses-hospitals-join-proceedings/)
 - [South Dakota Public Utilities Commission, Solar Energy FAQ](https://puc.sd.gov/Publications/solarfaq.aspx)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

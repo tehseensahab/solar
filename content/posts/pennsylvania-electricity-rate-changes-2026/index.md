@@ -3,8 +3,8 @@ title: "Pennsylvania Electricity Rate Changes: What Changed in 2026 and What's N
 seoTitle: "Pennsylvania Electricity Rate Changes 2026 and What's Next"
 url: "/rates/pennsylvania/"
 date: 2026-09-30
-lastmod: 2026-12-10
-lastVerified: 2026-12-10
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Row of brick houses with solar panels covering the dark roofs."
 imageCredit: "Photo by Uitbundig on [Unsplash](https://unsplash.com/photos/a-house-with-a-lot-of-solar-panels-on-the-roof-yxiP843xyrI?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -111,7 +111,7 @@ If you are on default service, compare supplier offers against your utility's Pr
 
 ## Pennsylvania Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Pennsylvania's average residential price at 21.77¢/kWh in August 2026, up 9.2% from 19.93¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $217.70 (1,000 × 21.77¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Pennsylvania's average residential price at 22.14¢/kWh in October 2026, up 8.1% from 20.48¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $221.40 (1,000 × 22.14¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Dec. 10, 2026: full Dec. 1 Price to Compare table for all 11 utilities and year-over-year comparison added; Nov. 28, 2026: PECO June 1 price corrected to 11.759 cents; PPL July 1 price added; net metering details added; Nov. 25, 2026: Dec. 1 Prices to Compare (PECO, Penelec, Met-Ed); Nov. 10, 2026: PPL Dec. 1 Price to Compare.
 
@@ -121,4 +121,4 @@ The U.S. Energy Information Administration (EIA) puts Pennsylvania's average res
 - [PPL Electric Utilities, rates and shopping](https://pplelectric.com/shopping)
 - Pennsylvania PUC, June 1 electric price changes (May 20, 2026): https://www.puc.pa.gov/press-release/2026/puc-alerts-consumers-to-june-1-electric-price-changes-and-higher-summer-energy-costs-5-20-26
 - PAPowerSwitch: https://www.papowerswitch.com/
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
