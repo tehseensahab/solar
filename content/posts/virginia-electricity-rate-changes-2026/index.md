@@ -3,8 +3,8 @@ title: "Virginia Electricity Rate Changes: What Changed in 2026 and What's Next"
 seoTitle: "Virginia Electricity Rate Changes 2026 and What's Next"
 url: "/rates/virginia/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Solar panels mounted on the shingle roof of a house under a clear blue sky."
 imageCredit: "Photo by Michael Roberts on [Unsplash](https://unsplash.com/photos/a-solar-panel-on-the-roof-of-a-house-U0ys6tX7UMU?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -96,7 +96,7 @@ The SCC's own news release could not be opened for this article, so the biennial
 
 ## Virginia Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Virginia's average residential price at 17.64¢/kWh in August 2026, up 11.3% from 15.85¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $176.40 (1,000 × 17.64¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Virginia's average residential price at 17.89¢/kWh in October 2026, up 9.4% from 16.35¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $178.90 (1,000 × 17.89¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -106,4 +106,4 @@ The U.S. Energy Information Administration (EIA) puts Virginia's average residen
 - [Virtue Solar, "Net Metering Protected: SCC Rules on Dominion NEM 2.0 in VA," May 5, 2026](https://www.virtuesolar.com/2026/05/05/net-metering-protected-in-virginia-sccs-final-ruling-on-dominions-nem-2-0/)
 - [pv magazine USA, "Virginia corporation commission approves Dominion Energy NEM 2.0 that looks very similar to NEM 1.0," May 4, 2026](http://pv-magazine-usa.com/2026/05/04/virginia-corporation-commission-approves-dominion-energy-nem-2-0-that-looks-very-similar-to-nem-1-0/)
 - [Southern Environmental Law Center, statement on the Appalachian Power net metering decision, Aug. 29, 2025](https://www.selc.org/press-release/commission-approves-appalachian-power-company-proposal-reducing-compensation-to-rooftop-solar-customers-for-net-exports-while-retaining-essential-elements-of-net-metering/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

@@ -3,8 +3,8 @@ title: "California Electricity Rate Changes: What Changed in 2026 and What's Nex
 seoTitle: "California Electricity Rate Changes 2026 and What's Next"
 url: "/rates/california/"
 date: 2026-09-30
-lastmod: 2026-12-18
-lastVerified: 2026-12-07
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Aerial view of a suburban neighborhood with solar panels on many rooftops along curving streets."
 imageCredit: "Photo by Shanjir H | Photo4life AU on [Unsplash](https://unsplash.com/photos/aerial-view-of-a-suburban-neighborhood-with-houses-and-streets-MXR6DAo8NCo?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -107,7 +107,7 @@ PG&E's 2027-2030 General Rate Case is pending. On Nov. 19, 2026, the CPUC approv
 
 ## California Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts California's average residential price at 29.75¢/kWh in August 2026, down 3.8% from 30.92¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $297.50 (1,000 × 29.75¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts California's average residential price at 32.78¢/kWh in October 2026, down 2.5% from 33.62¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $327.80 (1,000 × 32.78¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Dec. 18, 2026: January 1, 2027 section added and SCE 2027 forecast updated; Dec. 7, 2026: SDG&E Jan. 1, 2027 changes approved Dec. 3 (wildfire cost recovery and 2027 procurement forecast); Nov. 28, 2026: net billing details added; Nov. 27, 2026: PG&E interim increase for Jan. 1, 2027; Nov. 17, 2026: SCE 2027 fuel forecast; Nov. 13, 2026: SCE October 1 change.
 
@@ -128,4 +128,4 @@ The U.S. Energy Information Administration (EIA) puts California's average resid
 - [Stoel Rives, Energy Regulatory Update, Dec. 16, 2026 (SCE Item 21)](https://www.stoel.com/insights/reports/energy-regulatory-updates/december-16-2026)
 - [California Regulatory Intelligence, Dec. 2, 2026 (SCE projected 2027 rates)](https://www.calregulatory.com/sce-rates-utility-risk-and-rowe-news/)
 - [California Regulatory Intelligence, Dec. 17 voting meeting results](https://www.calregulatory.com/data-center-rulemaking-opens-sces-pcia-charges-rise/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

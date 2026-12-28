@@ -3,8 +3,8 @@ title: "Oklahoma Electricity Rate Changes: What Changed in 2026 and What's Next"
 seoTitle: "Oklahoma Electricity Rate Changes 2026 and What's Next"
 url: "/rates/oklahoma/"
 date: 2026-10-04
-lastmod: 2026-11-28
-lastVerified: 2026-11-28
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Transmission towers crossing a flat field with wind turbines in the distance."
 imageCredit: "Photo by American Public Power Association on [Unsplash](https://unsplash.com/photos/transmission-towers-and-wind-turbines-on-the-field-znytbxrOv_4?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -81,7 +81,7 @@ PSO figures come from PSO and commission statements reported by KTUL and GCN, ea
 
 ## Oklahoma Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Oklahoma's average residential price at 14.82¢/kWh in August 2026, up 2.8% from 14.42¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $148.20 (1,000 × 14.82¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Oklahoma's average residential price at 14.66¢/kWh in October 2026, up 1.0% from 14.52¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $146.60 (1,000 × 14.66¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 28, 2026: PSO rate case decided Nov. 5 (2-1 vote); typical 1,100 kWh bill about $5.80 a month below interim rates from December billing (PSO); PSO says no residential refund of interim collections (commission has not confirmed); settlement and refund estimate removed.
 
@@ -96,4 +96,4 @@ The U.S. Energy Information Administration (EIA) puts Oklahoma's average residen
 - [AARP Oklahoma, "AARP Oklahoma Statement on PSO Rate Case Outcome"](https://www.aarp.org/states/oklahoma/aarp-oklahoma-statement-on-pso-rate-case/)
 - [KTUL, "OG&E files first rate review with Oklahoma Corporation Commission since 2023," Oct. 1, 2026](https://ktul.com/news/local/oge-files-first-rate-review-with-oklahoma-corporation-commission-since-2023-10-01-2026)
 - [Oklahoma Corporation Commission, Net Metering in Oklahoma](https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/netmetering.html)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

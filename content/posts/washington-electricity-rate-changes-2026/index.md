@@ -3,8 +3,8 @@ title: "Washington Electricity Rate Changes: What Changed in 2026 and What's Nex
 seoTitle: "Washington Electricity Rate Changes 2026 and What's Next"
 url: "/rates/washington/"
 date: 2026-10-04
-lastmod: 2026-12-22
-lastVerified: 2026-12-22
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Rooftop solar panels in the foreground with wooded hills and blue sky behind."
 imageCredit: "Photo by Aron Schmitz on [Unsplash](https://unsplash.com/photos/solar-panels-on-roof-over-hillside-Fm30OtHVonE?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -105,7 +105,7 @@ The typical bill figures use 800 kWh a month, not the 1,000 kWh used in most of 
 
 ## Washington Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Washington's average residential price at 14.63¢/kWh in August 2026, up 7.2% from 13.65¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $146.30 (1,000 × 14.63¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Washington's average residential price at 15.04¢/kWh in October 2026, up 6.9% from 14.07¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $150.40 (1,000 × 15.04¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Dec. 22, 2026: Avista 2027-2028 approved increases (UE-260007). Nov. 7, 2026: PSE 2027 rate plan (UE-260005).
 
@@ -117,4 +117,4 @@ The U.S. Energy Information Administration (EIA) puts Washington's average resid
 - [Northwest Electric & Solar, "Washington Utility Rate Increases Coming in 2026"](https://nwsolar.com/blog/washington-utility-rate-increases-coming-in-2026/)
 - [A&R Solar, "Washington Net Metering in 2026: What Homeowners Should Know"](https://www.a-rsolar.com/incentives-financing-policy/washington-net-metering/)
 - [Washington UTC, "UTC approves Avista electric and natural gas rates for two years," Dec. 17, 2026 (via EIN Presswire)](https://www.einnews.com/pr_news/963287072/utc-approves-avista-electric-and-natural-gas-rates-for-two-years)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

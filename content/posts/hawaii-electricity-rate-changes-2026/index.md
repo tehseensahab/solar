@@ -3,8 +3,8 @@ title: "Hawaii Electricity Rate Changes: What Changed in 2026 and What's Next"
 seoTitle: "Hawaii Electricity Rate Changes 2026 and What's Next"
 url: "/rates/hawaii/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Small white house with rooftop solar panels surrounded by tropical trees and garden plots."
 imageCredit: "Photo by VD Photography on [Unsplash](https://unsplash.com/photos/an-aerial-view-of-a-house-with-a-solar-panel-on-the-roof-tC4tHCeoO44?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -90,11 +90,11 @@ We used the May 2026 rate summary and did not find October's. The rate case info
 
 ## Hawaii Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Hawaii's average residential price at 47.18¢/kWh in August 2026, up 22.5% from 38.53¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $471.80 (1,000 × 47.18¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Hawaii's average residential price at 49.68¢/kWh in October 2026, up 25.0% from 39.74¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $496.80 (1,000 × 49.68¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
 - [Hawaiian Electric, Effective Rate Summaries, May 2026](https://www.hawaiianelectric.com/documents/billing_and_payment/rates/effective_rate_summary/2026/efs_2026_05.pdf)
 - [Honolulu Civil Beat, "Hawaii Residents Could Face Electric Rate Hike In 2026," May 2025](https://www.civilbeat.org/2025/05/hawaii-residents-could-face-electric-rate-hike-in-2026/)
 - [Hawaiian Electric, Smart Renewable Energy Export](https://www.hawaiianelectric.com/products-and-services/smart-renewable-energy-programs/smart-renewable-energy-export)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

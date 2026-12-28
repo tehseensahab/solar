@@ -3,8 +3,8 @@ title: "Maryland Electricity Rate Changes: What Changed in 2026 and What's Next"
 seoTitle: "Maryland Electricity Rate Changes 2026 and What's Next"
 url: "/rates/maryland/"
 date: 2026-10-04
-lastmod: 2026-11-14
-lastVerified: 2026-11-14
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Row of electric meters mounted on a weathered white wall with conduit below."
 imageCredit: "Photo by Tim Mossholder on [Unsplash](https://unsplash.com/photos/gray-electric-meters-RDqeSz1cM5E?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -100,7 +100,7 @@ The Pepco SOS figures come from a third-party analysis of published rates, suppo
 
 ## Maryland Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Maryland's average residential price at 21.40¢/kWh in August 2026, up 7.6% from 19.89¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $214.00 (1,000 × 21.40¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Maryland's average residential price at 22.20¢/kWh in October 2026, down 0.7% from 22.36¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $222.00 (1,000 × 22.20¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 **Changes since first publication:** Nov. 14, 2026: net metering closes to new customers July 1, 2027 (Ch. 353); Oct. 21, 2026: OPC recommends a $43.9 million BGE decrease.
 
@@ -111,5 +111,5 @@ The U.S. Energy Information Administration (EIA) puts Maryland's average residen
 - [Honeydew Advisors, "Maryland Pepco SOS Supply Rates: Where They Stand in 2026"](https://honeydewadvisors.com/md-pepco-rate-analysis/)
 - [EnergyChoiceMatters, "Pepco-MD Residential, Small Commercial SOS Rates Increasing 11-13% In October," April 22, 2026](http://www.energychoicematters.com/stories/20260422a.html)
 - [Solar United Neighbors, "Net metering in Maryland"](https://solarunitedneighbors.org/resources/net-metering-in-maryland/)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
 - [FirstEnergy, Potomac Edison rate proposal (last modified Sept. 8, 2026)](https://www.firstenergycorp.com/newsroom/news_articles/pe-proposes-rate-adjustment.html)

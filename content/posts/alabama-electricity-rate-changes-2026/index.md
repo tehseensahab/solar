@@ -3,8 +3,8 @@ title: "Alabama Electricity Rate Changes: What Changed in 2026 and What's Next"
 seoTitle: "Alabama Electricity Rate Changes 2026 and What's Next"
 url: "/rates/alabama/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Utility poles and bare trees silhouetted against an orange and teal sunset."
 imageCredit: "Photo by Jay Heike on [Unsplash](https://unsplash.com/photos/sunset-over-a-rural-landscape-with-power-lines-ytf2iFVFM6Y?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -87,7 +87,7 @@ We did not open PSC orders or Alabama Power's tariff. The 2028 figures and the g
 
 ## Alabama Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Alabama's average residential price at 16.33¢/kWh in August 2026, up 0.4% from 16.26¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $163.30 (1,000 × 16.33¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Alabama's average residential price at 16.80¢/kWh in October 2026, up 0.6% from 16.70¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $168.00 (1,000 × 16.80¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
@@ -96,4 +96,4 @@ The U.S. Energy Information Administration (EIA) puts Alabama's average resident
 - [WBRC, "Alabama's new energy law shakes up utility oversight, offers little cost savings," April 4, 2026](https://www.wbrc.com/2026/04/04/alabamas-new-energy-law-shakes-up-utility-oversight-offers-little-cost-savings/)
 - [Alabama Power, Rate Rider RGB](https://www.alabamapower.com/content/dam/alabama-power/pdfs-docs/Rates/RGB.pdf)
 - [Canary Media, "Alabama Power can keep charging steep rooftop solar fee"](https://www.canarymedia.com/articles/solar/alabama-power-charge-rooftop-solar-fee)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)

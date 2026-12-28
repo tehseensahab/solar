@@ -3,8 +3,8 @@ title: "Utah Electricity Rate Changes: What Changed in 2026 and What's Next"
 seoTitle: "Utah Electricity Rate Changes 2026 and What's Next"
 url: "/rates/utah/"
 date: 2026-10-04
-lastmod: 2026-10-28
-lastVerified: 2026-10-28
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 imageAlt: "Transmission towers silhouetted at sunset with hills on the horizon."
 imageCredit: "Photo by DM David on [Unsplash](https://unsplash.com/photos/power-lines-and-towers-silhouetted-against-a-colorful-sunset-4BGLvNFvfYM?utm_source=solarexaminer&utm_medium=referral)"
 categories: ["electric-rates"]
@@ -91,11 +91,11 @@ Figures come from Utah News Dispatch. We did not open the Public Service Commiss
 
 ## Utah Statewide Average
 
-The U.S. Energy Information Administration (EIA) puts Utah's average residential price at 13.31¢/kWh in August 2026, down 2.3% from 13.62¢ in August 2025. The U.S. average was 18.16¢. At 1,000 kWh that works out to $133.10 (1,000 × 13.31¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
+The U.S. Energy Information Administration (EIA) puts Utah's average residential price at 12.78¢/kWh in October 2026, down 6.1% from 13.61¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $127.80 (1,000 × 12.78¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
 ## Sources
 
 - [Utah News Dispatch, "Rocky Mountain Power's Utah rate conflict may be settled with an additional 4.2% hike," July 6, 2026](https://utahnewsdispatch.com/2026/07/06/rocky-mountain-powers-utah-rate-conflict-may-be-settled/)
 - [Utah News Dispatch, "As Utah approves settlement with Rocky Mountain Power, advocates worry about transparency," Aug. 7, 2026](https://utahnewsdispatch.com/2026/08/07/settlement-with-rocky-mountain-power-approved-advocates-worry-about-transparency/)
 - [Rocky Mountain Power, Utah Schedule 137: Net Billing Service](https://www.rockymountainpower.net/content/dam/pcorp/documents/en/rockymountainpower/rates-regulation/utah/rates/137_Net_Billing_Service.pdf)
-- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (August 2026 data, released October 23, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A (October 2026 data, released December 22, 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
