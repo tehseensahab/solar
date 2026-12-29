@@ -35,3 +35,24 @@ Calculations: 16x12=192; 20x12=240; 240-192=48; 20-16=4.
 - SECONDARY: 11.15% approved, Arizona Capitol Times summary (full article not readable, redirect loop); 3-2 vote and names, Yahoo/KTAR/KJZZ; about $15 a month and failed 10% cap, Arizona Republic via Yahoo; final bill impact still being calculated, KJZZ/KTAR/AZFamily.
 - Calc: 21.98 x 12 = 263.76 (about $264).
 - NOT CONFIRMED: grid access charge outcome; adopted amendments; final ESP tiers; final tariffs; first yearly update date. Re-check early January 2027 (azcc.gov news, aps.com rate sheets).
+
+## Update 2026-12-29 (STEP 3b; also /rates/arizona/)
+
+Keyword: aps rate increase | 170/mo | SD 39 | stable (Sep-Nov 2026 avg 140 vs 12-mo avg ~180; Nov 2026 = Nov 2025 at 140-170) | informational. "aps rate increase 2027": 0 volume (SD 4).
+
+Research log:
+claim | verbatim quote | URL | date
+1 APS avg residential net impact ~9.65% from Jan 1 2027 | "Starting Jan. 1, 2027, the average residential customer will experience a net impact of approximately 9.65%." | https://www.aps.com/ratecase | accessed 2026-12-29
+2 <$14 at 1,000 kWh | "This would result in a monthly bill increase of less than $14 for a typical residential customer using 1,000 kWh per month." | https://www.aps.com/ratecase | same
+3 AutoPay credit ends | "The $0.48 monthly AutoPay credit will be discontinued." | https://www.aps.com/ratecase
+4 ESP changes, no timeline | "Changes in 2027 will expand and increase monthly discounts for certain qualified customers." / "We do not have a timeline as to when these changes will take effect" | https://www.aps.com/ratecase
+5 Filing Dec 23 | KTAR: figures from a "filing the utility provider made Wednesday" (article Dec 23, 2026, a Wednesday) | https://ktar.com/arizona-news/aps-rates-increase-january-2027 ; azfamily: "APS customers can expect to see their bills increase by 9.65% on average when new rates take effect Jan. 1" | https://www.azfamily.com/2026/12/23/aps-says-typical-residential-bill-will-rise-nearly-10-under-new-rates/
+6 Judge's version 10.24% residential per APS | azfamily: ALJ November recommendation a "10.24% impact" on a typical residential customer, which APS says its latest filing is below; KTAR: increase "is smaller than the 10.24% an administrative law judge recommended in November." | azfamily / KTAR above
+7 Request ~14%, ~$20/mo | KTAR Dec 22: APS first requested a 14% residential increase, about $20 a month for a typical household | https://ktar.com/arizona-news/aps-rate-hike-lopez-reopen-case
+8 Lopez reconsideration | KTAR Dec 22: Lopez, who voted for the hike Dec 17, asked colleagues to reopen; letter: "concerned about the disproportional impact to residential ratepayers"; asked case possibly be sent back to Hearing Division; no vote scheduled; increase still set for Jan 1. KJZZ Dec 23: staff Doug Clark "it's up to the chair as to whether there will be an open meeting to reconsider or not." new rates "set to go into effect Jan. 1." | KTAR above; https://www.kjzz.org/text/politics/2026-12-23/arizona-regulators-just-approved-aps-rate-hike-one-commissioner-is-asking-to-reconsider-the-vote
+9 GAC kept at current level | KJZZ Dec 21 headline "Regulators keep extra fee on APS solar customers that's blocked by court order"; ROO "rejects APS's proposed increases to the grid access charge," "maintain[s] them at current levels," moves GAC "into a standalone surcharge"; APS appealed to Supreme Court Dec 14 | https://kjzz.org/politics/2026-12-21/regulators-keep-extra-fee-on-aps-solar-customers-thats-blocked-by-court-order
+10 KJZZ Dec 24: commission changes brought average to "about 9.7%" per APS; unclear whether increases remain | https://kjzz.org/politics/2026-12-24/how-the-aps-rate-increase-will-affect-arizona-customer-bills-in-2027
+Pre-existing (from Dec 18 update, already verified then): $453.4M base, $370.4M net (Pinnacle West 8-K), ACC Dec 14 table.
+Calcs: 150*0.0965=14.475 -> $14.48; 200*0.0965=19.30.
+
+Independent fact-check (fresh subagent, 4 sources re-fetched: aps.com/ratecase, KJZZ Dec 21, KTAR Dec 22, azfamily Dec 23): 21 claims VERIFIED, 7 QUALIFIED (reworded: filing attribution to KTAR only; 9.65% not tied to $370.4M; "(APS estimate)" label; Jan. 1 start attributed to KTAR/KJZZ, no legal inference; standalone surcharge credited to judge's order only; GAC "depends largely on that appeal"), 0 NOT VERIFIED. Calculations 150x0.0965=$14.48, 200x0.0965=$19.30 confirmed.
