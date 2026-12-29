@@ -12,3 +12,7 @@ Checked November 26, 2026. Byline John Marshall. One independent fact-check agen
 - State terms: California, Florida, Texas, Arizona, Colorado, Virginia; in-body links to all six /posts/<state>-electricity-rate-changes-2026/ pages in paragraph 2. Not legal advice disclaimer in body.
 
 COVER: Unsplash photo 9uDebbWvOKg (Izak D, aerial view of a subdivision), free Unsplash License.
+
+## Update Dec 29, 2026
+- Colorado HB26-1007 (Session Laws 2026 ch. 127, signed May 7, 2026; bill page shows effective Aug 12, 2026, no referendum noted): C.R.S. 40-2-140(1)(e) portable-scale device = single PV system per address, max 1,920 W to grid, NRTL labeled and listed; (7)(a)-(e) on and after Jan 1, 2027: no unreasonable prohibition; covenants that unreasonably restrict void; device is an energy efficiency measure under 38-33.3-106.7 and, notwithstanding 106.7(3)(d), may go on a limited common element; reasonable restrictions (prior notice, fire/overload, harm, location); securing to unit or a limited common element patio, deck or balcony solely serving the unit; liability, costs, indemnity. Conforming 38-33.3-106.7(1)(b)(VII). VERIFIED (official session law text and bill page). 106.7(3)(d) wording from colorado.public.law copy.
+- Added to the Colorado section, takeaway 5, condo FAQ, "Who this does not cover", sources; lastmod/lastVerified moved to Dec 29.
