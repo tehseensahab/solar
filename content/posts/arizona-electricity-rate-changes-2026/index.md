@@ -15,14 +15,14 @@ author: "Tehseen Arbab"
 tags: ["Arizona", "APS", "Tucson Electric Power", "Arizona Corporation Commission"]
 takeaways:
   - "The Arizona Corporation Commission (ACC) approved the APS rate increase 3-2 on Dec. 17, 2026. New rates start Jan. 1, 2027."
-  - "The APS order raises base revenue by about $453.4 million a year. The ACC's estimates before its amendments were about $15 to $23 more a month for homes without solar; final figures are still being calculated."
+  - "The APS order raises base revenue by about $453.4 million a year. APS says the average residential net bill impact is about 9.65%, or less than $14 a month at 1,000 kWh."
   - "The ACC approved Tucson Electric Power's rate increase on Nov. 17, 2026. TEP says average Basic plan residential bills rise about 9.4%, or about $13 a month, from Dec. 1."
-  - "APS proposed more than doubling the grid access charge paid by rooftop solar customers. Vote Solar reported the judge recommended rejecting that; we could not confirm the final outcome. A June 2026 Court of Appeals decision vacated the existing charge."
+  - "Regulators did not raise the grid access charge on APS rooftop solar customers and kept it at its current level, KJZZ reported. The charge remains blocked after a June 2026 Court of Appeals decision; APS has appealed to the Arizona Supreme Court."
 faq:
   - q: "When do APS rates go up?"
     a: "January 1, 2027. The Arizona Corporation Commission approved the increase on December 17, 2026 by a 3-2 vote. We found no approved APS change for October 1, 2026."
   - q: "How much will APS bills rise?"
-    a: "The ACC estimated before the vote that a single-family home without solar on a fixed plan using 1,050 kWh would pay $21.98 more a month, from $183.34 to $205.32. Commissioners then amended the order, and final bill impacts were still being calculated as of December 18, 2026."
+    a: "APS says the average residential customer will see a net impact of about 9.65% from January 1, 2027, or less than $14 a month for a typical customer using 1,000 kWh. The ACC's pre-vote estimates for the judge's version were higher, about $15 to $23 a month for homes without solar."
   - q: "Does SRP follow the same process?"
     a: "No. Salt River Project is governed by its own elected board, not the Arizona Corporation Commission, and is not covered in this article."
   - q: "What does APS pay for exported solar power?"
@@ -38,7 +38,7 @@ This article covers APS, which serves about 1.5 million customers, and TEP, whic
 | Item | Utility | Status | Residential impact |
 |---|---|---|---|
 | Last base rate increase | APS | Effective March 1, 2024 | About 8.3%, $10 to $12 a month |
-| Approved rate case | APS | Approved Dec. 17, 2026; effective Jan. 1, 2027 | About $15 to $23 a month without solar (ACC estimate before amendments) |
+| Approved rate case | APS | Approved Dec. 17, 2026; effective Jan. 1, 2027 | About 9.65% average; less than $14 a month at 1,000 kWh (APS) |
 | Approved rate case | TEP | Approved Nov. 17, 2026; effective Dec. 1 | About 9.4%, about $13 a month, Basic plan (TEP) |
 | October 1, 2026 | APS | n/a | No approved change found |
 
@@ -53,7 +53,9 @@ The ACC voted 3-2 to approve the APS rate case, with amendments. APS's parent co
 
 The Arizona Capitol Times reports the increase as 11.15%, the figure the judge recommended. APS originally asked for 14.69%, or about $20 a month for a typical home.
 
-**Bill impact:** the ACC's Dec. 14 estimates for the judge's version, for homes without solar:
+**Bill impact:** APS says that starting Jan. 1, 2027 the average residential customer will see a net impact of about 9.65%, or less than $14 a month for a typical customer using 1,000 kWh. The $0.48 monthly AutoPay credit ends. Commissioner Rene Lopez, who voted yes, asked on Dec. 22 for the decision to be reconsidered; no meeting on that request had been set in reports through Dec. 23.
+
+Before the vote, the ACC's Dec. 14 estimates for the judge's version, for homes without solar, were higher:
 
 | Home | Monthly increase |
 |---|---|
@@ -61,7 +63,7 @@ The Arizona Capitol Times reports the increase as 11.15%, the figure the judge r
 | Single-family, time-of-use, 1,050 kWh | $22.52 summer, $19.53 winter |
 | Multi-family, time-of-use | $19.67 summer, $14.83 winter |
 
-Commissioners amended the order after these estimates, and final bill impacts were still being calculated as of Dec. 18. Details: [APS rate increase 2027](/posts/aps-rate-increase-2027/).
+Commissioners amended the order after these estimates. Details: [APS rate increase 2027](/posts/aps-rate-increase-2027/).
 
 ## TEP: Approved November 17, 2026
 
@@ -88,7 +90,7 @@ Arizona ended net metering for new customers under a 2016 Arizona Corporation Co
 - **APS export rate:** about 6.17¢ per kWh for systems interconnected in 2026, according to an installer summary. The rate is locked for 10 years from interconnection.
 - **Yearly reset:** the rate offered to new customers can fall by no more than 10% a year. The same summary says APS proposed about 5.55¢ from September 2026, pending approval.
 - **TEP export rate:** about 5¢ to 6¢ per kWh, with a lock of up to 10 years.
-- **Grid access charge:** the extra charge on APS solar customers set in 2024 (KJZZ: $2 to $3 a month) was vacated by the Arizona Court of Appeals on June 16, 2026; KJZZ reported on Oct. 30 that the court would not reinstate it and that APS plans to appeal. In the 2026 case APS asked to more than double the charge. Vote Solar reported the judge recommended rejecting that; we could not confirm what the final order does.
+- **Grid access charge:** the extra charge on APS solar customers set in 2024 (KJZZ: $2 to $3 a month) was vacated by the Arizona Court of Appeals on June 16, 2026; KJZZ reported on Oct. 30 that the court would not reinstate it and that APS plans to appeal. In the 2026 case APS asked to more than double the charge; KJZZ reported on Dec. 21 that regulators kept it at its current level, as the judge recommended, and that APS appealed to the Arizona Supreme Court on Dec. 14.
 
 **What it means:** at roughly 6¢ for exports against a retail rate around 15¢, solar you use yourself is worth more than twice what you export. Systems sized to daytime use, or paired with a battery, pay back faster. A larger fixed charge would lengthen payback.
 
@@ -96,20 +98,23 @@ Arizona ended net metering for new customers under a 2016 Arizona Corporation Co
 
 - **January 1, 2027:** new APS rates take effect.
 - **Early 2027:** watch for APS's final rate sheets, which will show the increase for each plan.
-- **No date yet:** the first APS yearly rate update, which needs ACC approval, and any Arizona Supreme Court action on the grid access charge.
+- **No date yet:** any ACC meeting on Commissioner Lopez's reconsideration request, the first APS yearly rate update, which needs ACC approval, and any Arizona Supreme Court action on the grid access charge.
 
 ## Limitations
 
-APS revenue, return and start date are approved terms from Pinnacle West's SEC filing. The APS bill estimates describe the judge's version, before the commission's amendments; we did not find the final written order or 2027 rate sheets as of Dec. 18, 2026. TEP figures in the approval section are approved. The ACC's docket system could not be opened. The TEP recommended order details come from news and Consumer Reports; we could not open the order itself. SRP and electric cooperatives were not researched. Net metering terms on this page were last reviewed on October 5, 2026.
+APS revenue, return and start date are approved terms from Pinnacle West's SEC filing. The 9.65% APS bill impact is from APS's rate case page; the ACC table describes the judge's version, before the commission's amendments. We did not find the final written order or 2027 rate sheets as of Dec. 29, 2026. TEP figures in the approval section are approved. The ACC's docket system could not be opened. The TEP recommended order details come from news and Consumer Reports; we could not open the order itself. SRP and electric cooperatives were not researched. Net metering terms on this page were last reviewed on October 5, 2026.
 
 ## Arizona Statewide Average
 
 The U.S. Energy Information Administration (EIA) puts Arizona's average residential price at 15.46¢/kWh in October 2026, down 0.6% from 15.55¢ in October 2025. The U.S. average was 18.64¢. At 1,000 kWh that works out to $154.60 (1,000 × 15.46¢). This is EIA's statewide figure: all residential revenue divided by all residential kWh, across every utility, fixed charges included. It is preliminary, and it is not any one utility's rate.
 
-**Changes since first publication:** Dec. 18, 2026: ACC approval of APS rates on Dec. 17 (about $453.4 million; effective Jan. 1, 2027) and ACC bill estimates; Dec. 9, 2026: APS recommended order (11.15% base revenue; about $16 a month per consumer groups), vote Dec. 17, grid access charge status; Nov. 20, 2026: ACC approval of TEP rates (about +9.4% Basic plan from Dec. 1); Oct. 28, 2026: ALJ recommended order (about +11.2%).
+**Changes since first publication:** Dec. 29, 2026: APS post-decision residential impact (about 9.65%; less than $14 a month at 1,000 kWh) and grid access charge kept at current level; Dec. 18, 2026: ACC approval of APS rates on Dec. 17 (about $453.4 million; effective Jan. 1, 2027) and ACC bill estimates; Dec. 9, 2026: APS recommended order (11.15% base revenue; about $16 a month per consumer groups), vote Dec. 17, grid access charge status; Nov. 20, 2026: ACC approval of TEP rates (about +9.4% Basic plan from Dec. 1); Oct. 28, 2026: ALJ recommended order (about +11.2%).
 
 ## Sources
 
+- [APS, rate case page: 2027 rate adjustment and residential impact](https://www.aps.com/ratecase)
+- [KJZZ, "Regulators keep extra fee on APS solar customers that's blocked by court order," Dec. 21, 2026](https://kjzz.org/politics/2026-12-21/regulators-keep-extra-fee-on-aps-solar-customers-thats-blocked-by-court-order)
+- [KTAR, Commissioner Lopez asks to reopen APS rate case, Dec. 22, 2026](https://ktar.com/arizona-news/aps-rate-hike-lopez-reopen-case)
 - [Pinnacle West Capital, Form 8-K, APS rate case decision, Dec. 18, 2026](https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/pnw-20261217.htm)
 - [Arizona Corporation Commission, APS residential bill estimates, Dec. 14, 2026](https://azcc.gov/news/home/2026/12/14/acc-to-vote-on-aps-rate-case-at-december-17--2026-open-meeting)
 - [Arizona Capitol Times, "Divided commission grants APS its rate increase," Dec. 18, 2026](https://azcapitoltimes.com/news/2026/12/18/divided-commission-grants-aps-its-rate-increase/)
