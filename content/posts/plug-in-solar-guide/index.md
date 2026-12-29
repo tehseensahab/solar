@@ -1,8 +1,8 @@
 ---
 title: "Plug-In Solar Panels: How They Work, Rules and Limits"
 date: 2026-12-19T05:00:00Z
-lastmod: 2026-12-19
-lastVerified: 2026-12-19
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 description: "Plug in solar panels feed a wall outlet and trim your bill. See state watt limits, safety rules, and what a 360-watt kit can save: about $47 to $91 a year."
 categories: ["equipment"]
 tags: ["plug-in solar", "balcony solar", "UL 3700", "renters", "microinverters", "solar payback"]
@@ -66,7 +66,7 @@ Smaller kits face fewer hurdles in some states:
 
 Ten states had enacted plug-in solar laws as of December 2026: the six above plus Connecticut, Maryland, New Hampshire and New Jersey. We have not checked the last four against their statutes; they come from Bright Saver's state list, which shows New Hampshire's law starting Jan. 1, 2027, and New Jersey's on March 1, 2027.
 
-New York's legislature passed a bill too. Canary Media reported that the governor had until Dec. 19, 2026, to sign or veto it, and that it becomes law if she does neither. We had not seen a decision when we published.
+New York is not on the list. Its legislature passed a plug-in solar bill, the SUNNY Act (A9111C/S8512C), in May 2026, but Gov. Kathy Hochul vetoed it on Dec. 19, 2026 (veto memo 168). The bill's Assembly sponsor has said supporters will try again in 2027.
 
 **If your state has no plug-in law, ask your utility before you buy.** These laws exist to exempt small systems from interconnection rules written for larger ones. Without that exemption, your utility may treat a plug-in kit like any other solar system and expect an application.
 
@@ -166,6 +166,8 @@ If you own a good roof, a full system does far more for your bill. If you can't 
 - Prices and certifications are changing month to month. We have not tested any kit.
 - We read six state laws, not all ten, and this is general information, not legal advice.
 
+**Changes since first publication:** Dec. 29, 2026: New York's plug-in solar bill marked as vetoed on Dec. 19, 2026.
+
 ## Sources
 
 | Claim | Source | Status |
@@ -178,7 +180,8 @@ If you own a good roof, a full system does far more for your bill. If you can't 
 | Maine: 420 W and 1,200 W tiers, electrician, dedicated circuit, 0.2-second shutoff, no net energy billing | [35-A M.R.S. § 3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) | Verified |
 | Vermont: 1,200 W per meter, UL 3700, landlord notice, net metering exclusion, effective July 1, 2026 | [Vermont Act 149 (S.202) of 2026](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf) | Verified |
 | List of ten states; Maine, Colorado, California, New Hampshire and New Jersey start dates | [Bright Saver, Where Is Plug-In Solar Legal?](https://www.brightsaver.org/is-plug-in-solar-legal) | Qualified (advocacy group and kit seller) |
-| New York bill status | [Canary Media, Dec. 9, 2026](https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill) | Qualified (news report) |
+| New York: SUNNY Act vetoed Dec. 19, 2026 (memo 168) | [NY Senate, A9111C bill status](https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C) | Verified |
+| New York sponsor plans to reintroduce in 2027 | [PV Tech, Dec. 21, 2026](https://www.pv-tech.org/backlash-new-york-governor-veto-balcony-solar-bill/) | Qualified (news report) |
 | Overload, shock and GFCI hazards | [UL Solutions, Safety Considerations for Plug-In Photovoltaic Systems](https://www.ul.com/insights/safety-considerations-plug-photovoltaic-pipv-systems) | Verified |
 | UL 3700 program and scope | [UL Solutions, Jan. 8, 2026](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) | Verified |
 | First system-level certification claim | [Hoymiles release, Dec. 16, 2026](https://www.prnewswire.com/news-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us-302969000.html); conditions from a [copy of pv magazine's Dec. 17 report](https://now.solar/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit-pv-magazine-usa/) | Qualified (company claim, trade press) |

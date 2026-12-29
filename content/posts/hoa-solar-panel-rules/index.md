@@ -1,7 +1,8 @@
 ---
 title: "HOA Solar Panel Rules: What Your HOA Can and Cannot Ban"
 date: 2026-11-26T05:00:00Z
-lastVerified: 2026-11-26
+lastmod: 2026-12-29
+lastVerified: 2026-12-29
 description: "HOA solar panel rules: in California, Florida, Texas, Arizona and Colorado, state law bars an HOA from banning rooftop solar outright. Virginia is different."
 categories: ["costs-incentives"]
 states: ["California", "Florida", "Texas", "Arizona", "Colorado", "Virginia"]
@@ -15,7 +16,7 @@ takeaways:
   - "California voids HOA rules that raise a photovoltaic system's cost by more than $1,000 or cut its efficiency by more than 10%, and an application not denied in writing within 45 days is deemed approved (Civil Code 714)."
   - "Colorado lets HOAs set aesthetic rules only if they do not add more than 10% to the cost, cut performance by more than 10%, or take more than 60 days to review; an application not denied or returned for changes within 60 days is deemed approved (C.R.S. 38-30-168)."
   - "Texas lets an HOA require a designated roof area unless another spot would raise estimated yearly production by more than 10%, and it can require prior approval (Property Code 202.010)."
-  - "Virginia is the main exception among the six: an HOA can prohibit solar if its recorded declaration says so. In Texas, Colorado and Virginia, the law leaves associations more control over common areas, and condo or shared roofs often follow different rules."
+  - "Virginia is the main exception among the six: an HOA can prohibit solar if its recorded declaration says so. In Texas, Colorado and Virginia, the law leaves associations more control over common areas, and condo or shared roofs often follow different rules. One exception: from Jan. 1, 2027, Colorado lets condo and HOA owners put a small plug-in solar device on a balcony, patio or deck that serves only their unit."
 faq:
   - q: "Can my HOA stop me from installing solar panels?"
     a: "In California, Florida, Texas, Arizona and Colorado, state law bars HOA rules that prohibit solar on your own home, though the HOA can usually set placement and appearance rules and require approval. In Virginia, an HOA can prohibit solar only if its recorded declaration says so. Other states have their own laws, or none; check your state's statute and your HOA's documents."
@@ -24,7 +25,7 @@ faq:
   - q: "How long does an HOA have to approve solar panels?"
     a: "In California, an application not denied in writing within 45 days of receipt is deemed approved, unless the delay comes from a reasonable request for more information. In Colorado, an application not denied or returned for changes within 60 days is deemed approved. Texas requires a decision within a reasonable period or the period in the HOA's documents. Florida, Arizona and Virginia's solar sections set no specific deadline."
   - q: "Can a condo association ban solar panels?"
-    a: "It often can on shared property. Texas and Virginia let associations prohibit or restrict solar on common areas, and Colorado's law gives no right to install on common elements. Florida's law excludes patio railings in condominiums, cooperatives and apartments. If you own the roof over your unit, your state's law and your declaration decide."
+    a: "It often can on shared property. Texas and Virginia let associations prohibit or restrict solar on common areas, and Colorado's solar access law gives no right to install rooftop systems on common elements. From Jan. 1, 2027, though, Colorado lets an owner put a plug-in (balcony) solar device of up to 1,920 watts on a limited common element, such as a balcony, patio or deck that serves only their unit. Florida's law excludes patio railings in condominiums, cooperatives and apartments. If you own the roof over your unit, your state's law and your declaration decide."
   - q: "What should I do if my HOA denies my solar application?"
     a: "Ask for the reason in writing and compare it with your state's law. In Colorado, a denial must not be arbitrary or capricious and its basis must be described in reasonable detail. Several of these laws award attorney fees to the winning side in a lawsuit. Talk with a lawyer before you sue; this guide is not legal advice."
 ---
@@ -101,6 +102,8 @@ Associations may adopt "aesthetic provisions that impose reasonable restrictions
 
 An application not denied or returned for changes within 60 days is deemed approved. A denial "must not be arbitrary or capricious," and "the basis for any denial must be described in reasonable detail." Bona fide safety requirements from building codes or electrical standards still apply. The law gives no right to put a device on a limited or general common element of a common interest community, and the section does not apply to an association that includes time share units.
 
+Plug-in solar is the exception to that common-element rule. Under House Bill 26-1007, signed May 7, 2026, from Jan. 1, 2027, no one may "unreasonably prohibit" a portable-scale solar device, and covenants that unreasonably restrict one are void. The law defines that as a single listed system per address that sends no more than 1,920 watts to the grid. It counts the device as an energy efficiency measure under C.R.S. 38-33.3-106.7, and, notwithstanding that statute's common-element carve-out, lets an owner install one on a limited common element of a common interest community. The association can still set reasonable rules, including prior notice, fire and electrical-overload safety, preventing harm to people or property, and where the device goes. It can require you to secure the device to your unit or to a patio, deck or balcony that serves only your unit, hold you responsible for the costs and liability, and require you to indemnify the association and other owners. Roofs and other general common elements are not covered. Our [plug-in solar guide](/posts/plug-in-solar-guide/) covers how these kits work and what they save.
+
 ## Virginia: A Ban Is Possible if the Declaration Says So
 
 Virginia Code 55.1-1820.1 starts from a different place. It says: "No association shall prohibit an owner from installing a solar energy collection device on that owner's property unless the recorded declaration for the association establishes such a prohibition." So the first thing to check in Virginia is your declaration.
@@ -130,9 +133,11 @@ How we calculated it: 10% and 5% of $25,000. Florida, Texas and Arizona do not u
 ## Who This Does Not Cover
 
 - **Other states.** Other states may have their own solar access laws, with different rules, or none. Check your state's statute.
-- **Condos and shared roofs.** If the roof is a common element, the association usually has much more control.
+- **Condos and shared roofs.** If the roof is a common element, the association usually has much more control. Colorado's plug-in solar rule, above, is the exception for balconies, patios and decks that serve only your unit.
 - **Local rules.** Historic districts, building permits and utility interconnection are separate from HOA approval.
 - **Leases and PPAs.** The HOA rules are the same, but your lease or PPA contract may add its own steps; see [solar lease vs. buying](/posts/solar-lease-vs-buy/).
+
+**Changes since first publication:** Dec. 29, 2026: Colorado's plug-in solar law (HB26-1007), which lets condo and HOA owners use a plug-in device on a balcony, patio or deck from Jan. 1, 2027, added to the Colorado section, a takeaway, the condo FAQ and sources.
 
 ## Sources and verification
 
@@ -143,5 +148,6 @@ How we calculated it: 10% and 5% of $25,000. Florida, Texas and Arizona do not u
 | Texas: may not prohibit or restrict except listed cases; roofline, slope, frame color; designated area unless more than 10% more production (NREL tool); prior approval; reasonable period; written determination; adjoining owners; fewer than 51 units; 2015 amendment | [Texas Property Code 202.010 (texas.public.law copy)](https://texas.public.law/statutes/tex._prop._code_section_202.010); [HB 362 (2011), enrolled](https://capitol.texas.gov/tlodocs/82R/billtext/html/HB00362F.HTM) | Verified (from third-party copy of the code) |
 | Arizona: association shall not prohibit; reasonable placement rules that do not affect cost or efficiency; attorney fees | [A.R.S. 33-1816](https://www.azleg.gov/ars/33/01816.htm) | Verified |
 | Colorado: void if it prohibits or restricts; 10% cost, 10% performance, 60-day limits; deemed approval; denial standards; safety rules; common elements; time share exception | [C.R.S. 38-30-168 (colorado.public.law copy)](https://colorado.public.law/statutes/crs_38-30-168) | Verified (from third-party copy of the code) |
+| Colorado plug-in solar from Jan. 1, 2027: no unreasonable prohibition; covenants void; 1,920 W, one system per address, listed; energy efficiency measure; limited common elements allowed; reasonable restrictions; securing, liability and indemnity | [Colorado HB26-1007, Session Laws ch. 127](https://leg.colorado.gov/laws/session-laws/4861/download); [bill page](https://leg.colorado.gov/bills/HB26-1007); [C.R.S. 38-33.3-106.7 (colorado.public.law copy)](https://colorado.public.law/statutes/crs_38-33.3-106.7) | Verified |
 | Virginia: no prohibition unless recorded declaration establishes one; reasonable restrictions; 5% cost and 10% production tests; NABCEP documentation; common areas; resale certificate; 2023 amendments | [Va. Code 55.1-1820.1](https://law.lis.virginia.gov/vacode/title55.1/chapter18/section55.1-1820.1) | Verified |
 | Dollar examples | Our arithmetic on a hypothetical $25,000 system | Verified |

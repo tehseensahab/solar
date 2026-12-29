@@ -28,3 +28,6 @@ One fresh subagent (did not write the draft), Dec. 19, 2026. Re-fetched 5: Va. C
 - Not verified, resolved: "All six bar ... approval" (CA and VT quotes then fetched and logged, row 18; kept); "UL 1741 ... does not cover the plug-in hazards" (removed, replaced with UL's contact-safety quote).
 - Qualified, fixed: CA lease/HOA wording, CO tenants, outage FAQ, savings range limited to south/west, mounting vs other drivers, California start date attribution, export row wording, "few complete systems", 391 W "of output".
 - Kept as attributed: ten-state count (Bright Saver, Canary Media); New York status as of publication.
+
+## Update Dec 29, 2026
+- New York SUNNY Act A9111C / S8512C: delivered to governor Dec 8, 2026; vetoed Dec 19, 2026 (veto memo 168); tabled Dec 21 (nysenate.gov A9111C status). VERIFIED. Sponsor Gallagher's plan to return next year (PV Tech, Dec 21, 2026). QUALIFIED. Replaced the "had not seen a decision" paragraph and the Canary Media source row; lastmod/lastVerified moved to Dec 29.
