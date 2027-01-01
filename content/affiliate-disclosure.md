@@ -11,6 +11,7 @@ Solar Examiner may earn money from some of the links and content on this site. T
 
 - **Affiliate links:** if you click a link and buy something or sign up, the company may pay us a commission.
 - **Sponsored content:** a company may pay us to publish an article or a placement about its product or service. Links in sponsored content are marked `rel="sponsored"`. See [write for us](/write-for-us/).
+- **Paid links:** a company may pay us to add a relevant link to an existing article. We label these as paid links and mark them `rel="sponsored"`. We do not add them to reviews, rankings or recommendations.
 
 ## How we label it
 
