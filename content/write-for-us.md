@@ -1,10 +1,26 @@
 ---
 title: "Write for us"
 seoTitle: "Write for Us: Solar and Energy Guest Posts"
-description: "How to publish a sponsored article on Solar Examiner: what we accept, link rules, editorial review and how to pitch. Plus how energy experts can contribute."
+description: "How to publish a paid article on Solar Examiner: prices, turnaround, what we accept, link rules, editorial review and how to pitch."
 ---
 
 Solar Examiner publishes sponsored articles on residential solar, home batteries, electricity rates and consumer energy costs. Our readers are mostly US homeowners and electricity customers, so every piece has to help them make a decision.
+
+## Prices and turnaround
+
+We only publish paid guest posts. We don't accept free guest posts, link exchanges or commission deals.
+
+| Option | Price | Turnaround |
+|---|---|---|
+| Standard guest post | $35 | 48 to 72 hours |
+| Express guest post | $70 | 12 hours |
+| Link insertion in an existing article | $10 per link | Agreed by email |
+
+Turnaround starts when we have both your payment and a final draft that meets our standards. Payment is by Wise or ACH, after we approve your topic and before publication. Paying doesn't guarantee approval: we review and edit every article.
+
+Every paid article is labeled "Sponsored" at the top, and its links are marked `rel="sponsored"`.
+
+**Link insertions** must be relevant to the article and useful to readers. They are marked `rel="sponsored"` and labeled as paid links. We don't add paid links to reviews, rankings or recommendations, and we don't change an article's facts or conclusions for a sponsor.
 
 ## What we publish
 
@@ -22,17 +38,17 @@ Good topics answer a specific question a homeowner is asking, for example how to
 | | |
 |---|---|
 | Who it suits | Companies and brands that want to reach US homeowners and electricity customers |
-| Cost | Paid. Email for current rates |
+| Cost | $35 standard, $70 express |
 | Byline | Your name or company |
 | Label | "Sponsored" at the top of the article, before the content |
 | Links | Up to 2 links, marked `rel="sponsored"` |
 | Editorial review | Full. Payment does not buy publication or approval of claims |
 
-All links in paid content are marked `rel="sponsored"`, as search engines require. We do not sell followed links, link insertions into existing articles, or unlabeled placements.
+All paid links are marked `rel="sponsored"`, as search engines require. We do not sell followed links or unlabeled placements.
 
 ## Energy experts
 
-We occasionally commission articles from utility analysts, engineers, regulators and energy researchers. These pieces carry your name and credentials but no outbound links. Send your credentials and two topics you could cover, not a draft.
+We occasionally commission articles from utility analysts, engineers, regulators and energy researchers. These pieces carry your name and credentials but no outbound links. Send your credentials and two topics you could cover, not a draft. This is commissioned work, not a route for free guest posts.
 
 ## Article requirements
 
@@ -74,5 +90,6 @@ Email **[editorial@solarexaminer.com](mailto:editorial@solarexaminer.com)** with
 - The main primary sources you will use.
 - Two links to work you have published.
 - Any connection to companies mentioned.
+- Your choice of standard ($35) or express ($70), and confirmation that you accept the fee. We don't reply to requests for free posts.
 
 We reply to pitches that fit, usually within a week. See also our [affiliate disclosure](/affiliate-disclosure/) for how paid content is labeled.
