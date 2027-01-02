@@ -116,7 +116,7 @@ EIA's preliminary data put the U.S. average residential price at 18.16 cents per
 
 - 863 kWh × $0.1816 = **about $156.72 a month**
 
-EIA's 2024 average price was 16.48 cents, which gives about $142 for the same 863 kWh, in line with EIA's $142.26 average bill. These averages already include fixed monthly charges, so they are a rough guide, not a quote. Your own bill splits into a fixed customer charge plus per-kWh charges; our guide on [how to read your electric bill](/posts/how-to-read-your-electric-bill/) shows where each appears.
+EIA's 2024 average price was 16.48 cents, which gives about $142 for the same 863 kWh, in line with EIA's $142.26 average bill. These averages already include fixed monthly charges, so they are a rough guide, not a quote. For every state's average bill, see our guide to the [average electric bill by state](/posts/average-electric-bill/). Your own bill splits into a fixed customer charge plus per-kWh charges; our guide on [how to read your electric bill](/posts/how-to-read-your-electric-bill/) shows where each appears.
 
 ## How to Find Your Own Number
 

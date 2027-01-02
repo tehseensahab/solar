@@ -33,9 +33,9 @@ Gaps:
 - [ ] `is-plug-in-solar-worth-it` — Is Plug-In Solar Worth It? Payback by Electric Rate. Keyword: is plug in solar worth it (70/mo, SD 25). Payback table by electric rate, formula shown.
 
 ## 9. Average electric bill
-Pillar: [ ] `average-electric-bill` — Average Electric Bill in 2026: Monthly Cost by State. Keyword: electric bill average (6,600/mo, SD 15). EIA average monthly bill by state; links /rates/<state>/. Not household use (how-much-electricity-does-a-house-use covers kWh).
+Pillar: [x] average-electric-bill (`average-electric-bill`) — Average Electric Bill in 2026: Monthly Cost by State. Keyword: electric bill average (6,600/mo, SD 15). EIA average monthly bill by state; links /rates/<state>/. Not household use (how-much-electricity-does-a-house-use covers kWh).
 
-Existing: how-much-electricity-does-a-house-use, why-is-my-electric-bill-so-high, electricity-prices-by-state-august-2026
+Existing: average-electric-bill, how-much-electricity-does-a-house-use, why-is-my-electric-bill-so-high, electricity-prices-by-state-august-2026
 
 Gaps:
 - [ ] `average-electric-bill-apartment` — Average Electric Bill for a 1- or 2-Bedroom Apartment. Keyword: average electric bill 1 bedroom apartment (1,900/mo, SD 19). EIA RECS apartment use x current price, formula shown.
