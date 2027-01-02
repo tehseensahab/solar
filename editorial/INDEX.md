@@ -194,3 +194,4 @@ lge-rate-increase-2027 | LG&E Rate Increase 2027: 7% for LG&E, 9.5% for KU Plann
 plug-in-solar-guide | Plug-In Solar Panels: How They Work, Rules and Limits | 2026-12-19 | equipment | published | plug in solar panels | /posts/plug-in-solar-guide/
 avista-rate-increase-2027 | Avista Rate Increase 2027: $14.58 a Month Approved | 2026-12-22 | news | published | avista rate increase | /posts/avista-rate-increase-2027/
 aes-ohio-rate-increase-2027 | AES Ohio Rate Increase 2027: $2.43 a Month From Jan. 1 | 2026-12-26 | news | published | aes ohio rate increase | /posts/aes-ohio-rate-increase-2027/
+average-electric-bill | Average Electric Bill: Monthly Cost in All 50 States | 2027-01-02 | electric-rates | US | average electric bill | /posts/average-electric-bill/

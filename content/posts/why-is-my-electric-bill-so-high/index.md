@@ -103,6 +103,8 @@ If you are on a time-of-use plan, the same kWh cost more in peak hours, so shift
 
 ## What to do next
 
+To see how your bill compares, check your state's row in our [average electric bill by state](/posts/average-electric-bill/) table.
+
 1. **Check the bill for errors:** the meter number, the read type (actual or estimated), the number of days and the rate plan name.
 2. **Call the utility if something doesn't add up.** Ask whether the reading was estimated and whether a usage history or interval data is available online.
 3. **Spread the cost if you need to.** [Budget billing](/posts/budget-billing-explained/) evens out monthly payments, though it doesn't lower your annual cost. If you're behind, see our guide to [energy bill assistance](/posts/liheap-energy-assistance-2026-27/).
